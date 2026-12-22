@@ -42,7 +42,7 @@ A change to this scope MUST be agreed by the coordinator (R01) and recorded in t
 
 | Milestone | Target date | Delivers | Exit check |
 |-----------|-------------|----------|------------|
-| **M0. Team in place** | 28 Feb 2027 | Minimum team recruited: R02, R03, R04, R06, R07. Legal work started | All five roles filled, volunteer terms confirmed, conflicts of interest declared |
+| **M0. Team in place** | 28 Feb 2027 | Minimum team recruited: R03, R04, R06, R07, R13. Legal work started | All five roles filled, volunteer terms confirmed, conflicts of interest declared |
 | **M1. Foundations** | 31 Mar 2027 | Technology and hosting ADRs, repository setup, automated checks | WP03 accepted (see acceptance criteria) |
 | **M2. Ledger core** | 15 May 2027 | Spend ledger service with tests | WP04 accepted |
 | **M3. Anchoring** | 15 May 2027 | Anchoring service and published verifier, in parallel with M2 | WP06 accepted |
@@ -70,15 +70,15 @@ M5 Demo                                                     ##
 
 ## Critical path
 
-**Technical lead (R02) recruited, then WP03, then WP04, then WP05, then M5.**
+**WP03, then WP04, then WP05, then M5.**
 
-Every week the technical lead is not in place moves M5 by a week. Recruiting R02 is the first priority. If R02 is not filled by 31 January 2027, see risk D1.
+The technical lead (R02) is @Oliesta, so WP03 can start in January 2027 without waiting for recruitment. The backend developer (R03) is the next dependency, because WP04 cannot start without them. Recruiting R03 and the co-maintainer (R13) is the first priority.
 
 The anchoring work (WP06) is smaller than first planned, because [ADR-008](../architecture/decision-records/ADR-008-anchor-with-opentimestamps.md) needs no wallet or chain integration, and [SPIKE-002](../../spikes/002-anchoring/README.md) already has a working verifier. The backend developer (R03) MAY take WP06 instead of recruiting a separate blockchain engineer (R05).
 
 ## Acceptance criteria
 
-A work package is accepted when every criterion is met and the coordinator (R01) and technical lead (R02) have approved it. Work packages that touch areas listed under [Review](../../CONTRIBUTING.md#review) also need a second reviewer.
+A work package is accepted when every criterion is met and the technical lead (R02) has approved it. Work packages that touch areas listed under [Review](../../CONTRIBUTING.md#review) also need the co-maintainer (R13) as second reviewer. Because R01 and R02 are the same person, those work packages MUST NOT be accepted on @Oliesta's approval alone.
 
 | Work package | Acceptance criteria |
 |--------------|---------------------|
@@ -127,11 +127,11 @@ Phase 1 is complete when all of these are met. They refine the exit criteria in 
 
 | ID | Risk | Likelihood | Impact | Response |
 |----|------|------------|--------|----------|
-| D1 | No technical lead (R02) found by 31 January 2027 | Medium | High: blocks the critical path | Widen the search to universities and civic tech communities. As a fallback, the coordinator and backend developer write the WP03 ADRs together, and an experienced reviewer is sought for 2 hours a week only. |
+| D1 | No co-maintainer (R13) or backend developer (R03) found by 31 January 2027 | Medium | High: blocks second review and WP04 | Widen the search to universities and civic tech communities. As a fallback for R13, seek an experienced reviewer for 2 hours a week only. |
 | D2 | Volunteers step back mid-work | High | Medium | Small, time-boxed work packages. Work lands in the repository through pull requests, so nothing is lost. Keep a shortlist of backup candidates for each role. |
 | D3 | Legal review finds the publishing model unsafe | Low | High | WP02 starts in month 1, so changes are known before the portal is built. |
 | D4 | Scope grows during the build | Medium | Medium | Scope changes need coordinator approval and an entry in this plan. |
-| D5 | Dependence on the coordinator | High | High | The technical lead acts as co-maintainer. Decisions are recorded in docs, not in private messages. |
+| D5 | Dependence on one person: @Oliesta is coordinator and technical lead | High | High | Recruit the co-maintainer (R13) early. Decisions are recorded in docs, not in private messages. Repository admin access is shared with R13 once they are in place. |
 | D6 | Published tender data is poor or unavailable | Medium | Low for Phase 1 | WP08 is not on the critical path. M5 can pass with a smaller data set, noted in the progress note. |
 | D7 | OpenTimestamps calendars are slow or unavailable | Low | Low | Submit to at least 2 calendars (LED-005) and resubmit on alert (LED-007). |
 

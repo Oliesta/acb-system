@@ -16,7 +16,7 @@ This document splits the work into **roles** (who) and **work packages** (what).
 | ID | Role | Phase needed | Commitment (proposed) | Skills |
 |----|------|--------------|-----------------------|--------|
 | R01 | Project coordinator | Now | Maintainer | Planning, outreach, decisions. Held by @Oliesta |
-| R02 | Technical lead and co-maintainer | Now | 4 to 6 hours a week, 6 months | Software architecture, code review. Acts as second reviewer |
+| R02 | Technical lead | Now | Maintainer | Software architecture, technology choices, code review. Held by @Oliesta |
 | R03 | Backend developer | Phase 1 | 4 hours a week, 3 months | API and database development |
 | R04 | Frontend developer | Phase 1 | 4 hours a week, 3 months | Web development, accessible design |
 | R05 | Blockchain engineer | Phase 1 | 2 to 4 hours a week, 2 months | Public chains, Merkle trees, key management |
@@ -27,6 +27,7 @@ This document splits the work into **roles** (who) and **work packages** (what).
 | R10 | UX and content designer | Phase 1 | 2 to 4 hours a week, 2 months | Plain-language design, mobile-first interfaces |
 | R11 | Funding and grant lead | Now | 2 hours a week, ongoing | Grant writing, donor research |
 | R12 | Community partnerships lead | Phase 2 | 2 to 4 hours a week, 6 months | Community organising, civil society networks |
+| R13 | Co-maintainer and second reviewer | Now | 2 to 4 hours a week, 6 months | Experienced software engineer. Reviews pull requests as the second reviewer required by the [Contributing guide](../../CONTRIBUTING.md#review), and can act for the maintainer when they are away |
 
 ## Work packages
 
@@ -49,7 +50,7 @@ Each work package has one owning role, clear deliverables and the docs it update
 
 ### Minimum team for Phase 1
 
-Recruit these first: **R02, R03, R04, R06 and R07**. With them, WP01 to WP05 and WP07 can run in parallel, and the prototype can be shown to funders and pilot partners.
+R01 and R02 are both held by @Oliesta. Recruit these first: **R03, R04, R06, R07 and R13**. With them, WP01 to WP05 and WP07 can run in parallel, and the prototype can be shown to funders and pilot partners.
 
 ## Volunteer terms
 

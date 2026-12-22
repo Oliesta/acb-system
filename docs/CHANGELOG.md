@@ -1,5 +1,11 @@
 # Documentation Changelog
 
+## 2026-12-22 (technical lead and repository settings)
+
+- @Oliesta holds the technical lead role (R02) as well as coordinator (R01).
+- Added role R13, co-maintainer and second reviewer, so sensitive changes are never accepted on one person's approval. Updated the Phase 1 plan's minimum team, critical path and risks D1 and D5, and added an outreach template for R13.
+- Added [Repository settings](project/repository.md) with the GitHub description and topics, to be applied on GitHub by the maintainer.
+
 ## 2026-12-22 (Phase 1 plan)
 
 - ADR-008 accepted by the maintainer.

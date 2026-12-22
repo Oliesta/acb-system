@@ -40,6 +40,25 @@ Would you be open to a 20-minute call to talk it through?
 <your name>
 ```
 
+## Example: co-maintainer and second reviewer (R13)
+
+```text
+Hi <name>,
+
+Thank you for connecting. I'm leading the ACB System, an open-source platform that makes the spending of public tender funds in South Africa visible to the public while projects are under way. It never handles money. It records how funds are used and lets the community flag problems early.
+
+I'm the technical lead and I'm looking for an experienced engineer to be co-maintainer and second reviewer:
+
+- Review pull requests, especially security, privacy and ledger changes
+- Act for me when I'm away, so the project never depends on one person
+
+The commitment is about 2 to 4 hours a week for 6 months. Two technical spikes are already done, with working code and tests: https://github.com/Oliesta/acb-system
+
+Would you be open to a 20-minute call?
+
+<your name>
+```
+
 ## Example: legal adviser (R06)
 
 ```text
