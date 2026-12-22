@@ -18,6 +18,14 @@ These docs are the source of truth for the ACB System. Code is derived from them
 | [Volunteer outreach](project/outreach.md) | Message templates for recruiting volunteers |
 | [Funding](project/funding.md) | Funding readiness and opportunities |
 
+## Spikes
+
+Time-boxed technical experiments. Their code is throwaway; their findings feed the docs.
+
+| Spike | Question | Status |
+|-------|----------|--------|
+| [SPIKE-001](../spikes/001-spend-ledger/README.md) | Can the spend ledger, ACB references and anchoring work as designed? | Complete |
+
 ## Decisions
 
 Architecture Decision Records (ADRs) live in [decision-records](architecture/decision-records/).

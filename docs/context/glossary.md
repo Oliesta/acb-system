@@ -2,7 +2,7 @@
 
 | Term | Meaning |
 |------|---------|
-| **ACB reference** | The unique reference issued when a spend entry is recorded, for example `ACB-2026-STD01-000123`. It is printed on the invoice or payslip so the holder can check the entry. |
+| **ACB reference** | The unique reference issued when a spend entry is recorded, for example `ACB-2026-STD01-000123-6`, where the last character is a check character that catches typing errors. It is printed on the invoice or payslip so the holder can check the entry. |
 | **Anchor** | Writing a single hash that summarises a batch of records to a public blockchain, so anyone can later prove the batch was not changed. See [ADR-002](../architecture/decision-records/ADR-002-public-chain-anchoring.md). |
 | **Bill of quantities** | The priced list of work and materials in a construction contract. The source of a spend ledger's line items. |
 | **Contract record** | The platform's single page per tender or contract, linking notice, award, variations, deliverables, observations and flags. |

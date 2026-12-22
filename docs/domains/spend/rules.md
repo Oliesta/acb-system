@@ -10,9 +10,9 @@ Keeps a public, line-by-line record of how each awarded tender's funds are used.
 
 ## Budget rules
 - SPD-001: A ledger MUST be opened with line items taken from the contract's bill of quantities or pricing schedule. Each line has a name, a Rand budget and a description of what it covers.
-- SPD-002: Line items MUST NOT overlap. Each kind of cost belongs to exactly one line.
+- SPD-002: Line items MUST NOT overlap. Each kind of cost belongs to exactly one line. Overlap cannot be detected by code, so line descriptions MUST be reviewed by a person when the ledger opens.
   Valid: scoreboards only in "Seating and fixtures". Invalid: scoreboards in both "Seating and fixtures" and "Equipment and furniture".
-- SPD-003: Amounts MUST be in Rand. Ledger entries are records only. They MUST NOT be tokens, have no value, and cannot be transferred.
+- SPD-003: Amounts MUST be in Rand, to the cent. Line budgets and balances MUST include VAT. Ledger entries are records only. They MUST NOT be tokens, have no value, and cannot be transferred.
 - SPD-004: Moving budget between lines MUST be recorded as a reallocation with a reason. A reallocation over 10% of either line's original budget MUST be flagged. (Proposed threshold.)
 - SPD-005: Every drawdown from a contingency line MUST state what it paid for.
 
@@ -22,8 +22,8 @@ Keeps a public, line-by-line record of how each awarded tender's funds are used.
 ## Spend entries
 - SPD-007: Each order, purchase, subcontract payment or payroll run MUST be recorded as a spend entry with: line item, amount (VAT shown separately), payee, description, date, and quantity and unit price where they apply.
 - SPD-008: The payee MUST be a company identified by registered name and registration number, or "Payroll" for wages.
-- SPD-009: Recording an entry issues an ACB reference. The reference MUST appear on the matching order or invoice.
-  Valid: `ACB-2026-STD01-000123`. Invalid: an invoice paid from the project with no ACB reference.
+- SPD-009: Recording an entry issues an ACB reference in the form `ACB-<year>-<contract code>-<6-digit number>-<check character>`. The check character MUST be a Luhn mod 36 check over the year, contract code and number, so that typing errors are caught at lookup. The reference MUST appear on the matching order or invoice.
+  Valid: `ACB-2026-STD01-000123-6`. Invalid: an invoice paid from the project with no ACB reference.
 - SPD-010: An entry has two stages: **Committed** (order placed, reference issued) and **Paid** (payment made, proof of payment hash attached). Invoice files are hashed when uploaded.
 - SPD-011: An entry MUST be recorded within 5 working days of the order or payment. Later entries are marked late.
 - SPD-012: A spend MUST NOT take a line below zero. The contractor must record a reallocation first.
@@ -36,7 +36,7 @@ Keeps a public, line-by-line record of how each awarded tender's funds are used.
 
 ## Payroll
 - SPD-017: Wages MUST be published as totals per line item per pay period, with the number of workers. Individual wage entries MUST be stored off-chain and encrypted (see [ADR-003](../../architecture/decision-records/ADR-003-personal-information-off-chain.md)).
-- SPD-018: Each worker MUST receive a private ACB reference on their payslip, so they can check their own entry was recorded with the right amount. The lookup MUST NOT show the worker's name.
+- SPD-018: Each worker MUST receive a private ACB reference on their payslip, so they can check their own entry was recorded with the right amount. The lookup MUST NOT show the worker's name. Payslip references MUST NOT be sequential: they MUST use at least 10 random characters, so nobody can guess other workers' references.
 
 ## Edge Cases
 - **One invoice, several line items:** one entry per line, each with its own reference. The invoice carries all of them.

@@ -19,21 +19,23 @@ A municipality awards R10,000,000 to a contractor to build a stadium in a villag
 | 7 | Concessions and restrooms | R500,000 | Concession stands, restrooms |
 | 8 | Landscaping and site amenities | R250,000 | Sidewalks, parking, landscaping, irrigation |
 | 9 | Equipment and furniture | R100,000 | Goal posts, furniture, loose equipment |
-| 10 | Contingency | R500,000 | Unforeseen costs, change orders, insurance |
+| 10 | Contingency | R400,000 | Unforeseen costs, change orders, insurance |
 | | **Total** | **R10,000,000** | |
 
 ### Improvements over the original draft
 
 - **No overlap (SPD-002).** The draft listed scoreboards, bleachers and seating under both line 5 and line 9. Overlapping lines are where money hides, because the same item can be charged twice. Here they sit only in line 5.
 - **Land is usually not the contractor's cost.** In most public projects the municipality owns or buys the land before the tender, and design is often a separate professional services tender. If so, these lines belong on other contract records. Line 1 here covers site preparation only.
+- **The lines must add up (SPD-INV-2).** The original draft's lines totalled R10,100,000, not R10,000,000. The [spend ledger spike](../../spikes/001-spend-ledger/README.md) rejected it. Contingency is reduced here from R500,000 to R400,000 (4% of the award) so the total is exactly R10,000,000.
 - **Contingency needs reasons (SPD-005).** Every Rand drawn from line 10 must say what it paid for.
+- **Budgets include VAT.** Line budgets and balances are VAT-inclusive. VAT is still shown separately on each entry.
 - **Rand, not credits (SPD-003).** The draft used 10,000,000 credits. Using Rand directly is clearer and avoids any confusion with cryptocurrency.
 
 ## A purchase, step by step
 
 1. The contractor orders 2,000 bags of cement from a building supplier.
-2. They record a spend entry: line 3, R190,000 including VAT, payee "Example Building Supplies (Pty) Ltd", 2,000 bags at R95 each. The ledger issues **ACB-2026-STD01-000123**. Stage: Committed.
-3. The supplier puts ACB-2026-STD01-000123 on their invoice.
+2. They record a spend entry: line 3, R190,000 including VAT, payee "Example Building Supplies (Pty) Ltd", 2,000 bags at R95 each. The ledger issues **ACB-2026-STD01-000123-6**. Stage: Committed.
+3. The supplier puts ACB-2026-STD01-000123-6 on their invoice.
 4. The contractor pays and uploads the proof of payment. Stage: Paid. The line 3 balance drops to R2,310,000.
 5. The supplier looks up the reference on the portal and confirms the amount. The entry is marked confirmed.
 6. That night the entry is included in a batch anchored on-chain.

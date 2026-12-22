@@ -36,7 +36,7 @@ Each work package has one owning role, clear deliverables and the docs it update
 |----|--------------|-------|--------------|--------------|------------|
 | WP01 | Legal entity and funding eligibility | R06, R11 | Recommendation on entity type (non-profit company, trust or company) and what each means for funding eligibility | [Overview](../context/overview.md) Q6, Q7 | None |
 | WP02 | Legal review of the publishing model | R06 | Written advice on defamation, POPIA basis for processing and the POPIA journalism exclusion | Overview Q5, [Flags rules](../domains/flags/rules.md) | None |
-| WP03 | Architecture review and technology choices | R02 | ADRs for language, framework, database and hosting | New ADRs | None |
+| WP03 | Architecture review and technology choices | R02 | ADRs for language, framework, database and hosting, building on the findings of [SPIKE-001](../../spikes/001-spend-ledger/README.md) | New ADRs | None |
 | WP04 | Spend ledger service | R03 | Ledger API with budget lines, spend entries, ACB references and tests named after SPD rules | [Spend ledger rules](../domains/spend/rules.md) | WP03 |
 | WP05 | Public portal and reference lookup | R04, R10 | Contract page, ledger view, ACB reference lookup | [Disclosure rules](../domains/disclosure/rules.md) | WP03, WP04 |
 | WP06 | Anchoring | R05 | Chain recommendation (Q3), anchoring service, public verification steps | [ADR-002](../architecture/decision-records/ADR-002-public-chain-anchoring.md) | WP03 |

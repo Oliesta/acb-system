@@ -53,10 +53,10 @@ A municipality awards a R10,000,000 tender to build a stadium in a village. The 
 | Concessions and restrooms | R500,000 |
 | Landscaping and site amenities | R250,000 |
 | Equipment and furniture | R100,000 |
-| Contingency | R500,000 |
+| Contingency | R400,000 |
 | **Total** | **R10,000,000** |
 
-The contractor orders 2,000 bags of cement for R190,000 and records the order against "Construction materials". The ledger issues reference `ACB-2026-STD01-000123`, which the supplier prints on its invoice. If the supplier's actual invoice was for R90,000, the supplier can dispute the entry, and the discrepancy is shown publicly on the contract record.
+The contractor orders 2,000 bags of cement for R190,000 and records the order against "Construction materials". The ledger issues reference `ACB-2026-STD01-000123-6`, which the supplier prints on its invoice. If the supplier's actual invoice was for R90,000, the supplier can dispute the entry, and the discrepancy is shown publicly on the contract record.
 
 The full walkthrough is in the [village stadium example](docs/context/example-stadium.md).
 

@@ -1,5 +1,12 @@
 # Documentation Changelog
 
+## 2026-12-22 (SPIKE-001)
+
+- Ran [SPIKE-001](../spikes/001-spend-ledger/README.md): spend ledger, ACB references, signing, Merkle anchoring and private payroll lookups. 35 tests pass.
+- Corrected the stadium example: its lines totalled R10,100,000. Contingency is now R400,000.
+- SPD-002: overlap needs human review. SPD-003: budgets include VAT. SPD-009: references end with a Luhn mod 36 check character. SPD-018: payslip references must be random.
+- Added LED-004 to ADR-002: each leaf's random value must be kept and published.
+
 ## 2026-12-22
 
 - Added [Volunteer roles and work packages](project/roles.md): 12 roles, 12 work packages, volunteer terms including conflict of interest declarations, and onboarding steps.
