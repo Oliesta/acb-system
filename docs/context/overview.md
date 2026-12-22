@@ -60,7 +60,7 @@ Details and reasoning are in [ADR-006](../architecture/decision-records/ADR-006-
 | 0. Concept | Docs, ADRs, threat model | ADRs accepted, legal review started |
 | 1. Prototype | Spend ledger, ACB references, portal and anchoring, shown with the stadium example. Published tender data for the Western Cape | Stadium example runs end to end; legal review and POPIA impact assessment started |
 | 2. Pilot project | One real project: contractor records every spend, watchdogs on site, ledger flags with right of reply | Legal review and POPIA impact assessment complete; contractor signed up; 20 watchdogs trained |
-| 3. Public data flags | Flags F01 to F09 over a province's published tender data | Each flag definition reviewed by an independent expert |
+| 3. Public data flags | Flags over published tender data for the Western Cape, starting with F09, F02 and F04. Others are added as sources are found, see [Phase 3 flags](../domains/flags/rules.md#phase-3-flags-over-public-data) | F09, F02 and F04 meet their publishing conditions, and each definition is reviewed by an independent expert |
 | 4. Scale | More projects and provinces, optional bank feeds, PAIA request tracking | Set before Phase 4 starts |
 
 ## Success measures
@@ -99,7 +99,7 @@ Owned by the maintainer. Each MUST be answered before the phase named.
 | Q4 | Province for Phase 1: Western Cape, confirmed by the maintainer on 22 December 2026. Still open: which pilot project, contractor and community partner for Phase 2? For the province choice, see [SPIKE-004](../../spikes/004-etender-data/README.md). | Phase 1 and 2 |
 | Q9 | Where can supplier contact details come from, if not from the contractor? Ask National Treasury and the CIPC. See [SPIKE-003](../../spikes/003-confirmation-trust/README.md). | Phase 2 |
 | Q10 | Will National Treasury confirm that the eTender Portal award list may be collected, and correct the amounts in its open data feed? See the [draft letter](../project/national-treasury-letter.md). | Start of WP08 |
-| Q11 | Should Phase 3 be limited to the flags that published data can support, or wait for more data sources? See [data readiness](../domains/flags/rules.md#data-readiness-for-f01-to-f09). | Phase 3 |
+| Q11 | Should Phase 3 be limited to the flags that published data can support, or wait for more data sources? Answered: start with F09, F02 and F04, and add others as sources are found. See [Phase 3 flags](../domains/flags/rules.md#phase-3-flags-over-public-data). | Phase 3 |
 | Q8 | Will the pilot contractor take part voluntarily, or will the funder or municipality make it a contract condition? | Phase 2 |
 | Q5 | Legal review: defamation risk of flags, POPIA basis for processing supplier and payroll data, and whether the journalism exclusion in POPIA applies. | Phase 2 |
 | Q6 | Which legal entity (for example a non-profit company or trust) will operate the platform, hold data and receive grants? Funder eligibility depends on the answer, see [Funding](../project/funding.md). | Phase 1 |

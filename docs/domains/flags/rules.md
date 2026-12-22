@@ -49,6 +49,18 @@ Measured in [SPIKE-004](../../../spikes/004-etender-data/README.md) on published
 
 A flag that is not ready MUST NOT be published (see Missing data below).
 
+### Phase 3 flags over public data
+
+Decided by the maintainer on 22 December 2026: Phase 3 starts with F09, F02 and F04, in that order. The conditions below are proposed. Each MUST be met before that flag is published.
+
+| Order | Flag | Conditions before publishing |
+|-------|------|------------------------------|
+| 1 | F09 Data removed | Changes are confirmed by a second successful retrieval at least 24 hours later. Failed retrievals never count ([SRC-010](../sources/rules.md)). The flag says what changed, not why |
+| 2 | F02 Single bid | A person has checked the bidder list against the published award or bid documents. Where that is not possible, the record may show "One bidder listed on the eTender Portal" as a fact, but not as a flag |
+| 3 | F04 Possible split | The threshold that applied to that public body on that date is published in the flag definition, and "just under" is defined as a percentage. A person has confirmed that the awards are to the same supplier, and has checked each amount ([SRC-007](../sources/rules.md)) |
+
+F01, F03, F05, F06 and F08 are added over public data once a source supplies what is missing, by updating the readiness table first. F07 depends on community observations. This order does not limit flags calculated from spend ledgers or observations in Phase 2.
+
 ## Edge Cases
 - **Missing data:** a flag that needs data that is not published MUST NOT fire. Missing publication may be its own flag (F01), but only where the source is known to be complete ([SRC-009](../sources/rules.md)).
 - **Reply disputes the facts:** the flag stays, the reply is shown, and the facts are rechecked within 10 working days.

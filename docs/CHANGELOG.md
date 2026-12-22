@@ -1,5 +1,10 @@
 # Documentation Changelog
 
+## 2026-12-22 (Phase 3 flags)
+
+- Phase 3 starts with flags F09, F02 and F04, decided by the maintainer. Answers open question Q11.
+- Proposed the conditions each of the three MUST meet before it is published. Updated the Phase 3 exit criteria, ADR-006 (still Proposed) and risk D6.
+
 ## 2026-12-22 (National Treasury letter)
 
 - Western Cape confirmed by the maintainer as the Phase 1 province (Q4).

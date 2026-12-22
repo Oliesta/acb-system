@@ -32,7 +32,7 @@ The date is proposed. It assumes the minimum team is in place by 28 February 202
 
 - Real contractors, real projects or any real personal information. All prototype data is invented.
 - The watchdog field app, observation moderation and flags based on observations (Phase 2).
-- Flags F01 to F09 over public data (Phase 3).
+- Flags over public data (Phase 3, starting with F09, F02 and F04).
 - Multiple contractor accounts, roles and permissions beyond the one demo account.
 - Bank feeds, PAIA tracking and mobile apps (Phase 4).
 
@@ -132,7 +132,7 @@ Phase 1 is complete when all of these are met. They refine the exit criteria in 
 | D3 | Legal review finds the publishing model unsafe | Low | High | WP02 starts in month 1, so changes are known before the portal is built. |
 | D4 | Scope grows during the build | Medium | Medium | Scope changes need coordinator approval and an entry in this plan. |
 | D5 | Dependence on one person: @Oliesta is coordinator and technical lead | High | High | Recruit the co-maintainer (R13) early. Decisions are recorded in docs, not in private messages. Repository admin access is shared with R13 once they are in place. |
-| D6 | Published tender data is poor or unavailable. Confirmed as poor by [SPIKE-004](../../spikes/004-etender-data/README.md) | High | Low for Phase 1, high for Phase 3 | Use the portal award list and cross-check amounts (SRC-007). WP08 is not on the critical path. M5 can pass with a smaller data set, noted in the progress note. |
+| D6 | Published tender data is poor or unavailable. Confirmed as poor by [SPIKE-004](../../spikes/004-etender-data/README.md) | High | Low for Phase 1, medium for Phase 3 | Use the portal award list and cross-check amounts (SRC-007). Phase 3 starts with only the flags the data supports. WP08 is not on the critical path. M5 can pass with a smaller data set, noted in the progress note. |
 | D7 | OpenTimestamps calendars are slow or unavailable | Low | Low | Submit to at least 2 calendars (LED-005) and resubmit on alert (LED-007). |
 
 ## Indicative budget
