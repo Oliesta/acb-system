@@ -111,6 +111,7 @@ The project follows a documentation-first approach. The documentation is the sou
 | [Threat model](docs/architecture/security.md) | Threats, controls and known limitations |
 | [Decision records](docs/architecture/decision-records/) | Recorded architecture and product decisions |
 | [Volunteer roles](docs/project/roles.md) and [Funding](docs/project/funding.md) | Work distribution, volunteer terms and funding readiness |
+| [Phase 1 delivery plan](docs/project/phase-1-delivery-plan.md) | Prototype scope, milestones and acceptance criteria |
 | Domain rules | [Spend ledger](docs/domains/spend/rules.md), [Sources](docs/domains/sources/rules.md), [Tenders](docs/domains/tenders/rules.md), [Evidence](docs/domains/evidence/rules.md), [Flags](docs/domains/flags/rules.md), [Disclosure](docs/domains/disclosure/rules.md) |
 
 ## Contributing

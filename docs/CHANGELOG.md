@@ -1,5 +1,11 @@
 # Documentation Changelog
 
+## 2026-12-22 (Phase 1 plan)
+
+- ADR-008 accepted by the maintainer.
+- Added the [Phase 1 delivery plan](project/phase-1-delivery-plan.md): fixed prototype scope, milestones M0 to M5 ending 30 June 2027, acceptance criteria per work package, critical path, delivery risks D1 to D7 and an indicative budget.
+- Linked the plan from the overview, roles, funding and README.
+
 ## 2026-12-22 (SPIKE-002)
 
 - Ran [SPIKE-002](../spikes/002-anchoring/README.md): a real anchor through OpenTimestamps, live cost measurements on Base, Polygon PoS and Bitcoin, and an independent verifier.

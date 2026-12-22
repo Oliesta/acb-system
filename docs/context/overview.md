@@ -53,7 +53,7 @@ The platform does not stop corruption itself. It makes problems **visible early*
 
 ## Phased plan
 
-Details and reasoning are in [ADR-006](../architecture/decision-records/ADR-006-phased-rollout-independent.md).
+Details and reasoning are in [ADR-006](../architecture/decision-records/ADR-006-phased-rollout-independent.md). Phase 1 is planned in detail in the [Phase 1 delivery plan](../project/phase-1-delivery-plan.md).
 
 | Phase | Scope | Exit criteria (proposed) |
 |-------|-------|--------------------------|

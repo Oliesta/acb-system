@@ -1,5 +1,5 @@
 # ADR-008: Anchor to Bitcoin through OpenTimestamps
-Status: Proposed
+Status: Accepted
 Date: 2026-12-22
 Owner: @Oliesta
 

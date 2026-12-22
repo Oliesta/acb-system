@@ -1,0 +1,156 @@
+# Phase 1 Delivery Plan: Prototype
+
+Status: Proposed
+Date: 2026-12-22
+Owner: @Oliesta
+
+This plan turns Phase 1 of the [phased plan](../context/overview.md#phased-plan) into milestones, acceptance criteria and dates. Roles (R01 to R12) and work packages (WP01 to WP12) are defined in [Volunteer roles and work packages](roles.md).
+
+## Goal
+
+By **30 June 2027**, show a working prototype of the ACB System that runs the [village stadium example](../context/example-stadium.md) end to end, in public, with real anchoring, so that the project is ready to approach pilot partners and apply for funding (see [Funding](funding.md)).
+
+The date is proposed. It assumes the minimum team is in place by 28 February 2027, working the part-time hours listed in the roles document.
+
+## Scope
+
+### In scope
+
+| Area | What the prototype does | Rules |
+|------|-------------------------|-------|
+| Spend ledger | Open a ledger, record funds in, spend entries, payroll, reallocations and reversals | SPD-001 to SPD-018 |
+| ACB references | Issue references with check characters. Public lookup without an account | SPD-009, SPD-014, DSC-009 |
+| Payee and worker checks | Payee confirm or dispute with a private code. Worker payslip lookup | SPD-015, SPD-018 |
+| Contractor entry | One demo contractor account that records entries through a simple web form | SPD-007, SPD-013 |
+| Portal | Contract page with budget lines, entries, unaccounted balance and flags | DSC-001, DSC-005 to DSC-009 |
+| Flags | F10 (unaccounted funds), F11 (late entries), F12 (large reallocation), F13 (disputed entry) | [Flags rules](../domains/flags/rules.md) |
+| Anchoring | Platform-wide root per anchor through OpenTimestamps, completed proofs published | LED-001 to LED-008 |
+| Verification | Downloadable batches, published verifier and verification steps | LED-003, LED-008 |
+| Public data | One collector loading published tender and award data for one province, shown read-only | SRC-001 to SRC-004 |
+
+### Out of scope
+
+- Real contractors, real projects or any real personal information. All prototype data is invented.
+- The watchdog field app, observation moderation and flags based on observations (Phase 2).
+- Flags F01 to F09 over public data (Phase 3).
+- Multiple contractor accounts, roles and permissions beyond the one demo account.
+- Bank feeds, PAIA tracking and mobile apps (Phase 4).
+
+A change to this scope MUST be agreed by the coordinator (R01) and recorded in this document before work starts on it.
+
+## Milestones
+
+| Milestone | Target date | Delivers | Exit check |
+|-----------|-------------|----------|------------|
+| **M0. Team in place** | 28 Feb 2027 | Minimum team recruited: R02, R03, R04, R06, R07. Legal work started | All five roles filled, volunteer terms confirmed, conflicts of interest declared |
+| **M1. Foundations** | 31 Mar 2027 | Technology and hosting ADRs, repository setup, automated checks | WP03 accepted (see acceptance criteria) |
+| **M2. Ledger core** | 15 May 2027 | Spend ledger service with tests | WP04 accepted |
+| **M3. Anchoring** | 15 May 2027 | Anchoring service and published verifier, in parallel with M2 | WP06 accepted |
+| **M4. Portal** | 15 Jun 2027 | Public portal, reference lookup, contractor form, public data view | WP05 and WP08 accepted |
+| **M5. Prototype shown** | 30 Jun 2027 | End-to-end demonstration, security review, Phase 1 exit | All Phase 1 exit criteria met |
+
+## Schedule
+
+```text
+                      Jan    Feb    Mar    Apr    May    Jun
+M0 Team               ######|######
+WP01 Entity                  ######|######
+WP02 Legal review            ######|######|######
+WP07 Stadium BoQ             ######|######
+WP03 Foundations                    ######
+WP04 Ledger                                ######|###
+WP06 Anchoring                             ######|###
+WP08 Public data                    ######|######|######
+WP05 Portal                                      ######|###
+WP09 Security review                                    ######
+WP12 POPIA assessment                       ######|######|######
+WP10 Funding          ######|######|######|######|######|######
+M5 Demo                                                     ##
+```
+
+## Critical path
+
+**Technical lead (R02) recruited, then WP03, then WP04, then WP05, then M5.**
+
+Every week the technical lead is not in place moves M5 by a week. Recruiting R02 is the first priority. If R02 is not filled by 31 January 2027, see risk D1.
+
+The anchoring work (WP06) is smaller than first planned, because [ADR-008](../architecture/decision-records/ADR-008-anchor-with-opentimestamps.md) needs no wallet or chain integration, and [SPIKE-002](../../spikes/002-anchoring/README.md) already has a working verifier. The backend developer (R03) MAY take WP06 instead of recruiting a separate blockchain engineer (R05).
+
+## Acceptance criteria
+
+A work package is accepted when every criterion is met and the coordinator (R01) and technical lead (R02) have approved it. Work packages that touch areas listed under [Review](../../CONTRIBUTING.md#review) also need a second reviewer.
+
+| Work package | Acceptance criteria |
+|--------------|---------------------|
+| WP01 Legal entity | Written comparison of at least 2 entity types, covering cost, governance and funder eligibility (including UNICEF Venture Fund). Coordinator records the decision as an ADR. |
+| WP02 Legal review | Written advice answering open question Q5. Any rule changes it requires are proposed as pull requests. |
+| WP03 Foundations | Accepted ADRs for language, database and hosting. Coding and testing standards in `docs/standards/`. Automated checks on every pull request: tests, link check and no em dashes. |
+| WP04 Ledger | Every SPD rule has at least one passing test named after it. Money uses exact decimals. All state changes are signed, append-only events. The [SPIKE-001](../../spikes/001-spend-ledger/README.md) findings are addressed. |
+| WP05 Portal | A visitor without an account can open the stadium contract, see every line and entry, look up a reference, and see the unaccounted balance and flags F10 to F13. The pages work on a phone screen 360 pixels wide. No personal information appears on any page (DSC-002 scan passes). |
+| WP06 Anchoring | Batches are submitted to at least 2 calendars every 24 hours and within 1 hour of a Paid entry. Proofs are completed within 48 hours. An alert fires when a proof is unconfirmed after 24 hours. The verifier and instructions are published. |
+| WP07 Stadium example | A bill of quantities for the R10,000,000 stadium, benchmark unit prices for at least 10 common materials, and reviewed thresholds for flags F08 and F14. |
+| WP08 Public data | One collector loads at least 12 months of published awards for one province, with a source and snapshot for every record (SRC-002, SRC-003). |
+| WP09 Security review | Written review of the prototype and threat model. Every high-severity finding is fixed or has an accepted plan before M5. Rules for threats T12 and T18 are written. |
+| WP10 Funding | Funding list kept current. A draft application ready for the next suitable call. |
+| WP12 POPIA assessment | Started before M5, with the personal information in Phases 1 and 2 listed. Completion is required before Phase 2, not Phase 1. |
+
+## Definition of done
+
+Any piece of work, not only a whole work package, is done when:
+
+- the docs are updated first, or the pull request states `No doc impact, because <reason>`
+- tests named after the affected Rule IDs pass
+- automated checks pass
+- review is complete under the [Contributing guide](../../CONTRIBUTING.md#review)
+- the [documentation changelog](../CHANGELOG.md) has an entry
+
+## Phase 1 exit criteria
+
+Phase 1 is complete when all of these are met. They refine the exit criteria in the [Overview](../context/overview.md#phased-plan).
+
+1. The stadium example runs end to end on a public website: ledger opened, funds in, spend entries, payroll, a disputed entry, flags and a completed anchor.
+2. A person outside the team has verified an anchored entry using only the published verifier and instructions.
+3. WP09 security review is complete, with no open high-severity findings.
+4. The legal review (WP02) is complete and the POPIA assessment (WP12) has started.
+5. A legal entity has been chosen (WP01).
+6. A 5-minute demonstration video or written walkthrough is published.
+
+## Ways of working
+
+- Each work package is a GitHub issue with its acceptance criteria, owner and target date.
+- Progress is tracked on a GitHub project board with the columns To do, In progress, In review and Done.
+- The coordinator holds a 30-minute check-in with each active volunteer every 2 weeks.
+- A short progress note is published at each milestone.
+- If a work package will miss its date by more than 2 weeks, the owner tells the coordinator as soon as they know, and the plan is updated.
+
+## Delivery risks
+
+| ID | Risk | Likelihood | Impact | Response |
+|----|------|------------|--------|----------|
+| D1 | No technical lead (R02) found by 31 January 2027 | Medium | High: blocks the critical path | Widen the search to universities and civic tech communities. As a fallback, the coordinator and backend developer write the WP03 ADRs together, and an experienced reviewer is sought for 2 hours a week only. |
+| D2 | Volunteers step back mid-work | High | Medium | Small, time-boxed work packages. Work lands in the repository through pull requests, so nothing is lost. Keep a shortlist of backup candidates for each role. |
+| D3 | Legal review finds the publishing model unsafe | Low | High | WP02 starts in month 1, so changes are known before the portal is built. |
+| D4 | Scope grows during the build | Medium | Medium | Scope changes need coordinator approval and an entry in this plan. |
+| D5 | Dependence on the coordinator | High | High | The technical lead acts as co-maintainer. Decisions are recorded in docs, not in private messages. |
+| D6 | Published tender data is poor or unavailable | Medium | Low for Phase 1 | WP08 is not on the critical path. M5 can pass with a smaller data set, noted in the progress note. |
+| D7 | OpenTimestamps calendars are slow or unavailable | Low | Low | Submit to at least 2 calendars (LED-005) and resubmit on alert (LED-007). |
+
+## Indicative budget
+
+Phase 1 is planned to run on volunteer time with minimal cash costs. Figures marked "quote needed" MUST be confirmed before they are used in a funding application.
+
+| Item | Phase 1 cost | Notes |
+|------|--------------|-------|
+| Anchoring | R0 | Measured in [SPIKE-002](../../spikes/002-anchoring/README.md) |
+| Hosting for the prototype | Quote needed | Depends on the hosting ADR in WP03. Free tiers or donated hosting SHOULD be sought first |
+| Domain name | Quote needed | |
+| Legal entity registration | Quote needed | Depends on the entity type chosen in WP01 |
+| Legal advice | R0 | Pro bono (R06) |
+| Security review | R0 | Volunteer review (R08). A paid, independent audit is planned before the Phase 2 pilot |
+| Volunteer time | R0 | Unpaid |
+
+## Links
+
+- [Overview](../context/overview.md) and [ADR-006](../architecture/decision-records/ADR-006-phased-rollout-independent.md) for the phased plan
+- [Volunteer roles and work packages](roles.md)
+- [Funding](funding.md)

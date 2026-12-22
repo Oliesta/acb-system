@@ -17,6 +17,7 @@ These docs are the source of truth for the ACB System. Code is derived from them
 | [Volunteer roles and work packages](project/roles.md) | Who is needed, for what, and on what terms |
 | [Volunteer outreach](project/outreach.md) | Message templates for recruiting volunteers |
 | [Funding](project/funding.md) | Funding readiness and opportunities |
+| [Phase 1 delivery plan](project/phase-1-delivery-plan.md) | Prototype scope, milestones, acceptance criteria, risks and budget |
 
 ## Spikes
 
@@ -40,7 +41,7 @@ Architecture Decision Records (ADRs) live in [decision-records](architecture/dec
 | [ADR-005](architecture/decision-records/ADR-005-independent-transparency-platform.md) | Independent transparency platform, no role in approving funds | Proposed |
 | [ADR-006](architecture/decision-records/ADR-006-phased-rollout-independent.md) | Phased rollout for an independent platform | Proposed |
 | [ADR-007](architecture/decision-records/ADR-007-tender-spend-ledger.md) | Tender spend ledger with ACB references | Proposed |
-| [ADR-008](architecture/decision-records/ADR-008-anchor-with-opentimestamps.md) | Anchor to Bitcoin through OpenTimestamps | Proposed |
+| [ADR-008](architecture/decision-records/ADR-008-anchor-with-opentimestamps.md) | Anchor to Bitcoin through OpenTimestamps | Accepted |
 
 ## Domain rules
 

@@ -9,7 +9,7 @@ This document splits the work into **roles** (who) and **work packages** (what).
 - **Small, time-boxed asks.** Volunteers commit to a work package for a set period, not to the project open-ended.
 - **Every deliverable lands in the repository.** Work is done through pull requests and follows the [Contributing guide](../../CONTRIBUTING.md).
 - **Docs first.** Most work packages produce or check documentation before any code.
-- **Phase 1 first.** Recruit for the [Phase 1 prototype](../context/overview.md#phased-plan) before anything else. It is also the main requirement for funding (see [Funding](funding.md)).
+- **Phase 1 first.** Recruit for the [Phase 1 prototype](phase-1-delivery-plan.md) before anything else. It is also the main requirement for funding (see [Funding](funding.md)).
 
 ## Roles
 

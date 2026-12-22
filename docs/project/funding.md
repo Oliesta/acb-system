@@ -13,7 +13,7 @@ Most funders for this kind of project expect the same things. Status as of 2026-
 | Registered legal entity | Not started (open question Q6) | [WP01](roles.md#work-packages) |
 | Open-source licence | Done ([MIT](../../LICENSE)) | |
 | Public repository and documentation | Done | |
-| Working prototype | Not started (Phase 1) | WP04 to WP06 |
+| Working prototype | Planned for 30 June 2027 ([Phase 1 delivery plan](phase-1-delivery-plan.md)) | WP04 to WP06 |
 | Early results or proof points | Not started (needs prototype) | WP07, WP11 |
 | Privacy and data protection approach | Designed ([ADR-003](../architecture/decision-records/ADR-003-personal-information-off-chain.md)), assessment not started | WP12 |
 | Team beyond the founder | Not started | [Roles](roles.md) |
