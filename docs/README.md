@@ -10,6 +10,14 @@ These docs are the source of truth for the ACB System. Code is derived from them
 4. [Architecture](architecture/architecture.md): components, data flow and trust model.
 5. [Security and threat model](architecture/security.md): how the system can be attacked, including by insiders.
 
+## Project
+
+| Document | Purpose |
+|----------|---------|
+| [Volunteer roles and work packages](project/roles.md) | Who is needed, for what, and on what terms |
+| [Volunteer outreach](project/outreach.md) | Message templates for recruiting volunteers |
+| [Funding](project/funding.md) | Funding readiness and opportunities |
+
 ## Decisions
 
 Architecture Decision Records (ADRs) live in [decision-records](architecture/decision-records/).

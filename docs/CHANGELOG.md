@@ -1,5 +1,12 @@
 # Documentation Changelog
 
+## 2026-12-22
+
+- Added [Volunteer roles and work packages](project/roles.md): 12 roles, 12 work packages, volunteer terms including conflict of interest declarations, and onboarding steps.
+- Added [Volunteer outreach](project/outreach.md) with LinkedIn message templates.
+- Added [Funding](project/funding.md) with a readiness checklist and the UNICEF Venture Fund blockchain call (closed 10 March 2026).
+- Linked open questions Q6 and Q7 to the funding document.
+
 ## 2026-11-05 (contributor guide)
 
 - Added the [Contributing guide](../CONTRIBUTING.md) and a pull request template.

@@ -110,11 +110,14 @@ The project follows a documentation-first approach. The documentation is the sou
 | [Architecture](docs/architecture/architecture.md) | Components, data flow and data storage |
 | [Threat model](docs/architecture/security.md) | Threats, controls and known limitations |
 | [Decision records](docs/architecture/decision-records/) | Recorded architecture and product decisions |
+| [Volunteer roles](docs/project/roles.md) and [Funding](docs/project/funding.md) | Work distribution, volunteer terms and funding readiness |
 | Domain rules | [Spend ledger](docs/domains/spend/rules.md), [Sources](docs/domains/sources/rules.md), [Tenders](docs/domains/tenders/rules.md), [Evidence](docs/domains/evidence/rules.md), [Flags](docs/domains/flags/rules.md), [Disclosure](docs/domains/disclosure/rules.md) |
 
 ## Contributing
 
 Contributions are welcome from developers, security reviewers, construction and procurement professionals, legal experts, data specialists, journalists and community organisations.
+
+The project is recruiting volunteers for specific roles, listed with time commitments in [Volunteer roles and work packages](docs/project/roles.md).
 
 Please read the [Contributing guide](CONTRIBUTING.md) before opening an issue or pull request. It covers the documentation-first workflow, writing standards, decision records, Rule IDs and review requirements.
 

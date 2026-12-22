@@ -30,6 +30,8 @@ The project is at the concept stage. Most useful contributions right now are to 
 | Data specialists and journalists | Identify and assess public data sources for the [Sources rules](docs/domains/sources/rules.md). |
 | Community organisations | Help shape the watchdog programme in the [Evidence rules](docs/domains/evidence/rules.md). |
 
+The specific roles the project is recruiting for, with time commitments and volunteer terms, are listed in [Volunteer roles and work packages](docs/project/roles.md).
+
 If you are unsure where your contribution fits, open an issue and describe what you would like to do.
 
 ## How the project works: documentation first

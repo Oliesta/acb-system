@@ -1,0 +1,71 @@
+# Volunteer Roles and Work Packages
+
+Status: Proposed. Owner: @Oliesta.
+
+This document splits the work into **roles** (who) and **work packages** (what). Use it when recruiting volunteers, for example through LinkedIn, so every request names one role, one work package and a fixed time commitment. Message templates are in [Volunteer outreach](outreach.md).
+
+## Principles
+
+- **Small, time-boxed asks.** Volunteers commit to a work package for a set period, not to the project open-ended.
+- **Every deliverable lands in the repository.** Work is done through pull requests and follows the [Contributing guide](../../CONTRIBUTING.md).
+- **Docs first.** Most work packages produce or check documentation before any code.
+- **Phase 1 first.** Recruit for the [Phase 1 prototype](../context/overview.md#phased-plan) before anything else. It is also the main requirement for funding (see [Funding](funding.md)).
+
+## Roles
+
+| ID | Role | Phase needed | Commitment (proposed) | Skills |
+|----|------|--------------|-----------------------|--------|
+| R01 | Project coordinator | Now | Maintainer | Planning, outreach, decisions. Held by @Oliesta |
+| R02 | Technical lead and co-maintainer | Now | 4 to 6 hours a week, 6 months | Software architecture, code review. Acts as second reviewer |
+| R03 | Backend developer | Phase 1 | 4 hours a week, 3 months | API and database development |
+| R04 | Frontend developer | Phase 1 | 4 hours a week, 3 months | Web development, accessible design |
+| R05 | Blockchain engineer | Phase 1 | 2 to 4 hours a week, 2 months | Public chains, Merkle trees, key management |
+| R06 | Legal adviser (pro bono) | Now | 2 hours a week, 3 months | South African company law, POPIA, defamation |
+| R07 | Quantity surveyor or construction cost professional | Phase 1 | 2 hours a week, 2 months | Bills of quantities, construction pricing |
+| R08 | Security reviewer | Phase 1 | 8 to 12 hours in total per review | Threat modelling, application security |
+| R09 | Data engineer | Phase 1 | 4 hours a week, 2 months | Web data collection, open data standards (OCDS) |
+| R10 | UX and content designer | Phase 1 | 2 to 4 hours a week, 2 months | Plain-language design, mobile-first interfaces |
+| R11 | Funding and grant lead | Now | 2 hours a week, ongoing | Grant writing, donor research |
+| R12 | Community partnerships lead | Phase 2 | 2 to 4 hours a week, 6 months | Community organising, civil society networks |
+
+## Work packages
+
+Each work package has one owning role, clear deliverables and the docs it updates.
+
+| ID | Work package | Owner | Deliverables | Docs updated | Depends on |
+|----|--------------|-------|--------------|--------------|------------|
+| WP01 | Legal entity and funding eligibility | R06, R11 | Recommendation on entity type (non-profit company, trust or company) and what each means for funding eligibility | [Overview](../context/overview.md) Q6, Q7 | None |
+| WP02 | Legal review of the publishing model | R06 | Written advice on defamation, POPIA basis for processing and the POPIA journalism exclusion | Overview Q5, [Flags rules](../domains/flags/rules.md) | None |
+| WP03 | Architecture review and technology choices | R02 | ADRs for language, framework, database and hosting | New ADRs | None |
+| WP04 | Spend ledger service | R03 | Ledger API with budget lines, spend entries, ACB references and tests named after SPD rules | [Spend ledger rules](../domains/spend/rules.md) | WP03 |
+| WP05 | Public portal and reference lookup | R04, R10 | Contract page, ledger view, ACB reference lookup | [Disclosure rules](../domains/disclosure/rules.md) | WP03, WP04 |
+| WP06 | Anchoring | R05 | Chain recommendation (Q3), anchoring service, public verification steps | [ADR-002](../architecture/decision-records/ADR-002-public-chain-anchoring.md) | WP03 |
+| WP07 | Realistic stadium example | R07 | Bill of quantities for the [stadium example](../context/example-stadium.md), benchmark unit prices, review of thresholds for flags F08 and F14 | Stadium example, Flags rules | None |
+| WP08 | Public data sources | R09 | Assessment of the eTender Publication Portal and other sources (Q2), one working collector | [Sources rules](../domains/sources/rules.md) | WP03 |
+| WP09 | Security review | R08 | Review of the threat model and prototype, rules for T12 and T18 | [Threat model](../architecture/security.md) | WP04 |
+| WP10 | Funding pipeline | R11 | Maintained funding list and application drafts | [Funding](funding.md) | WP01 |
+| WP11 | Pilot partner search | R12, R01 | Shortlist of pilot projects, contractors and community partners (Q4, Q8) | Overview | Phase 1 complete |
+| WP12 | POPIA impact assessment | R06 | Completed assessment (PRV-004) | [ADR-003](../architecture/decision-records/ADR-003-personal-information-off-chain.md) | WP02 |
+
+### Minimum team for Phase 1
+
+Recruit these first: **R02, R03, R04, R06 and R07**. With them, WP01 to WP05 and WP07 can run in parallel, and the prototype can be shown to funders and pilot partners.
+
+## Volunteer terms
+
+Every volunteer agrees to these terms before starting work:
+
+- **Unpaid.** The role is voluntary. No payment, equity or future employment is promised.
+- **Licence.** Contributions are licensed under the project's [MIT Licence](../../LICENSE).
+- **Conflict of interest.** Volunteers MUST declare any current work for a public body, a bidder on public tenders or a political party. A declared conflict does not exclude someone, but they MUST NOT work on flags, sources or pilot selection that involve that organisation.
+- **Representation.** Volunteers MUST NOT speak for the project to government, funders or the media without the coordinator's approval.
+- **No real data.** Volunteers MUST use invented names and figures in examples and tests, and MUST NOT name or accuse individuals.
+- **Credit.** Volunteers are credited in the repository and can ask the coordinator for a reference letter describing their contribution.
+- **Stepping back.** A volunteer can step back at any time and should hand over their work in progress.
+
+## Onboarding steps
+
+1. Read the [README](../../README.md), the [Overview](../context/overview.md) and the [Contributing guide](../../CONTRIBUTING.md).
+2. Confirm the volunteer terms and declare any conflict of interest to the coordinator.
+3. Receive a GitHub issue for the assigned work package, with its deliverables and end date.
+4. Agree a check-in rhythm with the coordinator (proposed: 30 minutes every 2 weeks).

@@ -99,5 +99,5 @@ Owned by the maintainer. Each MUST be answered before the phase named.
 | Q4 | Which province for Phase 1, and which pilot project, contractor and community partner for Phase 2? | Phase 1 and 2 |
 | Q8 | Will the pilot contractor take part voluntarily, or will the funder or municipality make it a contract condition? | Phase 2 |
 | Q5 | Legal review: defamation risk of flags, POPIA basis for processing supplier and payroll data, and whether the journalism exclusion in POPIA applies. | Phase 2 |
-| Q6 | Which legal entity (for example a non-profit company or trust) will operate the platform, hold data and receive grants? | Phase 1 |
-| Q7 | Funding policy: from whom will the project accept funding, given [IND-004](../architecture/decision-records/ADR-005-independent-transparency-platform.md)? | Phase 1 |
+| Q6 | Which legal entity (for example a non-profit company or trust) will operate the platform, hold data and receive grants? Funder eligibility depends on the answer, see [Funding](../project/funding.md). | Phase 1 |
+| Q7 | Funding policy: from whom will the project accept funding, given [IND-004](../architecture/decision-records/ADR-005-independent-transparency-platform.md)? Opportunities are tracked in [Funding](../project/funding.md). | Phase 1 |
