@@ -26,7 +26,7 @@ The date is proposed. It assumes the minimum team is in place by 28 February 202
 | Flags | F10 (unaccounted funds), F11 (late entries), F12 (large reallocation), F13 (disputed entry) | [Flags rules](../domains/flags/rules.md) |
 | Anchoring | Platform-wide root per anchor through OpenTimestamps, completed proofs published | LED-001 to LED-008 |
 | Verification | Downloadable batches, published verifier and verification steps | LED-003, LED-008 |
-| Public data | One collector loading published tender and award data for one province, shown read-only | SRC-001 to SRC-004 |
+| Public data | One collector loading published tender and award data for the Western Cape, shown read-only | SRC-001 to SRC-004 |
 
 ### Out of scope
 
@@ -89,7 +89,7 @@ A work package is accepted when every criterion is met and the technical lead (R
 | WP05 Portal | A visitor without an account can open the stadium contract, see every line and entry, look up a reference, and see the unaccounted balance and flags F10 to F13. The pages work on a phone screen 360 pixels wide. No personal information appears on any page (DSC-002 scan passes). |
 | WP06 Anchoring | Batches are submitted to at least 2 calendars every 24 hours and within 1 hour of a Paid entry. Proofs are completed within 48 hours. An alert fires when a proof is unconfirmed after 24 hours. The verifier and instructions are published. |
 | WP07 Stadium example | A bill of quantities for the R10,000,000 stadium, benchmark unit prices for at least 10 common materials, and reviewed thresholds for flags F08 and F14. |
-| WP08 Public data | One collector loads at least 12 months of published awards for one province, with a source and snapshot for every record (SRC-002, SRC-003). Written confirmation from National Treasury is on file, or the fallback in [SPIKE-004](../../spikes/004-etender-data/README.md#recommendation-for-wp08) is used. No personal information is published (SRC-008). |
+| WP08 Public data | One collector loads at least 12 months of published awards for the Western Cape, with a source and snapshot for every record (SRC-002, SRC-003). Written confirmation from National Treasury is on file, or the fallback in [SPIKE-004](../../spikes/004-etender-data/README.md#recommendation-for-wp08) is used. No personal information is published (SRC-008). |
 | WP09 Security review | Written review of the prototype and threat model. Every high-severity finding is fixed or has an accepted plan before M5. Rules for threats T12 and T18 are written. |
 | WP10 Funding | Funding list kept current. A draft application ready for the next suitable call. |
 | WP12 POPIA assessment | Started before M5, with the personal information in Phases 1 and 2 listed. Completion is required before Phase 2, not Phase 1. |

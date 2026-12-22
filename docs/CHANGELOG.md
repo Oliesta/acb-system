@@ -1,5 +1,10 @@
 # Documentation Changelog
 
+## 2026-12-22 (National Treasury letter)
+
+- Western Cape confirmed by the maintainer as the Phase 1 province (Q4).
+- Drafted the [letter to National Treasury](project/national-treasury-letter.md) asking to collect the eTender award list and reporting the amount fault (Q10). Not sent.
+
 ## 2026-12-22 (SPIKE-004)
 
 - ADR-009 accepted by the maintainer.

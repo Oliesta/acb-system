@@ -18,6 +18,7 @@ These docs are the source of truth for the ACB System. Code is derived from them
 | [Volunteer outreach](project/outreach.md) | Message templates for recruiting volunteers |
 | [Funding](project/funding.md) | Funding readiness and opportunities |
 | [Phase 1 delivery plan](project/phase-1-delivery-plan.md) | Prototype scope, milestones, acceptance criteria, risks and budget |
+| [Letter to National Treasury](project/national-treasury-letter.md) | Request to collect eTender award data, and report of the amount fault |
 | [Repository settings](project/repository.md) | GitHub description, topics and features |
 
 ## Spikes
