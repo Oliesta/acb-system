@@ -1,6 +1,6 @@
 # SPIKE-002: Anchoring to a public blockchain
 
-Status: Complete (anchor proof pending Bitcoin confirmation)
+Status: Complete (anchor confirmed in Bitcoin block 981179)
 Date: 2026-12-22
 Owner: @Oliesta
 Time box: 1 day
@@ -53,7 +53,7 @@ Recommendation: **anchor through OpenTimestamps to Bitcoin.** Recorded as [ADR-0
 
 | # | Answer |
 |---|--------|
-| A1 | **Yes.** `anchor-0001.json` was submitted to 4 calendars. Its proof is `anchor-0001.json.ots`. It is pending until Bitcoin confirms, usually within a few hours. |
+| A1 | **Yes.** `anchor-0001.json` was submitted to 4 calendars. Its proof is `anchor-0001.json.ots`. It was submitted on 22 December 2026 at about 13:10 UTC and is confirmed in Bitcoin block 981179, with a block time of 13:37 UTC the same day. The completed proof is stored in the repository, and `verify.py` confirms it against the block header. |
 | A2 | **Cheap on every option.** See the cost table below. |
 | A3 | Base and Polygon: seconds to minutes. Bitcoin: about an hour for an own transaction, a few hours through OpenTimestamps calendars. |
 | A4 | **Yes.** `verify.py` uses only the published files and a public block explorer. It checks every signature, rebuilds the Merkle root, matches the anchor record to the proof, and matches the proof to the real Bitcoin block header. |

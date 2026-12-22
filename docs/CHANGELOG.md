@@ -1,5 +1,9 @@
 # Documentation Changelog
 
+## 2026-12-22 (first anchor confirmed)
+
+- The [SPIKE-002](../spikes/002-anchoring/README.md) test anchor is confirmed in Bitcoin block 981179. The completed proof is stored in the repository.
+
 ## 2026-12-22 (Phase 3 flags)
 
 - Phase 3 starts with flags F09, F02 and F04, decided by the maintainer. Answers open question Q11.
