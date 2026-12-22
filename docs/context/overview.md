@@ -71,7 +71,7 @@ Proposed targets, to be confirmed before Phase 1 ends.
 |---------|-----------------|
 | Pilot spend entries recorded within 5 working days | 95% or more |
 | Pilot funds in that are accounted for by spend entries | 95% or more at all times |
-| Pilot spend entries over R100,000 confirmed by payee | 80% or more |
+| Pilot spend entries over R100,000 independently confirmed by payee | 80% or more |
 | Time from source publication to portal | 24 hours or less |
 | Facts on the portal with a source and snapshot | 100% |
 | Flags withdrawn as wrongly calculated | Under 2% |
@@ -97,6 +97,7 @@ Owned by the maintainer. Each MUST be answered before the phase named.
 | Q2 | Does the eTender Publication Portal provide machine-readable award data (for example OCDS)? | Phase 1 |
 | Q3 | Which public chain do we anchor to? Proposed answer: Bitcoin through OpenTimestamps, see [ADR-008](../architecture/decision-records/ADR-008-anchor-with-opentimestamps.md). | Phase 1 |
 | Q4 | Which province for Phase 1, and which pilot project, contractor and community partner for Phase 2? | Phase 1 and 2 |
+| Q9 | Where can supplier contact details come from, if not from the contractor? Ask National Treasury and the CIPC. See [SPIKE-003](../../spikes/003-confirmation-trust/README.md). | Phase 2 |
 | Q8 | Will the pilot contractor take part voluntarily, or will the funder or municipality make it a contract condition? | Phase 2 |
 | Q5 | Legal review: defamation risk of flags, POPIA basis for processing supplier and payroll data, and whether the journalism exclusion in POPIA applies. | Phase 2 |
 | Q6 | Which legal entity (for example a non-profit company or trust) will operate the platform, hold data and receive grants? Funder eligibility depends on the answer, see [Funding](../project/funding.md). | Phase 1 |

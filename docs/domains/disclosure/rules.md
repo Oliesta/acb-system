@@ -11,7 +11,7 @@ Decides what the Glass Pipe portal and open data API show.
 - DSC-005: Every flag MUST appear with its explanation, its definition version and any reply (see [Flags rules](../flags/rules.md)).
 - DSC-006: Each page MUST link to the on-chain anchor that covers its data.
 - DSC-007: Every page MUST state that flags are indicators for review, not findings of wrongdoing.
-- DSC-008: Payroll MUST only be shown as totals and worker counts per pay period ([SPD-017](../spend/rules.md)).
+- DSC-008: Payroll MUST only be shown as totals and worker counts per pay period, and only for groups large enough under [SPD-022](../spend/rules.md).
 - DSC-009: The portal MUST offer an ACB reference lookup that anyone can use without an account ([SPD-014](../spend/rules.md)).
 
 ## Edge Cases

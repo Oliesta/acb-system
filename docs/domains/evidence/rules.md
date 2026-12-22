@@ -16,7 +16,7 @@ Receives and moderates community observations, and runs the community watchdog p
 - EVD-007: Watchdog identity MUST NOT be published or shared with suppliers or public bodies.
 - EVD-008: Observations MUST describe what was seen, not accuse people. Moderators MUST remove accusations, names and personal information before publication.
 - EVD-009: Observations SHOULD record what can be counted, such as workers on site and visible stages of work, so they can be compared with the [spend ledger](../spend/rules.md) (flag F14).
-- EVD-010: A dispute made by a payee or worker with their own confirmation code or payslip reference counts as verified for flag F13, because only the holder has that code.
+- EVD-010: A dispute made with a payee code or payslip reference MAY raise flag F13 without moderation. It MUST be worded as a claim and show how the response was obtained ([SPD-015](../spend/rules.md)). A code or reference MUST NOT be treated as proof of identity, because the contractor may also hold it.
 
 ## Edge Cases
 - **Photo shows a person:** faces and number plates MUST be blurred on the public copy.

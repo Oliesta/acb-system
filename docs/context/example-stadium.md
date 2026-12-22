@@ -37,7 +37,7 @@ A municipality awards R10,000,000 to a contractor to build a stadium in a villag
 2. They record a spend entry: line 3, R190,000 including VAT, payee "Example Building Supplies (Pty) Ltd", 2,000 bags at R95 each. The ledger issues **ACB-2026-STD01-000123-6**. Stage: Committed.
 3. The supplier puts ACB-2026-STD01-000123-6 on their invoice.
 4. The contractor pays and uploads the proof of payment. Stage: Paid. The line 3 balance drops to R2,310,000.
-5. The supplier looks up the reference on the portal and confirms the amount. The entry is marked confirmed.
+5. The platform sends the supplier a code, using contact details that did not come from the contractor. The supplier confirms the amount, and the entry is marked as independently confirmed.
 6. That night the entry is included in a batch anchored on-chain.
 
 ## How irregularities show up

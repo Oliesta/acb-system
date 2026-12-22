@@ -18,7 +18,7 @@
 | **Observation** | A community report of what is visible at a project site. **Verified** when it meets [EVD-006](../domains/evidence/rules.md). |
 | **PAIA** | Promotion of Access to Information Act, 2000. Lets anyone request records from public bodies. |
 | **Payee** | The company (or payroll) that a spend entry pays. |
-| **Payee confirmation** | A payee confirming, with a private code, that a spend entry matches what they were paid. |
+| **Payee confirmation** | A response, given with a private code, that a spend entry matches what the payee was paid. **Independently confirmed** when the code went to a contact that did not come from the contractor. |
 | **Personal information** | As defined in POPIA. Includes names, ID numbers, contact details, bank details and images of identifiable people. |
 | **Public body** | A national or provincial department, municipality, public entity or state-owned company. |
 | **Reply** | A response from a named supplier or public body to a flag, shown next to it. |

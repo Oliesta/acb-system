@@ -41,7 +41,7 @@ python3 demo.py
 
 ## Result
 
-All 7 questions were answered. 35 tests pass, covering every rule listed above. The demo runs the stadium example end to end, including a disputed entry and detected tampering.
+All 7 questions were answered. The answer to S6 was later corrected. 35 tests pass, covering every rule listed above. The demo runs the stadium example end to end, including a disputed entry and detected tampering.
 
 ## Answers
 
@@ -52,7 +52,7 @@ All 7 questions were answered. 35 tests pass, covering every rule listed above. 
 | S3 | **Yes.** Each event is signed with an Ed25519 key. Changing an event, or re-signing it with another key, fails verification. |
 | S4 | **Yes.** Events are batched into a Merkle tree with a random value per leaf. Anyone holding one event, its random value and a short proof can check it against the anchored root. The anchor reveals nothing about the events. |
 | S5 | **Yes, after a fix.** Payroll is public as a total and a worker count, plus a commitment to the individual entries. Each worker can look up their own pay. See finding F2. |
-| S6 | **Yes.** Each entry has a private payee code. A matching code confirms or disputes the entry, and a dispute raises flag F13. |
+| S6 | **Partly (corrected by [SPIKE-003](../003-confirmation-trust/README.md)).** The code check works and a dispute raises flag F13. But this spike hands the code to the contractor, so it does not prove that the payee confirmed anything. |
 | S7 | **Yes.** A Merkle tree of 100,000 events builds in about 0.06 seconds, with a proof of 17 hashes. Anchoring every 24 hours, or within 1 hour of a payment (LED-002), is easily achievable. On-chain cost is one transaction per batch, whatever the batch size. |
 
 ## Findings

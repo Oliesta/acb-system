@@ -18,9 +18,9 @@ The date is proposed. It assumes the minimum team is in place by 28 February 202
 
 | Area | What the prototype does | Rules |
 |------|-------------------------|-------|
-| Spend ledger | Open a ledger, record funds in, spend entries, payroll, reallocations and reversals | SPD-001 to SPD-018 |
+| Spend ledger | Open a ledger, record funds in, spend entries, payroll, reallocations and reversals | SPD-001 to SPD-022 |
 | ACB references | Issue references with check characters. Public lookup without an account | SPD-009, SPD-014, DSC-009 |
-| Payee and worker checks | Payee confirm or dispute with a private code. Worker payslip lookup | SPD-015, SPD-018 |
+| Payee and worker checks | Payee confirm or dispute with a code sent by the platform, labelled by source. Search by company. Worker payslip lookup. Contacts are invented | SPD-015, SPD-018 to SPD-020 |
 | Contractor entry | One demo contractor account that records entries through a simple web form | SPD-007, SPD-013 |
 | Portal | Contract page with budget lines, entries, unaccounted balance and flags | DSC-001, DSC-005 to DSC-009 |
 | Flags | F10 (unaccounted funds), F11 (late entries), F12 (large reallocation), F13 (disputed entry) | [Flags rules](../domains/flags/rules.md) |
@@ -85,7 +85,7 @@ A work package is accepted when every criterion is met and the technical lead (R
 | WP01 Legal entity | Written comparison of at least 2 entity types, covering cost, governance and funder eligibility (including UNICEF Venture Fund). Coordinator records the decision as an ADR. |
 | WP02 Legal review | Written advice answering open question Q5. Any rule changes it requires are proposed as pull requests. |
 | WP03 Foundations | Accepted ADRs for language, database and hosting. Coding and testing standards in `docs/standards/`. Automated checks on every pull request: tests, link check and no em dashes. |
-| WP04 Ledger | Every SPD rule has at least one passing test named after it. Money uses exact decimals. All state changes are signed, append-only events. The [SPIKE-001](../../spikes/001-spend-ledger/README.md) findings are addressed. |
+| WP04 Ledger | Every SPD rule has at least one passing test named after it. Money uses exact decimals. All state changes are signed, append-only events. The [SPIKE-001](../../spikes/001-spend-ledger/README.md) and [SPIKE-003](../../spikes/003-confirmation-trust/README.md) findings are addressed. |
 | WP05 Portal | A visitor without an account can open the stadium contract, see every line and entry, look up a reference, and see the unaccounted balance and flags F10 to F13. The pages work on a phone screen 360 pixels wide. No personal information appears on any page (DSC-002 scan passes). |
 | WP06 Anchoring | Batches are submitted to at least 2 calendars every 24 hours and within 1 hour of a Paid entry. Proofs are completed within 48 hours. An alert fires when a proof is unconfirmed after 24 hours. The verifier and instructions are published. |
 | WP07 Stadium example | A bill of quantities for the R10,000,000 stadium, benchmark unit prices for at least 10 common materials, and reviewed thresholds for flags F08 and F14. |

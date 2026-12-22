@@ -28,6 +28,7 @@ Time-boxed technical experiments. Their code is throwaway; their findings feed t
 |-------|----------|--------|
 | [SPIKE-001](../spikes/001-spend-ledger/README.md) | Can the spend ledger, ACB references and anchoring work as designed? | Complete |
 | [SPIKE-002](../spikes/002-anchoring/README.md) | Which public chain should we anchor to, and what does it cost? | Complete |
+| [SPIKE-003](../spikes/003-confirmation-trust/README.md) | Can confirmations, keys and payroll totals be trusted? | Complete |
 
 ## Decisions
 
@@ -43,6 +44,7 @@ Architecture Decision Records (ADRs) live in [decision-records](architecture/dec
 | [ADR-006](architecture/decision-records/ADR-006-phased-rollout-independent.md) | Phased rollout for an independent platform | Proposed |
 | [ADR-007](architecture/decision-records/ADR-007-tender-spend-ledger.md) | Tender spend ledger with ACB references | Proposed |
 | [ADR-008](architecture/decision-records/ADR-008-anchor-with-opentimestamps.md) | Anchor to Bitcoin through OpenTimestamps | Accepted |
+| [ADR-009](architecture/decision-records/ADR-009-payee-confirmation-levels.md) | Show how each payee confirmation was obtained | Proposed |
 
 ## Domain rules
 

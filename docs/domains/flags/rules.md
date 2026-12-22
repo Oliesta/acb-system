@@ -34,7 +34,7 @@ Calculates and publishes risk indicators on contract records and spend ledgers. 
 | F12 | Large reallocation | A reallocation over 10% of a line's original budget ([SPD-004](../spend/rules.md)) |
 | F13 | Disputed entry | A payee or worker disputes the amount, payee or existence of a spend entry ([SPD-015](../spend/rules.md)) |
 | F14 | Spend ahead of progress | A line is more than 75% spent, or payroll worker counts are more than 2 times observed counts, while verified observations show the work has not reached that stage |
-| F15 | Unconfirmed payee | A spend entry over R100,000 not confirmed by its payee within 30 days |
+| F15 | Unconfirmed payee | A spend entry over R100,000 not independently confirmed ([SPD-015](../spend/rules.md)) within 30 days |
 | F16 | Not participating | A contract with no spend ledger, where participation was a contract condition |
 
 ## Edge Cases

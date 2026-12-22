@@ -1,5 +1,12 @@
 # Documentation Changelog
 
+## 2026-12-22 (SPIKE-003)
+
+- Ran [SPIKE-003](../spikes/003-confirmation-trust/README.md): attacks on payee confirmation, user keys and payroll totals. 19 tests pass.
+- Corrected the SPIKE-001 answer S6: contractors could confirm their own entries.
+- Proposed [ADR-009](architecture/decision-records/ADR-009-payee-confirmation-levels.md). Rewrote SPD-015 and EVD-010, added SPD-019 to SPD-022, and updated flag F15 and DSC-008.
+- Corrected threats T14, T15 and T18, and added T19. Added open question Q9.
+
 ## 2026-12-22 (technical lead and repository settings)
 
 - @Oliesta holds the technical lead role (R02) as well as coordinator (R01).

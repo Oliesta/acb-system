@@ -21,11 +21,12 @@ An independent transparency platform will have powerful enemies. The main risks 
 | T11 | Personal information leaks | No personal information on-chain. Automated scans of public files | [ADR-003](decision-records/ADR-003-personal-information-off-chain.md), [DSC-002](../domains/disclosure/rules.md) |
 | T12 | Admin or anchoring keys stolen | No anchoring key exists under [ADR-008](decision-records/ADR-008-anchor-with-opentimestamps.md). Admin keys in a managed key service. Admin actions need 2 people and are ledger events | To be written before Phase 1 |
 | T13 | Contractor records inflated amounts | Payees and workers can look up their reference and dispute it | [SPD-014](../domains/spend/rules.md), [SPD-015](../domains/spend/rules.md), flag F13 |
-| T14 | Contractor pays a fake or related company | New company check, payee confirmation, price comparison | Flags F03, F08, F15 |
-| T15 | Ghost workers on payroll | Worker counts compared with site observations. Each worker gets a private reference | [SPD-018](../domains/spend/rules.md), flag F14 |
+| T14 | Contractor pays a fake or related company, or confirms its own entries | Codes sent by the platform, confirmation source shown, new company check, price comparison. A colluding supplier can still confirm | [SPD-015, SPD-019, SPD-020](../domains/spend/rules.md), flags F03, F08, F15 |
+| T15 | Ghost workers on payroll | Worker counts compared with site observations. Payslip references do not help, because the contractor holds them too | Flag F14 |
 | T16 | Contractor simply does not record spending | Unaccounted balance is public | [SPD-016](../domains/spend/rules.md), flag F10 |
 | T17 | One ACB reference reused on several invoices | Every reference is unique, reuse is flagged | [SPD-INV-3](../domains/spend/rules.md) |
-| T18 | Contractor account taken over | Entries signed per user, 2-step sign-in, unusual activity alerts | To be written before Phase 2 |
+| T18 | Contractor account taken over | A key per user, revoked by 2 admins, with later entries marked as suspect. 2-step sign-in and activity alerts | [SPD-021](../domains/spend/rules.md). Sign-in and alert rules to be written before Phase 2 |
+| T19 | Payroll totals reveal one person's wage | Totals held until 5 different people are included. Comparing months remains a risk | [SPD-022](../domains/spend/rules.md), WP12 |
 
 ## Takedown process
 
@@ -38,6 +39,7 @@ An independent transparency platform will have powerful enemies. The main risks 
 
 - It cannot stop a payment or an award. It can only make problems visible.
 - It cannot see what is never published, recorded or observed. Spending a contractor never records shows only as an unaccounted balance.
+- It cannot detect a supplier and contractor who agree on the same false entry. Only prices, site observations and bank records can point to that.
 - It cannot prove wrongdoing. Flags point to where people with authority should look.
 
 ## Review requirements
