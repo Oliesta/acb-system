@@ -1,5 +1,5 @@
 # ADR-009: Show how each payee confirmation was obtained
-Status: Proposed
+Status: Accepted
 Date: 2026-12-22
 Owner: @Oliesta
 

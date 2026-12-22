@@ -42,7 +42,7 @@ Each work package has one owning role, clear deliverables and the docs it update
 | WP05 | Public portal and reference lookup | R04, R10 | Contract page, ledger view, ACB reference lookup | [Disclosure rules](../domains/disclosure/rules.md) | WP03, WP04 |
 | WP06 | Anchoring | R05 | Anchoring service following [ADR-008](../architecture/decision-records/ADR-008-anchor-with-opentimestamps.md) and [SPIKE-002](../../spikes/002-anchoring/README.md), with a platform-wide root per anchor and published verification steps | [ADR-002](../architecture/decision-records/ADR-002-public-chain-anchoring.md) | WP03 |
 | WP07 | Realistic stadium example | R07 | Bill of quantities for the [stadium example](../context/example-stadium.md), benchmark unit prices, review of thresholds for flags F08 and F14 | Stadium example, Flags rules | None |
-| WP08 | Public data sources | R09 | Assessment of the eTender Publication Portal and other sources (Q2), one working collector | [Sources rules](../domains/sources/rules.md) | WP03 |
+| WP08 | Public data sources | R09 | One working collector, following the [SPIKE-004](../../spikes/004-etender-data/README.md) recommendation (Q2, Q10) | [Sources rules](../domains/sources/rules.md) | WP03 |
 | WP09 | Security review | R08 | Review of the threat model and prototype, rules for T12 and T18 | [Threat model](../architecture/security.md) | WP04 |
 | WP10 | Funding pipeline | R11 | Maintained funding list and application drafts | [Funding](funding.md) | WP01 |
 | WP11 | Pilot partner search | R12, R01 | Shortlist of pilot projects, contractors and community partners (Q4, Q8) | Overview | Phase 1 complete |

@@ -1,5 +1,13 @@
 # Documentation Changelog
 
+## 2026-12-22 (SPIKE-004)
+
+- ADR-009 accepted by the maintainer.
+- Ran [SPIKE-004](../spikes/004-etender-data/README.md): quality of published eTender award data. Answers open question Q2. Award amounts in the official open data feed are 10 or 100 times too high in almost every record compared, and most awards are missing.
+- Proposed rules SRC-007 to SRC-010: unconfirmed amounts, personal information in snapshots, wording for missing records, and failed retrievals.
+- Added data readiness for flags F01 to F09. Only F09 is ready.
+- Proposed Western Cape for Phase 1. Added open questions Q10 and Q11, and updated WP08 and risk D6.
+
 ## 2026-12-22 (SPIKE-003)
 
 - Ran [SPIKE-003](../spikes/003-confirmation-trust/README.md): attacks on payee confirmation, user keys and payroll totals. 19 tests pass.

@@ -13,11 +13,17 @@ Collects procurement data from public sources, keeps snapshots, and records wher
 - SRC-004: If a source changes or removes a record already collected, that change MUST be recorded as a new event and shown on the portal.
 - SRC-005: Collectors MUST respect each source's terms of use and robots rules, and MUST NOT send more than 1 request per second to any single source. (Proposed limit.)
 - SRC-006: Voluntarily shared data MUST be labelled as such, and MUST NOT overwrite data from an independent public source.
+- SRC-007: A monetary value MUST be shown exactly as the source published it. It MUST NOT be used in a flag or a total until it agrees with a second source or a person has checked it. (Proposed. See [SPIKE-004](../../../spikes/004-etender-data/README.md).)
+- SRC-008: Names, email addresses and phone numbers of individuals MUST be removed before a source record or snapshot is published. The unredacted snapshot is kept with restricted access as proof (SRC-003). (Proposed.)
+- SRC-009: A record that cannot be found MUST be described as "not found in" the named source. It MUST NOT be described as not existing, not advertised or not awarded. (Proposed.)
+- SRC-010: A failed or incomplete retrieval MUST NOT be recorded as a change or removal at the source. (Proposed.)
 
 ## Initial sources (to be confirmed)
 | Source | What it provides |
 |--------|------------------|
-| eTender Publication Portal | Tender notices and awards |
+| eTender Publication Portal award list | Tender notices and awards. Recommended for WP08, once National Treasury confirms it may be collected |
+| National Treasury open data feed (OCDS) | Tender notices and awards. Cross-check only: award amounts are unreliable, see [SPIKE-004](../../../spikes/004-etender-data/README.md) |
+| National Treasury procurement payments data | Payments to suppliers by national and provincial departments. To be assessed |
 | Public body websites | Award notices, bid committee results, deviation reports |
 | National Treasury budget and municipal finance publications | Budgets and spending reports |
 | Auditor-General reports | Irregular expenditure findings |
@@ -32,12 +38,12 @@ Collects procurement data from public sources, keeps snapshots, and records wher
 - **Same record from two sources:** linked as one record with two sources.
 
 ## Acceptance Criteria
-- For any fact on the portal, a user can open its source reference and the archived snapshot.
+- For any fact on the portal, a user can open its source reference and the archived snapshot, with personal information removed (SRC-008).
 
 ## Rule Ownership
 | Rule ID | Module | Test |
 |---------|--------|------|
-| SRC-001 to SRC-006 | Source collectors, Snapshot archive | Planned |
+| SRC-001 to SRC-010 | Source collectors, Snapshot archive | Planned |
 
 ## Owner
 @Oliesta

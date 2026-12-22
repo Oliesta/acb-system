@@ -1,0 +1,144 @@
+{
+  "measured_on": "2026-12-22",
+  "registry_2025": {
+    "tenders": 7214,
+    "tenders_with_award": 1987,
+    "awards": 2043,
+    "awards_with_date": 0,
+    "awards_with_items": 0,
+    "suppliers_with_registration_number": 0,
+    "award_amount_over_1bn": 212,
+    "award_amount_compared_with_contract": {
+      "10 times": 142,
+      "100 times": 147,
+      "zero or unreadable": 59,
+      "other": 62,
+      "same": 3
+    },
+    "contracts": 413,
+    "contracts_with_placeholder_end_date": 76,
+    "contracts_with_amendments": 0,
+    "tenders_with_bidder_list": 434,
+    "tenders_with_buyer_contact_person": 7213,
+    "supplier_contacts": 2043,
+    "supplier_contacts_on_buyer_email_domain": 1868,
+    "province_tenders_and_awarded": {
+      "Eastern Cape": [
+        823,
+        309
+      ],
+      "Free State": [
+        345,
+        53
+      ],
+      "Gauteng": [
+        1633,
+        357
+      ],
+      "KwaZulu-Natal": [
+        962,
+        196
+      ],
+      "Limpopo": [
+        480,
+        128
+      ],
+      "Mpumalanga": [
+        382,
+        47
+      ],
+      "National": [
+        780,
+        268
+      ],
+      "North West": [
+        234,
+        51
+      ],
+      "Northern Cape": [
+        220,
+        43
+      ],
+      "Western Cape": [
+        1355,
+        535
+      ]
+    }
+  },
+  "portal_sample": {
+    "awarded_tenders_sampled": 1000,
+    "with_province": 1000,
+    "with_award_date": 998,
+    "with_bidder_list": 322,
+    "with_one_bidder_listed": 77,
+    "with_contact_person": 1000,
+    "awards": 2439,
+    "awards_zero_amount": 274,
+    "awards_amount_above_0_below_1000": 769,
+    "days_from_award_to_capture_median_and_90th_percentile": [
+      16,
+      316
+    ]
+  },
+  "portal_against_registry": {
+    "portal_awarded_tenders": 1000,
+    "found_in_feed": 183,
+    "found_with_award": 173,
+    "feed_amount_compared_with_portal": {
+      "10 times": 68,
+      "100 times": 72,
+      "same": 1
+    }
+  },
+  "official_files": {
+    "2025-03": {
+      "tenders": 885,
+      "days_covered": 13,
+      "first_day": "2025-03-20",
+      "with_province": 0,
+      "compared": {
+        "portal_awarded_tenders": 250,
+        "found_in_feed": 121,
+        "found_with_award": 87,
+        "feed_amount_compared_with_portal": {
+          "10 times": 45,
+          "100 times": 24
+        }
+      }
+    },
+    "2025-12": {
+      "tenders": 151,
+      "days_covered": 12,
+      "first_day": "2025-12-15",
+      "with_province": 0,
+      "compared": {
+        "portal_awarded_tenders": 250,
+        "found_in_feed": 0,
+        "found_with_award": 0,
+        "feed_amount_compared_with_portal": {}
+      }
+    },
+    "2026-05": {
+      "tenders": 434,
+      "days_covered": 6,
+      "first_day": "2026-05-27",
+      "with_province": 0,
+      "compared": {
+        "portal_awarded_tenders": 250,
+        "found_in_feed": 8,
+        "found_with_award": 5,
+        "feed_amount_compared_with_portal": {
+          "100 times": 2,
+          "10 times": 1
+        }
+      }
+    }
+  },
+  "api_http_status": {
+    "2026-10-01 to 2026-10-31, page size 1": 200,
+    "2026-10-01 to 2026-10-31, page size 50": 500,
+    "2026-12-01 to 2026-12-21, page size 50": 200,
+    "2025-03-01 to 2025-03-31, page size 10": 500,
+    "2025-03-01 to 2025-03-31, page size 1000": 500
+  }
+}

@@ -37,8 +37,20 @@ Calculates and publishes risk indicators on contract records and spend ledgers. 
 | F15 | Unconfirmed payee | A spend entry over R100,000 not independently confirmed ([SPD-015](../spend/rules.md)) within 30 days |
 | F16 | Not participating | A contract with no spend ledger, where participation was a contract condition |
 
+### Data readiness for F01 to F09
+
+Measured in [SPIKE-004](../../../spikes/004-etender-data/README.md) on published eTender data.
+
+| Readiness | Flags | What is missing |
+|-----------|-------|-----------------|
+| Ready | F09 | Nothing. Needs our own snapshots |
+| Partly ready | F02, F04 | F02: proof that bidder lists are complete. F04: supplier matching and procurement thresholds |
+| Not ready | F01, F03, F05, F06, F07, F08 | F01: complete notices. F03: company registration dates. F05: variations. F06: completion dates. F07: community observations. F08: unit prices |
+
+A flag that is not ready MUST NOT be published (see Missing data below).
+
 ## Edge Cases
-- **Missing data:** a flag that needs data that is not published MUST NOT fire. Missing publication may be its own flag (F01).
+- **Missing data:** a flag that needs data that is not published MUST NOT fire. Missing publication may be its own flag (F01), but only where the source is known to be complete ([SRC-009](../sources/rules.md)).
 - **Reply disputes the facts:** the flag stays, the reply is shown, and the facts are rechecked within 10 working days.
 - **Legal demand to remove:** handled under the takedown process in [security.md](../../architecture/security.md), never by silent removal.
 

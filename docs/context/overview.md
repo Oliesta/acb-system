@@ -94,10 +94,12 @@ Owned by the maintainer. Each MUST be answered before the phase named.
 | # | Question | Needed before |
 |---|----------|---------------|
 | Q1 | What is a sourced, citable figure for annual procurement losses? | Any public pitch |
-| Q2 | Does the eTender Publication Portal provide machine-readable award data (for example OCDS)? | Phase 1 |
+| Q2 | Does the eTender Publication Portal provide machine-readable award data (for example OCDS)? Answered: yes, but award amounts in the open data feed are unreliable and many awards are missing. See [SPIKE-004](../../spikes/004-etender-data/README.md). | Phase 1 |
 | Q3 | Which public chain do we anchor to? Proposed answer: Bitcoin through OpenTimestamps, see [ADR-008](../architecture/decision-records/ADR-008-anchor-with-opentimestamps.md). | Phase 1 |
-| Q4 | Which province for Phase 1, and which pilot project, contractor and community partner for Phase 2? | Phase 1 and 2 |
+| Q4 | Which province for Phase 1, and which pilot project, contractor and community partner for Phase 2? Proposed province: Western Cape, see [SPIKE-004](../../spikes/004-etender-data/README.md). | Phase 1 and 2 |
 | Q9 | Where can supplier contact details come from, if not from the contractor? Ask National Treasury and the CIPC. See [SPIKE-003](../../spikes/003-confirmation-trust/README.md). | Phase 2 |
+| Q10 | Will National Treasury confirm that the eTender Portal award list may be collected, and correct the amounts in its open data feed? | Start of WP08 |
+| Q11 | Should Phase 3 be limited to the flags that published data can support, or wait for more data sources? See [data readiness](../domains/flags/rules.md#data-readiness-for-f01-to-f09). | Phase 3 |
 | Q8 | Will the pilot contractor take part voluntarily, or will the funder or municipality make it a contract condition? | Phase 2 |
 | Q5 | Legal review: defamation risk of flags, POPIA basis for processing supplier and payroll data, and whether the journalism exclusion in POPIA applies. | Phase 2 |
 | Q6 | Which legal entity (for example a non-profit company or trust) will operate the platform, hold data and receive grants? Funder eligibility depends on the answer, see [Funding](../project/funding.md). | Phase 1 |

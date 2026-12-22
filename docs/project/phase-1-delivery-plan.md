@@ -89,7 +89,7 @@ A work package is accepted when every criterion is met and the technical lead (R
 | WP05 Portal | A visitor without an account can open the stadium contract, see every line and entry, look up a reference, and see the unaccounted balance and flags F10 to F13. The pages work on a phone screen 360 pixels wide. No personal information appears on any page (DSC-002 scan passes). |
 | WP06 Anchoring | Batches are submitted to at least 2 calendars every 24 hours and within 1 hour of a Paid entry. Proofs are completed within 48 hours. An alert fires when a proof is unconfirmed after 24 hours. The verifier and instructions are published. |
 | WP07 Stadium example | A bill of quantities for the R10,000,000 stadium, benchmark unit prices for at least 10 common materials, and reviewed thresholds for flags F08 and F14. |
-| WP08 Public data | One collector loads at least 12 months of published awards for one province, with a source and snapshot for every record (SRC-002, SRC-003). |
+| WP08 Public data | One collector loads at least 12 months of published awards for one province, with a source and snapshot for every record (SRC-002, SRC-003). Written confirmation from National Treasury is on file, or the fallback in [SPIKE-004](../../spikes/004-etender-data/README.md#recommendation-for-wp08) is used. No personal information is published (SRC-008). |
 | WP09 Security review | Written review of the prototype and threat model. Every high-severity finding is fixed or has an accepted plan before M5. Rules for threats T12 and T18 are written. |
 | WP10 Funding | Funding list kept current. A draft application ready for the next suitable call. |
 | WP12 POPIA assessment | Started before M5, with the personal information in Phases 1 and 2 listed. Completion is required before Phase 2, not Phase 1. |
@@ -132,7 +132,7 @@ Phase 1 is complete when all of these are met. They refine the exit criteria in 
 | D3 | Legal review finds the publishing model unsafe | Low | High | WP02 starts in month 1, so changes are known before the portal is built. |
 | D4 | Scope grows during the build | Medium | Medium | Scope changes need coordinator approval and an entry in this plan. |
 | D5 | Dependence on one person: @Oliesta is coordinator and technical lead | High | High | Recruit the co-maintainer (R13) early. Decisions are recorded in docs, not in private messages. Repository admin access is shared with R13 once they are in place. |
-| D6 | Published tender data is poor or unavailable | Medium | Low for Phase 1 | WP08 is not on the critical path. M5 can pass with a smaller data set, noted in the progress note. |
+| D6 | Published tender data is poor or unavailable. Confirmed as poor by [SPIKE-004](../../spikes/004-etender-data/README.md) | High | Low for Phase 1, high for Phase 3 | Use the portal award list and cross-check amounts (SRC-007). WP08 is not on the critical path. M5 can pass with a smaller data set, noted in the progress note. |
 | D7 | OpenTimestamps calendars are slow or unavailable | Low | Low | Submit to at least 2 calendars (LED-005) and resubmit on alert (LED-007). |
 
 ## Indicative budget
