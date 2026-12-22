@@ -27,7 +27,7 @@ Status: Proposed. Nothing here is built yet.
 | Flag engine | Run versioned flag definitions over contract records | [Flags](../domains/flags/rules.md) |
 | Right of reply | Receive and publish replies from named suppliers and public bodies | [Flags](../domains/flags/rules.md) |
 | Ledger | Append-only event log. Every change is an event | [ADR-002](decision-records/ADR-002-public-chain-anchoring.md) |
-| Anchoring service | Batch ledger events into a Merkle tree and write the root on-chain | [ADR-002](decision-records/ADR-002-public-chain-anchoring.md) |
+| Anchoring service | Batch ledger events into a Merkle tree and anchor the root through OpenTimestamps | [ADR-002](decision-records/ADR-002-public-chain-anchoring.md), [ADR-008](decision-records/ADR-008-anchor-with-opentimestamps.md) |
 | Glass Pipe portal and API | Public website and open data downloads | [Disclosure](../domains/disclosure/rules.md) |
 
 ## How data flows
@@ -85,7 +85,7 @@ Threats and controls are in [security.md](security.md). Failure modes to prepare
 | Failure | How we know | First check |
 |---------|-------------|-------------|
 | A source changes its website layout | Records collected from that source drop by more than 50% against the 7-day average | Collector logs for that source |
-| Anchoring stops | Time since last anchor exceeds 24 hours | Anchoring service logs and anchoring account balance |
+| Anchoring stops | Time since last anchor submission exceeds 24 hours, or a proof is unconfirmed after 24 hours (LED-007) | Anchoring service logs and calendar responses |
 | Contractor stops recording | No spend entries for 15 working days on an active project | Contractor portal activity for that contract |
 | Reference lookup unavailable | Lookup error rate above 5% over 1 hour | Reference lookup service logs |
 | Flag engine produces a burst of flags | Flags for one definition exceed 3 times the weekly average | Recent changes to that definition and its input data |

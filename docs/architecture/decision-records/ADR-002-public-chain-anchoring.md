@@ -25,7 +25,7 @@ Ledger events are stored in an append-only off-chain database. At a fixed interv
 - LED-004: The random value used for each event's Merkle leaf MUST be stored as durably as the event itself, and published with every public event. Without it, the event can no longer be verified. (Found in the [spend ledger spike](../../../spikes/001-spend-ledger/README.md).)
 
 ## Review Trigger
-Anchoring cost exceeds an agreed monthly budget, or the chosen chain changes its security model. The chain choice itself is open question Q3 in the [Overview](../../context/overview.md).
+Anchoring cost exceeds an agreed monthly budget, or the chosen chain changes its security model. The chain is chosen in [ADR-008](ADR-008-anchor-with-opentimestamps.md).
 
 ## References
 - Documentation: [Architecture](../architecture.md), [Security](../security.md)

@@ -95,7 +95,7 @@ Owned by the maintainer. Each MUST be answered before the phase named.
 |---|----------|---------------|
 | Q1 | What is a sourced, citable figure for annual procurement losses? | Any public pitch |
 | Q2 | Does the eTender Publication Portal provide machine-readable award data (for example OCDS)? | Phase 1 |
-| Q3 | Which public chain do we anchor to? See [ADR-002](../architecture/decision-records/ADR-002-public-chain-anchoring.md). | Phase 1 |
+| Q3 | Which public chain do we anchor to? Proposed answer: Bitcoin through OpenTimestamps, see [ADR-008](../architecture/decision-records/ADR-008-anchor-with-opentimestamps.md). | Phase 1 |
 | Q4 | Which province for Phase 1, and which pilot project, contractor and community partner for Phase 2? | Phase 1 and 2 |
 | Q8 | Will the pilot contractor take part voluntarily, or will the funder or municipality make it a contract condition? | Phase 2 |
 | Q5 | Legal review: defamation risk of flags, POPIA basis for processing supplier and payroll data, and whether the journalism exclusion in POPIA applies. | Phase 2 |

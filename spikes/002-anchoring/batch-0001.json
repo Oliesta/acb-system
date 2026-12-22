@@ -1,0 +1,148 @@
+{
+  "contract": "STD01",
+  "contractor_public_key": "0a3dea36712d570ed88447e6eed976dcb005acc29833bfa5371322512ac18d7e",
+  "events": [
+    {
+      "record": {
+        "event": {
+          "contract": "STD01",
+          "data": {
+            "award": "10000000",
+            "lines": [
+              {
+                "budget": 500000,
+                "covers": "Grading, excavation, levelling",
+                "name": "Site preparation"
+              },
+              {
+                "budget": 750000,
+                "covers": "Architects, engineers, permits",
+                "name": "Design and planning"
+              },
+              {
+                "budget": 2500000,
+                "covers": "Steel, concrete, masonry, roofing",
+                "name": "Construction materials"
+              },
+              {
+                "budget": 3500000,
+                "covers": "Foundations to finishing",
+                "name": "Labour and subcontractors"
+              },
+              {
+                "budget": 1250000,
+                "covers": "Seating, scoreboards, sound, lighting",
+                "name": "Seating and fixtures"
+              },
+              {
+                "budget": 250000,
+                "covers": "Fencing, gates, cameras",
+                "name": "Safety and security"
+              },
+              {
+                "budget": 500000,
+                "covers": "Concession stands, restrooms",
+                "name": "Concessions and restrooms"
+              },
+              {
+                "budget": 250000,
+                "covers": "Sidewalks, parking, irrigation",
+                "name": "Landscaping and site amenities"
+              },
+              {
+                "budget": 100000,
+                "covers": "Goal posts, furniture",
+                "name": "Equipment and furniture"
+              },
+              {
+                "budget": 400000,
+                "covers": "Unforeseen costs",
+                "name": "Contingency"
+              }
+            ]
+          },
+          "seq": 0,
+          "type": "ledger_opened"
+        },
+        "signature": "112cd9ce7176a6af2fac84724af4e56f7ebef27b6dabefda81864afc3bc575b66534a349de38206390f3ef7acd94e3801a0160bd3314d4ed5c92e6275e0fb903"
+      },
+      "salt": "dcb0cad58f1ba682040e4689be00d65b"
+    },
+    {
+      "record": {
+        "event": {
+          "contract": "STD01",
+          "data": {
+            "amount": "4000000",
+            "date": "2026-03-01",
+            "source": "Municipal payment, first tranche"
+          },
+          "seq": 1,
+          "type": "funds_in"
+        },
+        "signature": "07f4791f849762d6cfcf91c7efd12e8d1ebf3a04117983388b0ca77033bfdcdda1d879bdf71e6b62cb5b11e9cd7e6d0d617bde74905a25106a6b0cd4b9aaa106"
+      },
+      "salt": "221331e0f730d949e6535efedd92b60e"
+    },
+    {
+      "record": {
+        "event": {
+          "contract": "STD01",
+          "data": {
+            "amount": "165217.39",
+            "contingency_reason": null,
+            "date": "2026-03-02",
+            "description": "Cement, 2,000 bags",
+            "line": "Construction materials",
+            "payee": "Example Building Supplies (Pty) Ltd",
+            "payee_reg": "2019/123456/07",
+            "quantity": null,
+            "ref": "ACB-2026-STD01-000001-E",
+            "unit_price": null,
+            "vat": "24782.61"
+          },
+          "seq": 2,
+          "type": "spend_committed"
+        },
+        "signature": "33080aabc97f40cda768fa825dd4e1feff9b9960bce5b41ca6e515857e05b6a9287028ad823ecba8500f8d5aabf667b0c83d07cfcb5892a224dbab669e79f30f"
+      },
+      "salt": "0671be7b4bf63828517e36326b9dcf3d"
+    },
+    {
+      "record": {
+        "event": {
+          "contract": "STD01",
+          "data": {
+            "date": "2026-03-09",
+            "proof_of_payment_hash": "sha256:example-proof-of-payment",
+            "ref": "ACB-2026-STD01-000001-E"
+          },
+          "seq": 3,
+          "type": "spend_paid"
+        },
+        "signature": "79b8567a76bb01cb3ee145e604b8ddba5a154b236dc4af0a18c501d0c3ce62f7b19e9ab169c2a134431e05612bfebfb16711abf66149a959c3e123d8b8fe040f"
+      },
+      "salt": "bb85838a71dae5de18b0dd16dc5ae990"
+    },
+    {
+      "record": {
+        "event": {
+          "contract": "STD01",
+          "data": {
+            "commitment": "a5c9beddd1b7f93ebd6ec47f60cbfff979942d549cb32efcb66b7aa992846ff5",
+            "date": "2026-03-31",
+            "line": "Labour and subcontractors",
+            "period": "2026-03",
+            "ref": "ACB-2026-STD01-000002-C",
+            "total": "260000",
+            "workers": 40
+          },
+          "seq": 4,
+          "type": "payroll"
+        },
+        "signature": "afb92cf615e83c3c738b1803017795119e92f63c655027869c9602fc3d2495e258b392a324c3f916c6a1192535ab6af23ae76e26e6faa84591f5cdfda6a8c805"
+      },
+      "salt": "6c82990344f38b778ad77b3666aa3bd4"
+    }
+  ]
+}

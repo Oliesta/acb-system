@@ -1,5 +1,11 @@
 # Documentation Changelog
 
+## 2026-12-22 (SPIKE-002)
+
+- Ran [SPIKE-002](../spikes/002-anchoring/README.md): a real anchor through OpenTimestamps, live cost measurements on Base, Polygon PoS and Bitcoin, and an independent verifier.
+- Added [ADR-008](architecture/decision-records/ADR-008-anchor-with-opentimestamps.md) (Proposed) with rules LED-005 to LED-008. Proposed answer to open question Q3.
+- Updated ADR-002, the architecture, threat T12 and work package WP06 to match.
+
 ## 2026-12-22 (SPIKE-001)
 
 - Ran [SPIKE-001](../spikes/001-spend-ledger/README.md): spend ledger, ACB references, signing, Merkle anchoring and private payroll lookups. 35 tests pass.

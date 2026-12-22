@@ -1,0 +1,9 @@
+{
+  "batch": 0,
+  "batch_file_note": "Leaves are sha256(0x00 || salt || canonical record); nodes are sha256(0x01 || left || right).",
+  "contract": "STD01",
+  "first_seq": 0,
+  "last_seq": 4,
+  "root": "f3ac0f214f9faeaaf63235d5e1b8d1b572b6213e9dc64be7d4c57ce805e9a6f0",
+  "scheme": "ACB anchor v0 (SPIKE-002)"
+}

@@ -1,0 +1,57 @@
+{
+  "measured_at": "2026-12-22T13:11:14Z",
+  "zar_prices": {
+    "BTC": 807481,
+    "ETH": 26159,
+    "POL": 0.966791
+  },
+  "results": {
+    "Base": {
+      "gas": 22615,
+      "gas_price_wei": 6000000,
+      "execution_fee_wei": 135690000000,
+      "l1_data_fee_wei": 2688521736,
+      "total_native": 1.38378521736e-07,
+      "native": "ETH",
+      "zar_per_anchor": 0.0036198437500920243,
+      "zar_per_year": {
+        "hourly (worst case, LED-002)": 31.709831250806133,
+        "daily (minimum, LED-002)": 1.321242968783589
+      }
+    },
+    "Polygon PoS": {
+      "gas": 22615,
+      "gas_price_wei": 275000000000,
+      "execution_fee_wei": 6219125000000000,
+      "l1_data_fee_wei": 0,
+      "total_native": 0.006219125,
+      "native": "POL",
+      "zar_per_anchor": 0.006012594077874999,
+      "zar_per_year": {
+        "hourly (worst case, LED-002)": 52.670324122184994,
+        "daily (minimum, LED-002)": 2.1945968384243746
+      }
+    },
+    "Bitcoin, own transaction": {
+      "sat_per_vbyte_6_blocks": 0.19999999999999998,
+      "vbytes": 153,
+      "total_native": 3.0599999999999996e-07,
+      "native": "BTC",
+      "zar_per_anchor": 0.24708918599999996,
+      "zar_per_year": {
+        "hourly (worst case, LED-002)": 2164.5012693599997,
+        "daily (minimum, LED-002)": 90.18755288999999
+      }
+    },
+    "Bitcoin via OpenTimestamps": {
+      "total_native": 0,
+      "native": "BTC",
+      "zar_per_anchor": 0.0,
+      "note": "Calendar servers pay; free to the user",
+      "zar_per_year": {
+        "hourly (worst case, LED-002)": 0.0,
+        "daily (minimum, LED-002)": 0.0
+      }
+    }
+  }
+}

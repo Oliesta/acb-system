@@ -19,7 +19,7 @@ An independent transparency platform will have powerful enemies. The main risks 
 | T9 | Pressure or capture through funding | No funder may control what is published | [IND-004](decision-records/ADR-005-independent-transparency-platform.md) |
 | T10 | Takedown demands or platform shutdown | Takedown process below. Open data downloads and public code let others mirror the platform | [DSC-003](../domains/disclosure/rules.md) |
 | T11 | Personal information leaks | No personal information on-chain. Automated scans of public files | [ADR-003](decision-records/ADR-003-personal-information-off-chain.md), [DSC-002](../domains/disclosure/rules.md) |
-| T12 | Admin or anchoring keys stolen | Keys in a managed key service. Admin actions need 2 people and are ledger events | To be written before Phase 1 |
+| T12 | Admin or anchoring keys stolen | No anchoring key exists under [ADR-008](decision-records/ADR-008-anchor-with-opentimestamps.md). Admin keys in a managed key service. Admin actions need 2 people and are ledger events | To be written before Phase 1 |
 | T13 | Contractor records inflated amounts | Payees and workers can look up their reference and dispute it | [SPD-014](../domains/spend/rules.md), [SPD-015](../domains/spend/rules.md), flag F13 |
 | T14 | Contractor pays a fake or related company | New company check, payee confirmation, price comparison | Flags F03, F08, F15 |
 | T15 | Ghost workers on payroll | Worker counts compared with site observations. Each worker gets a private reference | [SPD-018](../domains/spend/rules.md), flag F14 |
