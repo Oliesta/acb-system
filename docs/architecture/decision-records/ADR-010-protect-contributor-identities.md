@@ -1,5 +1,5 @@
 # ADR-010: Protect the identities of contributors
-Status: Proposed
+Status: Accepted
 Date: 2026-12-23
 Owner: @Oliesta
 

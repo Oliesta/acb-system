@@ -1,5 +1,10 @@
 # Documentation Changelog
 
+## 2026-12-23 (decisions accepted)
+
+- The maintainer accepted [ADR-002](architecture/decision-records/ADR-002-public-chain-anchoring.md), [ADR-005](architecture/decision-records/ADR-005-independent-transparency-platform.md), [ADR-006](architecture/decision-records/ADR-006-phased-rollout-independent.md), [ADR-007](architecture/decision-records/ADR-007-tender-spend-ledger.md) and [ADR-010](architecture/decision-records/ADR-010-protect-contributor-identities.md).
+- [ADR-003](architecture/decision-records/ADR-003-personal-information-off-chain.md) stays Proposed until the legal review, and is followed as a working rule until then.
+
 ## 2026-12-23 (contributor safety)
 
 - Proposed [ADR-010](architecture/decision-records/ADR-010-protect-contributor-identities.md) with rules PRV-005 to PRV-016: identities are protected by default and mostly not collected.

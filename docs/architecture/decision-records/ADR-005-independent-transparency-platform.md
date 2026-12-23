@@ -1,5 +1,5 @@
 # ADR-005: Independent transparency platform, no role in approving funds
-Status: Proposed
+Status: Accepted
 Date: 2026-11-05
 Owner: @Oliesta
 Supersedes: [ADR-001](ADR-001-funds-stay-on-government-rails.md)

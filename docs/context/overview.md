@@ -95,7 +95,7 @@ Owned by the maintainer. Each MUST be answered before the phase named.
 |---|----------|---------------|
 | Q1 | What is a sourced, citable figure for annual procurement losses? | Any public pitch |
 | Q2 | Does the eTender Publication Portal provide machine-readable award data (for example OCDS)? Answered: yes, but award amounts in the open data feed are unreliable and many awards are missing. See [SPIKE-004](../../spikes/004-etender-data/README.md). | Phase 1 |
-| Q3 | Which public chain do we anchor to? Proposed answer: Bitcoin through OpenTimestamps, see [ADR-008](../architecture/decision-records/ADR-008-anchor-with-opentimestamps.md). | Phase 1 |
+| Q3 | Which public chain do we anchor to? Answered: Bitcoin through OpenTimestamps, see [ADR-008](../architecture/decision-records/ADR-008-anchor-with-opentimestamps.md). | Phase 1 |
 | Q4 | Province for Phase 1: Western Cape, confirmed by the maintainer on 22 December 2026. Still open: which pilot project, contractor and community partner for Phase 2? For the province choice, see [SPIKE-004](../../spikes/004-etender-data/README.md). | Phase 1 and 2 |
 | Q9 | Where can supplier contact details come from, if not from the contractor? Ask National Treasury and the CIPC. See [SPIKE-003](../../spikes/003-confirmation-trust/README.md). | Phase 2 |
 | Q10 | Will National Treasury confirm that the eTender Portal award list may be collected, and correct the amounts in its open data feed? See the [draft letter](../project/national-treasury-letter.md). | Start of WP08 |

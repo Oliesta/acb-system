@@ -1,5 +1,5 @@
 # ADR-002: Anchor batched hashes to a public chain
-Status: Proposed
+Status: Accepted
 Date: 2026-11-05
 Owner: @Oliesta
 

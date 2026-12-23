@@ -39,15 +39,15 @@ Architecture Decision Records (ADRs) live in [decision-records](architecture/dec
 | ADR | Title | Status |
 |-----|-------|--------|
 | [ADR-001](architecture/decision-records/ADR-001-funds-stay-on-government-rails.md) | Funds stay on government payment rails | Superseded by ADR-005 |
-| [ADR-002](architecture/decision-records/ADR-002-public-chain-anchoring.md) | Anchor batched hashes to a public chain | Proposed |
-| [ADR-003](architecture/decision-records/ADR-003-personal-information-off-chain.md) | Personal information stays off-chain | Proposed |
+| [ADR-002](architecture/decision-records/ADR-002-public-chain-anchoring.md) | Anchor batched hashes to a public chain | Accepted |
+| [ADR-003](architecture/decision-records/ADR-003-personal-information-off-chain.md) | Personal information stays off-chain | Proposed, followed as a working rule until the legal review |
 | [ADR-004](architecture/decision-records/ADR-004-phased-rollout.md) | Phased rollout, transparency first | Superseded by ADR-006 |
-| [ADR-005](architecture/decision-records/ADR-005-independent-transparency-platform.md) | Independent transparency platform, no role in approving funds | Proposed |
-| [ADR-006](architecture/decision-records/ADR-006-phased-rollout-independent.md) | Phased rollout for an independent platform | Proposed |
-| [ADR-007](architecture/decision-records/ADR-007-tender-spend-ledger.md) | Tender spend ledger with ACB references | Proposed |
+| [ADR-005](architecture/decision-records/ADR-005-independent-transparency-platform.md) | Independent transparency platform, no role in approving funds | Accepted |
+| [ADR-006](architecture/decision-records/ADR-006-phased-rollout-independent.md) | Phased rollout for an independent platform | Accepted |
+| [ADR-007](architecture/decision-records/ADR-007-tender-spend-ledger.md) | Tender spend ledger with ACB references | Accepted |
 | [ADR-008](architecture/decision-records/ADR-008-anchor-with-opentimestamps.md) | Anchor to Bitcoin through OpenTimestamps | Accepted |
 | [ADR-009](architecture/decision-records/ADR-009-payee-confirmation-levels.md) | Show how each payee confirmation was obtained | Accepted |
-| [ADR-010](architecture/decision-records/ADR-010-protect-contributor-identities.md) | Protect the identities of contributors | Proposed |
+| [ADR-010](architecture/decision-records/ADR-010-protect-contributor-identities.md) | Protect the identities of contributors | Accepted |
 
 ## Domain rules
 

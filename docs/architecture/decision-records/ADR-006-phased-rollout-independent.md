@@ -1,5 +1,5 @@
 # ADR-006: Phased rollout for an independent platform
-Status: Proposed
+Status: Accepted
 Date: 2026-11-05
 Owner: @Oliesta
 Supersedes: [ADR-004](ADR-004-phased-rollout.md)

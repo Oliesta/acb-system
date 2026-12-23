@@ -1,5 +1,5 @@
 # ADR-007: Tender spend ledger with ACB references
-Status: Proposed
+Status: Accepted
 Date: 2026-11-05
 Owner: @Oliesta
 
