@@ -2,7 +2,7 @@
 
 Status: Proposed. Owner: @Oliesta.
 
-This document splits the work into **roles** (who) and **work packages** (what). Use it when recruiting volunteers, for example through LinkedIn, so every request names one role, one work package and a fixed time commitment. Message templates are in [Volunteer outreach](outreach.md).
+This document splits the work into **roles** (who) and **work packages** (what). Use it when recruiting volunteers, so every request names one role, one work package and a fixed time commitment. How to recruit safely, with message templates, is in [Volunteer outreach](outreach.md).
 
 ## Principles
 
@@ -63,7 +63,8 @@ Every volunteer agrees to these terms before starting work:
 - **No real data.** Volunteers MUST use invented names and figures in examples and tests, and MUST NOT name or accuse individuals.
 - **Risk.** Volunteers are told before they agree that work on procurement corruption can carry personal risk, and that the project cannot guarantee anonymity.
 - **Identity.** Volunteers choose whether to be public or use a pseudonym ([Contributing privately](../../CONTRIBUTING.md#contributing-privately)). Nobody may reveal another volunteer's identity, including after leaving.
-- **Credit.** Credit is off by default and given only if the volunteer chooses it in writing (PRV-006). A volunteer can ask the coordinator for a private reference letter.
+- **Credit.** Credit is off by default and given only if the volunteer chooses it in writing (PRV-006). A volunteer who needs a reference should say so before starting. The coordinator uses a pseudonym, so it may have to come from a partner organisation, and it would link the volunteer to the project.
+- **Access.** Access is earned in [stages](outreach.md#building-trust-in-stages). Roles with keys, moderation or personal information need an identity check by a go-between.
 - **Stepping back.** A volunteer can step back at any time and should hand over their work in progress.
 
 ## Onboarding steps

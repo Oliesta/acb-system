@@ -15,7 +15,7 @@ These docs are the source of truth for the ACB System. Code is derived from them
 | Document | Purpose |
 |----------|---------|
 | [Volunteer roles and work packages](project/roles.md) | Who is needed, for what, and on what terms |
-| [Volunteer outreach](project/outreach.md) | Message templates for recruiting volunteers |
+| [Volunteer outreach](project/outreach.md) | How to recruit volunteers safely under an alias, with templates |
 | [Funding](project/funding.md) | Funding readiness and opportunities |
 | [Phase 1 delivery plan](project/phase-1-delivery-plan.md) | Prototype scope, milestones, acceptance criteria, risks and budget |
 | [Letter to National Treasury](project/national-treasury-letter.md) | Request to collect eTender award data, and report of the amount fault |

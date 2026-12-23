@@ -100,7 +100,7 @@ Owned by the maintainer. Each MUST be answered before the phase named.
 | Q9 | Where can supplier contact details come from, if not from the contractor? Ask National Treasury and the CIPC. See [SPIKE-003](../../spikes/003-confirmation-trust/README.md). | Phase 2 |
 | Q10 | Will National Treasury confirm that the eTender Portal award list may be collected, and correct the amounts in its open data feed? See the [draft letter](../project/national-treasury-letter.md). | Start of WP08 |
 | Q11 | Should Phase 3 be limited to the flags that published data can support, or wait for more data sources? Answered: start with F09, F02 and F04, and add others as sources are found. See [Phase 3 flags](../domains/flags/rules.md#phase-3-flags-over-public-data). | Phase 3 |
-| Q12 | Which organisation can hold watchdog identities safely (PRV-009), and which can receive referrals from whistleblowers (PRV-014)? | Phase 2 |
+| Q12 | Which organisation can hold watchdog identities safely (PRV-009), which can receive referrals from whistleblowers (PRV-014), and who can act as a [go-between](../project/outreach.md#using-a-go-between) for identity checks? | Phase 2 |
 | Q13 | Which entity type exposes the fewest people? Directors' details may be available from the CIPC, so this is part of WP01. | Phase 1 |
 | Q8 | Will the pilot contractor take part voluntarily, or will the funder or municipality make it a contract condition? | Phase 2 |
 | Q5 | Legal review: defamation risk of flags, POPIA basis for processing supplier and payroll data, and whether the journalism exclusion in POPIA applies. | Phase 2 |

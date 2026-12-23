@@ -127,11 +127,11 @@ Phase 1 is complete when all of these are met. They refine the exit criteria in 
 
 | ID | Risk | Likelihood | Impact | Response |
 |----|------|------------|--------|----------|
-| D1 | No co-maintainer (R13) or backend developer (R03) found by 31 January 2027 | Medium | High: blocks second review and WP04 | Widen the search to universities and civic tech communities. As a fallback for R13, seek an experienced reviewer for 2 hours a week only. |
+| D1 | No co-maintainer (R13) or backend developer (R03) found by 31 January 2027 | High | High: blocks second review and WP04 | Recruit through the channels in [Volunteer outreach](outreach.md#where-to-recruit), including a go-between. Recruiting under an alias is slower, so M0 may move. As a fallback for R13, seek an experienced reviewer for 2 hours a week only. |
 | D2 | Volunteers step back mid-work | High | Medium | Small, time-boxed work packages. Work lands in the repository through pull requests, so nothing is lost. Keep a shortlist of backup candidates for each role. |
 | D3 | Legal review finds the publishing model unsafe | Low | High | WP02 starts in month 1, so changes are known before the portal is built. |
 | D4 | Scope grows during the build | Medium | Medium | Scope changes need coordinator approval and an entry in this plan. |
-| D5 | Dependence on one person: @Oliesta is coordinator and technical lead | High | High | Recruit the co-maintainer (R13) early. Decisions are recorded in docs, not in private messages. Repository admin access is shared with R13 once they are in place. |
+| D5 | Dependence on one person: @Oliesta is coordinator and technical lead | High | High | Recruit the co-maintainer (R13) early. Decisions are recorded in docs, not in private messages. Repository admin access is shared with R13 once they reach [stage 3](outreach.md#building-trust-in-stages). |
 | D6 | Published tender data is poor or unavailable. Confirmed as poor by [SPIKE-004](../../spikes/004-etender-data/README.md) | High | Low for Phase 1, medium for Phase 3 | Use the portal award list and cross-check amounts (SRC-007). Phase 3 starts with only the flags the data supports. WP08 is not on the critical path. M5 can pass with a smaller data set, noted in the progress note. |
 | D7 | OpenTimestamps calendars are slow or unavailable | Low | Low | Submit to at least 2 calendars (LED-005) and resubmit on alert (LED-007). |
 | D8 | A contributor or the maintainer is identified and threatened | Medium | High | Follow [ADR-010](../architecture/decision-records/ADR-010-protect-contributor-identities.md). Brief every volunteer before their first contribution. The maintainer agrees a personal safety plan with a specialist organisation before Phase 2. Work pauses if anyone is at risk. |

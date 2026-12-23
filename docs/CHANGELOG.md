@@ -1,5 +1,10 @@
 # Documentation Changelog
 
+## 2026-12-23 (outreach under an alias)
+
+- Rewrote [Volunteer outreach](project/outreach.md) for recruiting under an alias: contact channels, where to recruit, go-betweens, trust in stages, warning signs and new templates. Personal LinkedIn is no longer used.
+- Added threat T25. Changed the volunteer terms on references and access. Raised delivery risk D1 to High.
+
 ## 2026-12-23 (decisions accepted)
 
 - The maintainer accepted [ADR-002](architecture/decision-records/ADR-002-public-chain-anchoring.md), [ADR-005](architecture/decision-records/ADR-005-independent-transparency-platform.md), [ADR-006](architecture/decision-records/ADR-006-phased-rollout-independent.md), [ADR-007](architecture/decision-records/ADR-007-tender-spend-ledger.md) and [ADR-010](architecture/decision-records/ADR-010-protect-contributor-identities.md).

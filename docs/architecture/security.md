@@ -32,6 +32,7 @@ An independent transparency platform will have powerful enemies. The main risks 
 | T22 | An insider leaks identities, or is forced to | Identities not collected, or held by at most 2 people. The community partner remains a target | [PRV-008, PRV-009](decision-records/ADR-010-protect-contributor-identities.md) |
 | T23 | A whistleblower sends evidence through an unsafe channel | No tips accepted until a secure channel is reviewed. Referral to specialists | [PRV-014](decision-records/ADR-010-protect-contributor-identities.md) |
 | T24 | The public maintainer is threatened to stop or change the project | Second maintainer, public code that others can continue, anchored records. Personal safety plan to be agreed privately | WP09, risk D8 |
+| T25 | Someone volunteers in order to identify contributors, gain access or damage the project | Access earned in stages, identity check for trusted roles, 2 reviewers for sensitive changes, warning signs listed | [Volunteer outreach](../project/outreach.md#building-trust-in-stages) |
 
 ## Takedown process
 
