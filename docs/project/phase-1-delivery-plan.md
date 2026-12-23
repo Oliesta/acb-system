@@ -42,7 +42,7 @@ A change to this scope MUST be agreed by the coordinator (R01) and recorded in t
 
 | Milestone | Target date | Delivers | Exit check |
 |-----------|-------------|----------|------------|
-| **M0. Team in place** | 28 Feb 2027 | Minimum team recruited: R03, R04, R06, R07, R13. Legal work started | All five roles filled, risk briefing done, volunteer terms confirmed, conflicts of interest declared privately |
+| **M0. Team in place** | 28 Feb 2027 | Minimum team recruited: R03, R04, R06, R07, R13. Legal work started | All five roles filled, safety conversations done, volunteer terms confirmed, conflicts of interest declared privately |
 | **M1. Foundations** | 31 Mar 2027 | Technology and hosting ADRs, repository setup, automated checks | WP03 accepted (see acceptance criteria) |
 | **M2. Ledger core** | 15 May 2027 | Spend ledger service with tests | WP04 accepted |
 | **M3. Anchoring** | 15 May 2027 | Anchoring service and published verifier, in parallel with M2 | WP06 accepted |
@@ -134,7 +134,7 @@ Phase 1 is complete when all of these are met. They refine the exit criteria in 
 | D5 | Dependence on one person: @Oliesta is coordinator and technical lead | High | High | Recruit the co-maintainer (R13) early. Decisions are recorded in docs, not in private messages. Repository admin access is shared with R13 once they reach [stage 3](outreach.md#building-trust-in-stages). |
 | D6 | Published tender data is poor or unavailable. Confirmed as poor by [SPIKE-004](../../spikes/004-etender-data/README.md) | High | Low for Phase 1, medium for Phase 3 | Use the portal award list and cross-check amounts (SRC-007). Phase 3 starts with only the flags the data supports. WP08 is not on the critical path. M5 can pass with a smaller data set, noted in the progress note. |
 | D7 | OpenTimestamps calendars are slow or unavailable | Low | Low | Submit to at least 2 calendars (LED-005) and resubmit on alert (LED-007). |
-| D8 | A contributor or the maintainer is identified and threatened | Medium | High | Follow [ADR-010](../architecture/decision-records/ADR-010-protect-contributor-identities.md). Brief every volunteer before their first contribution. The maintainer agrees a personal safety plan with a specialist organisation before Phase 2. Work pauses if anyone is at risk. |
+| D8 | A contributor or the maintainer is identified and threatened | Medium | High | Follow [ADR-010](../architecture/decision-records/ADR-010-protect-contributor-identities.md). Hold the [safety conversation](roles.md#safety-conversation) with every volunteer during onboarding. The maintainer agrees a personal safety plan with a specialist organisation before Phase 2. Work pauses if anyone is at risk. |
 
 ## Indicative budget
 

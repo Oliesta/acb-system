@@ -8,8 +8,10 @@ How to recruit volunteers under a project alias, without using anyone's personal
 
 - Recruit only from project accounts under the alias. Do not use personal LinkedIn, social media, phone numbers or work accounts.
 - Never write from a personal account to vouch for the alias. It links the two.
-- Say openly that you use a pseudonym and why. Never invent a name, photo, job or qualification.
-- Explain the risk before anyone agrees to help, and never pressure someone who hesitates.
+- Lead with the purpose, the work and what the volunteer gains. Keep safety detail out of first messages: one line on privacy with a link is enough.
+- Have the [safety conversation](roles.md#safety-conversation) during onboarding, before the volunteer agrees to the terms. Answer honestly at any time if someone asks about risk.
+- Say that Oliesta is a project name, not a legal name. Never invent a name, photo, job or qualification.
+- Never pressure someone who hesitates.
 - Do not ask public officials or bidders' staff for inside information, and do not accept documents (PRV-014).
 - Never name or accuse real people or organisations.
 - Never thank, tag or list volunteers publicly without their written choice (PRV-006).
@@ -34,7 +36,7 @@ Ask for a community's permission, and follow its posting rules, before posting a
 | Issues in this repository | R03, R04, R05, R08, R09 | One issue per role, labelled `help wanted`. People come to the project, so nobody needs to be approached |
 | [ZATech](https://zatech.co.za/), a South African technology community | R03, R04, R09, R13 | Check that pseudonymous accounts and volunteer calls are allowed |
 | [OpenUp](https://openup.org.za/), a South African civic technology non-profit | R09, R12, advice | Write to the organisation, not to its staff individually |
-| University departments (computer science, quantity surveying, law) | R03, R04, R07, R10 | Write to the general departmental address. Students need the risk explained especially clearly |
+| University departments (computer science, quantity surveying, law) | R03, R04, R07, R10 | Write to the general departmental address. Offer it as portfolio or project experience |
 | Law firms' pro bono programmes and [ProBono.Org](https://probono.org.za/) | R06 | Ask first whether they help projects that are not yet registered |
 | A trusted go-between | R06, R12, R13 | See below |
 
@@ -75,40 +77,42 @@ Replace everything in angle brackets.
 Use as a GitHub issue or community post.
 
 ```text
-Volunteer wanted: <role name>
+Help South Africans see how public money is spent
 
-The ACB System is an open-source project that aims to show the public how South African tender funds are spent, line by line, while projects are under way. It never handles money. It is at the concept stage, with four technical spikes completed.
+The ACB System is an open-source project that aims to show the public how tender funds are used, line by line, while projects are under way. Schools, clinics, roads and stadiums belong to all of us, and we should be able to see what they cost.
 
-We need help with <work package name>:
+We're looking for a volunteer <role name> to help with <work package name>:
 - <deliverable 1>
 - <deliverable 2>
 
-Time: about <hours> hours a week for <period>, remote and unpaid.
+What you'd get:
+- a real problem to work on, with a clear scope and end date
+- a say in the design of a project at an early stage
+- experience with <relevant skills, for example ledgers, open data or privacy by design>
 
-Before you reply: work on tender spending can carry personal risk. You can contribute under a pseudonym, and we never name anyone without their written choice. The project coordinator also uses a pseudonym. GitHub activity is public and permanent, so please read this BEFORE you comment, star or fork:
+Time: about <hours> hours a week for <period>, remote and unpaid. The design is documented and four technical spikes are complete, with working code.
+
+You can contribute under your own name or a username. Take a look at our privacy options before you start:
 https://github.com/Oliesta/acb-system/blob/main/CONTRIBUTING.md#contributing-privately
 
-To reply privately, email <project email>. Please do not send confidential documents or information about real tenders.
+Interested? Comment here, or email <project email>.
 ```
 
 ### First private reply
 
 ```text
-Hi,
+Hi <name or username>,
 
-Thank you for offering to help with <work package name>.
+Thank you for offering to help with <work package name>. It's great to have you.
 
-I coordinate the project as Oliesta. That is a pseudonym, because people who work on tender corruption in South Africa have been harmed. You're welcome to use one too, and I won't ask for your real name for this role.
+I'm Oliesta, the project coordinator. That's my project name, and you're welcome to use one too.
 
-Before you decide, please know:
-- we can lower the risk of being identified, but we can't guarantee anonymity
-- if you work for a public body or a company that bids for tenders, please get independent legal advice first
-- the role is unpaid, and you can stop at any time without giving a reason.
+A good first task is <small first task>. It should take about <hours> hours and will show you how we work.
 
-If you'd like to go ahead, please read the volunteer terms:
+Before you start, please read the volunteer terms. They're short, and cover licensing, privacy and safety:
 https://github.com/Oliesta/acb-system/blob/main/docs/project/roles.md#volunteer-terms
 
-A good first task is <small first task>. I'm happy to talk by text on Signal: <Signal username>.
+I'd also like a short chat, by text or call, to agree the scope and answer your questions. You can reach me on Signal: <Signal username>.
 
 Oliesta
 ```
@@ -116,19 +120,21 @@ Oliesta
 ### Co-maintainer and second reviewer (R13)
 
 ```text
-Hi,
+Hi <name or username>,
 
-I coordinate the ACB System, an open-source project that aims to show the public how South African tender funds are spent. Oliesta is a pseudonym, for safety.
+I coordinate the ACB System, an open-source project that aims to show South Africans how tender funds are spent, line by line. I go by Oliesta on the project.
 
-I'm looking for an experienced engineer to become co-maintainer:
+I'm looking for an experienced engineer to become co-maintainer and help shape the project from the start:
 - review pull requests, especially security, privacy and ledger changes
-- keep the project going if I can't, so it never depends on one person.
+- share technical decisions with me, and keep things moving when I'm away.
 
-It takes about 2 to 4 hours a week for 6 months, unpaid. You'd start by reviewing public pull requests. Because the role later includes access to the repository, we'd ask a trusted go-between to confirm your identity after about 3 months. I would not be given your name.
+There are interesting problems to work on: tamper-evident records, privacy by design, and unreliable public data. Four spikes are complete, with working code and tests.
 
-This role carries more risk than most, because co-maintainers are visible on GitHub. You can use a pseudonym. Please think it over before you reply.
+It takes about 2 to 4 hours a week for 6 months, unpaid. You'd start by reviewing pull requests, and repository access would follow after about 3 months and an identity check by a trusted third party.
 
-The design and working spikes are here: https://github.com/Oliesta/acb-system
+Have a look: https://github.com/Oliesta/acb-system
+
+Would you be open to a chat?
 
 Oliesta
 ```
@@ -138,12 +144,12 @@ Oliesta
 ```text
 Dear <firm or clinic name>
 
-I coordinate the ACB System, an open-source project that aims to show the public how South African tender funds are spent. I write under a pseudonym for safety. I am willing to identify myself to an attorney once confidentiality is confirmed.
+I coordinate the ACB System, an open-source project that aims to show the public how South African tender funds are spent. Oliesta is a project name. I will gladly identify myself to an attorney once confidentiality is confirmed.
 
-We need pro bono advice on:
-- which type of legal entity suits the project, and which exposes the fewest people publicly
-- the defamation and POPIA risks of publishing factual risk indicators about companies on public contracts
-- how to protect the identities of volunteers and community observers.
+We would value pro bono advice on:
+- which type of legal entity suits the project
+- publishing factual risk indicators about companies on public contracts (defamation and POPIA)
+- protecting the personal information of volunteers and community observers.
 
 We estimate 2 hours a week for 3 months. The project is not yet registered. Do you assist projects at this stage, and what would you need from us?
 
@@ -158,18 +164,17 @@ Project coordinator, ACB System
 ```text
 Dear <department or organisation name>
 
-I coordinate the ACB System, an open-source project that aims to show the public how South African tender funds are spent. I write under a pseudonym for safety.
+I coordinate the ACB System, an open-source project that aims to show the public how South African tender funds are spent. I go by Oliesta on the project.
 
-We're looking for a quantity surveyor to improve our worked example, an invented R10,000,000 village stadium:
+We're looking for a quantity surveyor, or a senior student with supervision, to bring real-world pricing knowledge to our worked example, an invented R10,000,000 village stadium:
 - turn a simple budget into a realistic bill of quantities
 - suggest benchmark unit prices, so prices far off the market stand out.
 
-It takes about 2 hours a week for 2 months, unpaid. The work uses invented data only. The volunteer can use a pseudonym and will not be named without written consent.
+It takes about 2 hours a week for 2 months, unpaid, and uses invented data only. It could suit a student project. Volunteers choose whether to be credited.
 
 The example is here: https://github.com/Oliesta/acb-system/blob/main/docs/context/example-stadium.md
 
-Could you share this with anyone who may be interested? They can read the safety guidance first:
-https://github.com/Oliesta/acb-system/blob/main/CONTRIBUTING.md#contributing-privately
+Could you share this with anyone who may be interested?
 
 Oliesta
 Project coordinator, ACB System

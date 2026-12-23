@@ -78,7 +78,7 @@ The full walkthrough is in the [village stadium example](docs/context/example-st
 - **Provenance.** Every published fact links to its source.
 - **Fairness.** A flag is an indicator for review, not a finding of wrongdoing. Every flag explains its method and the facts behind it, and named parties may reply publicly. See the [Flags rules](docs/domains/flags/rules.md).
 - **Privacy.** Personal information is never written to a blockchain, in any form. Wages are published only as totals per pay period, and watchdog identities are never disclosed. See [ADR-003](docs/architecture/decision-records/ADR-003-personal-information-off-chain.md).
-- **Safety of contributors.** Contributors may use pseudonyms and are never named without their written choice. No platform can guarantee anonymity, so please read [Contributing privately](CONTRIBUTING.md#contributing-privately) before your first contribution. See [ADR-010](docs/architecture/decision-records/ADR-010-protect-contributor-identities.md).
+- **Safety of contributors.** Contributors may use pseudonyms and are never named without their written choice. The options are explained in [Contributing privately](CONTRIBUTING.md#contributing-privately). See [ADR-010](docs/architecture/decision-records/ADR-010-protect-contributor-identities.md).
 - **Openness.** All core code is MIT licensed and published as a digital public good. Grant funding is used only for development, security, legal review and community onboarding.
 
 ## Limitations

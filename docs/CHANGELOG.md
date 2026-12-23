@@ -1,5 +1,10 @@
 # Documentation Changelog
 
+## 2026-12-23 (welcoming outreach)
+
+- Rewrote the [outreach templates](project/outreach.md#templates) to lead with the purpose, the work and what volunteers gain. Safety detail moved to a [safety conversation](project/roles.md#safety-conversation) during onboarding, matched to each role.
+- Softened the wording in the README and [Contributing privately](../CONTRIBUTING.md#contributing-privately). The rules in ADR-010 are unchanged.
+
 ## 2026-12-23 (outreach under an alias)
 
 - Rewrote [Volunteer outreach](project/outreach.md) for recruiting under an alias: contact channels, where to recruit, go-betweens, trust in stages, warning signs and new templates. Personal LinkedIn is no longer used.

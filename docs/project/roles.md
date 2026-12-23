@@ -61,7 +61,7 @@ Every volunteer agrees to these terms before starting work:
 - **Conflict of interest.** Volunteers MUST declare privately to the coordinator, never on GitHub, any current work for a public body, a bidder on public tenders or a political party. A declared conflict does not exclude someone, but they MUST NOT work on flags, sources or pilot selection that involve that organisation.
 - **Representation.** Volunteers MUST NOT speak for the project to government, funders or the media without the coordinator's approval.
 - **No real data.** Volunteers MUST use invented names and figures in examples and tests, and MUST NOT name or accuse individuals.
-- **Risk.** Volunteers are told before they agree that work on procurement corruption can carry personal risk, and that the project cannot guarantee anonymity.
+- **Safety.** Volunteers have the [safety conversation](#safety-conversation) before they agree to these terms. The project cannot guarantee anonymity.
 - **Identity.** Volunteers choose whether to be public or use a pseudonym ([Contributing privately](../../CONTRIBUTING.md#contributing-privately)). Nobody may reveal another volunteer's identity, including after leaving.
 - **Credit.** Credit is off by default and given only if the volunteer chooses it in writing (PRV-006). A volunteer who needs a reference should say so before starting. The coordinator uses a pseudonym, so it may have to come from a partner organisation, and it would link the volunteer to the project.
 - **Access.** Access is earned in [stages](outreach.md#building-trust-in-stages). Roles with keys, moderation or personal information need an identity check by a go-between.
@@ -70,7 +70,19 @@ Every volunteer agrees to these terms before starting work:
 ## Onboarding steps
 
 1. Read the [README](../../README.md), the [Overview](../context/overview.md) and the [Contributing guide](../../CONTRIBUTING.md).
-2. Talk through the risks with the coordinator and choose to be public or use a pseudonym. Do this **before** any GitHub activity.
+2. Have the [safety conversation](#safety-conversation) with the coordinator and choose to be public or use a pseudonym, ideally before any GitHub activity.
 3. Confirm the volunteer terms and declare any conflict of interest privately to the coordinator.
 4. Receive a GitHub issue for the assigned work package, with its deliverables and end date. The issue names the role, not the person, unless they chose to be public.
 5. Agree a check-in rhythm with the coordinator (proposed: 30 minutes every 2 weeks).
+
+## Safety conversation
+
+A short, calm conversation, matched to the role. The coordinator covers the points for the volunteer's group and answers questions honestly.
+
+| Group | Roles | Level of risk | What to cover |
+|-------|-------|---------------|---------------|
+| Building the software | R03, R04, R05, R07, R08, R09, R10 | Low in Phase 1, which uses invented data and already published records | GitHub activity is public and permanent. Pseudonyms and credit are the volunteer's choice |
+| Visible or trusted roles | R06, R11, R12, R13 | Higher, because these people are known to others or hold access | The points above, plus why access is limited and what to do if approached or pressured |
+| Working with real projects | Watchdogs, moderators, and anyone in the Phase 2 pilot | Highest. People have been harmed for exposing tender fraud | A full safety briefing by the community partner before any activity. See [ADR-010](../architecture/decision-records/ADR-010-protect-contributor-identities.md) |
+
+Anyone who works for a public body or a bidder should get independent legal advice first, whatever their role. The levels are the project's own judgement and are reviewed before each phase.

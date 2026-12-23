@@ -45,9 +45,11 @@ The documentation in [docs](docs/README.md) is the source of truth. Code is buil
 
 ## Contributing privately
 
-Work on procurement corruption can carry real personal risk. Decide how visible you want to be **before** your first commit, issue, comment, star or fork. GitHub makes all of these public, and copies cannot be recalled. See [ADR-010](docs/architecture/decision-records/ADR-010-protect-contributor-identities.md).
+You are welcome to contribute under your own name or a pseudonym. Building the software uses invented data and already published records, so the risk is low for most contributors. Some people still prefer privacy, because the project deals with tender spending.
 
-To lower the risk of being identified:
+It is best to decide before your first commit, issue, comment, star or fork. GitHub makes all of these public, and copies cannot be recalled. Roles that work with real projects have a fuller [safety conversation](docs/project/roles.md#safety-conversation) first. See [ADR-010](docs/architecture/decision-records/ADR-010-protect-contributor-identities.md).
+
+If you would like to contribute privately:
 
 1. Use a separate GitHub account with a pseudonym, a new email address, and no photo, employer or location. GitHub's terms limit how many free accounts one person may have, so check them first.
 2. In that account's email settings, turn on "Keep my email addresses private" and "Block command line pushes that expose my email".
@@ -62,7 +64,7 @@ To lower the risk of being identified:
 5. Remove names, file paths and metadata from documents, screenshots and photos.
 6. Do not use a work device, work network or work email.
 
-This lowers the risk. It does not guarantee anonymity: writing style, working hours and specialist knowledge can still identify someone. If you work for a public body or a bidder, get independent legal advice first.
+This makes you harder to identify. It does not guarantee anonymity: writing style, working hours and specialist knowledge can still identify someone. If you work for a public body or a bidder, get independent legal advice first.
 
 **Do not send confidential documents or disclosures to this project.** It has no secure channel for them. See [SECURITY.md](SECURITY.md#this-is-not-a-whistleblower-channel).
 
