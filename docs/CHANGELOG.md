@@ -1,5 +1,13 @@
 # Documentation Changelog
 
+## 2026-12-23 (faster Phase 1)
+
+- The maintainer moved the prototype target from 30 June to before April 2027. The [delivery plan](project/phase-1-delivery-plan.md) now has a core demo on 31 January and the full prototype on 26 March 2027.
+- Volunteer time is now about 2 hours a week, and at least 6 hours a month.
+- Completing the legal review moved from a Phase 1 exit criterion to a condition for starting Phase 2. Real supplier names are not shown publicly before legal advice.
+- Checked UNICEF Venture Fund requirements at the source and updated [Funding](project/funding.md): only for-profit companies are eligible and real names are required.
+- Added rules for [using AI tools](../CONTRIBUTING.md#using-ai-tools) and risk D9.
+
 ## 2026-12-23 (welcoming outreach)
 
 - Rewrote the [outreach templates](project/outreach.md#templates) to lead with the purpose, the work and what volunteers gain. Safety detail moved to a [safety conversation](project/roles.md#safety-conversation) during onboarding, matched to each role.

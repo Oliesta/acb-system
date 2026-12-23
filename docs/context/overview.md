@@ -104,5 +104,5 @@ Owned by the maintainer. Each MUST be answered before the phase named.
 | Q13 | Which entity type exposes the fewest people? Directors' details may be available from the CIPC, so this is part of WP01. | Phase 1 |
 | Q8 | Will the pilot contractor take part voluntarily, or will the funder or municipality make it a contract condition? | Phase 2 |
 | Q5 | Legal review: defamation risk of flags, POPIA basis for processing supplier and payroll data, and whether the journalism exclusion in POPIA applies. | Phase 2 |
-| Q6 | Which legal entity (for example a non-profit company or trust) will operate the platform, hold data and receive grants? Funder eligibility depends on the answer, see [Funding](../project/funding.md). | Phase 1 |
+| Q6 | Which legal entity (for example a non-profit company or trust) will operate the platform, hold data and receive grants? Funder eligibility depends on the answer: UNICEF funds only for-profit companies, see [Funding](../project/funding.md#unicef-venture-fund-fit). | Phase 1 |
 | Q7 | Funding policy: from whom will the project accept funding, given [IND-004](../architecture/decision-records/ADR-005-independent-transparency-platform.md)? Opportunities are tracked in [Funding](../project/funding.md). | Phase 1 |

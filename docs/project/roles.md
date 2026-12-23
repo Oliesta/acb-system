@@ -6,6 +6,7 @@ This document splits the work into **roles** (who) and **work packages** (what).
 
 ## Principles
 
+- **2 hours a week.** Volunteers give about 2 hours a week, and at least 6 hours a month. More is welcome, never expected.
 - **Small, time-boxed asks.** Volunteers commit to a work package for a set period, not to the project open-ended.
 - **Every deliverable lands in the repository.** Work is done through pull requests and follows the [Contributing guide](../../CONTRIBUTING.md).
 - **Docs first.** Most work packages produce or check documentation before any code.
@@ -17,17 +18,17 @@ This document splits the work into **roles** (who) and **work packages** (what).
 |----|------|--------------|-----------------------|--------|
 | R01 | Project coordinator | Now | Maintainer | Planning, outreach, decisions. Held by @Oliesta |
 | R02 | Technical lead | Now | Maintainer | Software architecture, technology choices, code review. Held by @Oliesta |
-| R03 | Backend developer | Phase 1 | 4 hours a week, 3 months | API and database development |
-| R04 | Frontend developer | Phase 1 | 4 hours a week, 3 months | Web development, accessible design |
-| R05 | Blockchain engineer | Phase 1 | 2 to 4 hours a week, 2 months | Public chains, Merkle trees, key management |
-| R06 | Legal adviser (pro bono) | Now | 2 hours a week, 3 months | South African company law, POPIA, defamation |
-| R07 | Quantity surveyor or construction cost professional | Phase 1 | 2 hours a week, 2 months | Bills of quantities, construction pricing |
-| R08 | Security reviewer | Phase 1 | 8 to 12 hours in total per review | Threat modelling, application security |
-| R09 | Data engineer | Phase 1 | 4 hours a week, 2 months | Web data collection, open data standards (OCDS) |
-| R10 | UX and content designer | Phase 1 | 2 to 4 hours a week, 2 months | Plain-language design, mobile-first interfaces |
-| R11 | Funding and grant lead | Now | 2 hours a week, ongoing | Grant writing, donor research |
-| R12 | Community partnerships lead | Phase 2 | 2 to 4 hours a week, 6 months | Community organising, civil society networks |
-| R13 | Co-maintainer and second reviewer | Now | 2 to 4 hours a week, 6 months | Experienced software engineer. Reviews pull requests as the second reviewer required by the [Contributing guide](../../CONTRIBUTING.md#review), and can act for the maintainer when they are away |
+| R03 | Backend developer | Phase 1 | About 2 hours a week, to end March 2027 | API and database development |
+| R04 | Frontend developer | Phase 1 | About 2 hours a week, to end March 2027 | Web development, accessible design |
+| R05 | Blockchain engineer | Phase 1 | About 2 hours a week, January to February 2027 | Public chains, Merkle trees, key management |
+| R06 | Legal adviser (pro bono) | Now | About 2 hours a week, 3 months | South African company law, POPIA, defamation |
+| R07 | Quantity surveyor or construction cost professional | Phase 1 | About 2 hours a week, 2 months | Bills of quantities, construction pricing |
+| R08 | Security reviewer | Phase 1 | 6 to 12 hours in total per review | Threat modelling, application security |
+| R09 | Data engineer | Phase 1 | About 2 hours a week, to end March 2027 | Web data collection, open data standards (OCDS) |
+| R10 | UX and content designer | Phase 1 | About 2 hours a week, to end March 2027 | Plain-language design, mobile-first interfaces |
+| R11 | Funding and grant lead | Now | About 2 hours a week, ongoing | Grant writing, donor research |
+| R12 | Community partnerships lead | Phase 2 | About 2 hours a week, 6 months | Community organising, civil society networks |
+| R13 | Co-maintainer and second reviewer | Now | About 2 hours a week, 6 months | Experienced software engineer. Reviews pull requests as the second reviewer required by the [Contributing guide](../../CONTRIBUTING.md#review), and can act for the maintainer when they are away |
 
 ## Work packages
 
@@ -35,7 +36,7 @@ Each work package has one owning role, clear deliverables and the docs it update
 
 | ID | Work package | Owner | Deliverables | Docs updated | Depends on |
 |----|--------------|-------|--------------|--------------|------------|
-| WP01 | Legal entity and funding eligibility | R06, R11 | Recommendation on entity type (non-profit company, trust or company) and what each means for funding eligibility | [Overview](../context/overview.md) Q6, Q7 | None |
+| WP01 | Legal entity and funding eligibility | R06, R11 | Recommendation on entity type (non-profit company, trust or company), including whether a separate for-profit company is needed for [UNICEF funding](funding.md#unicef-venture-fund-fit) and what each means for funding eligibility | [Overview](../context/overview.md) Q6, Q7 | None |
 | WP02 | Legal review of the publishing model | R06 | Written advice on defamation, POPIA basis for processing and the POPIA journalism exclusion | Overview Q5, [Flags rules](../domains/flags/rules.md) | None |
 | WP03 | Architecture review and technology choices | R02 | ADRs for language, framework, database and hosting, building on the findings of [SPIKE-001](../../spikes/001-spend-ledger/README.md) | New ADRs | None |
 | WP04 | Spend ledger service | R03 | Ledger API with budget lines, spend entries, ACB references and tests named after SPD rules | [Spend ledger rules](../domains/spend/rules.md) | WP03 |
@@ -73,7 +74,7 @@ Every volunteer agrees to these terms before starting work:
 2. Have the [safety conversation](#safety-conversation) with the coordinator and choose to be public or use a pseudonym, ideally before any GitHub activity.
 3. Confirm the volunteer terms and declare any conflict of interest privately to the coordinator.
 4. Receive a GitHub issue for the assigned work package, with its deliverables and end date. The issue names the role, not the person, unless they chose to be public.
-5. Agree a check-in rhythm with the coordinator (proposed: 30 minutes every 2 weeks).
+5. Agree a check-in rhythm with the coordinator (proposed: a message every 2 weeks).
 
 ## Safety conversation
 

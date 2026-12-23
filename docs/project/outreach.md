@@ -90,7 +90,7 @@ What you'd get:
 - a say in the design of a project at an early stage
 - experience with <relevant skills, for example ledgers, open data or privacy by design>
 
-Time: about <hours> hours a week for <period>, remote and unpaid. The design is documented and four technical spikes are complete, with working code.
+Time: about 2 hours a week (at least 6 hours a month), remote and unpaid. AI coding tools are welcome. The design is documented and four technical spikes are complete, with working code.
 
 You can contribute under your own name or a username. Take a look at our privacy options before you start:
 https://github.com/Oliesta/acb-system/blob/main/CONTRIBUTING.md#contributing-privately
@@ -130,7 +130,7 @@ I'm looking for an experienced engineer to become co-maintainer and help shape t
 
 There are interesting problems to work on: tamper-evident records, privacy by design, and unreliable public data. Four spikes are complete, with working code and tests.
 
-It takes about 2 to 4 hours a week for 6 months, unpaid. You'd start by reviewing pull requests, and repository access would follow after about 3 months and an identity check by a trusted third party.
+It takes about 2 hours a week for 6 months, unpaid. You'd start by reviewing pull requests, and repository access would follow after about 3 months and an identity check by a trusted third party.
 
 Have a look: https://github.com/Oliesta/acb-system
 

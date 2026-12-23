@@ -8,9 +8,11 @@ This plan turns Phase 1 of the [phased plan](../context/overview.md#phased-plan)
 
 ## Goal
 
-By **30 June 2027**, show a working prototype of the ACB System that runs the [village stadium example](../context/example-stadium.md) end to end, in public, with real anchoring, so that the project is ready to approach pilot partners and apply for funding (see [Funding](funding.md)).
+By **26 March 2027**, show a working prototype of the ACB System that runs the [village stadium example](../context/example-stadium.md) end to end, in public, with real anchoring, so that the project is ready to approach pilot partners and apply for funding (see [Funding](funding.md)).
 
-The date is proposed. It assumes the minimum team is in place by 28 February 2027, working the part-time hours listed in the roles document.
+The maintainer set the target on 23 December 2026: the whole prototype done before April. It relies on AI-assisted development, the working spikes, invented data, and volunteers giving about 2 hours a week.
+
+AI tools shorten the coding. They do not shorten finding people, registering a company, legal advice or independent review, so those start first and are tracked separately below.
 
 ## Scope
 
@@ -42,37 +44,39 @@ A change to this scope MUST be agreed by the coordinator (R01) and recorded in t
 
 | Milestone | Target date | Delivers | Exit check |
 |-----------|-------------|----------|------------|
-| **M0. Team in place** | 28 Feb 2027 | Minimum team recruited: R03, R04, R06, R07, R13. Legal work started | All five roles filled, safety conversations done, volunteer terms confirmed, conflicts of interest declared privately |
-| **M1. Foundations** | 31 Mar 2027 | Technology and hosting ADRs, repository setup, automated checks | WP03 accepted (see acceptance criteria) |
-| **M2. Ledger core** | 15 May 2027 | Spend ledger service with tests | WP04 accepted |
-| **M3. Anchoring** | 15 May 2027 | Anchoring service and published verifier, in parallel with M2 | WP06 accepted |
-| **M4. Portal** | 15 Jun 2027 | Public portal, reference lookup, contractor form, public data view | WP05 and WP08 accepted |
-| **M5. Prototype shown** | 30 Jun 2027 | End-to-end demonstration, security review, Phase 1 exit | All Phase 1 exit criteria met |
+| **M0. Foundations** | 10 Jan 2027 | Technology and hosting ADRs, project skeleton, automated checks | WP03 accepted |
+| **M1. Core demo** | 31 Jan 2027 | Stadium ledger with entries, references, lookup and anchoring, shown on a simple page | A visitor can look up a reference, and an anchored batch verifies |
+| **M2. Portal** | 21 Feb 2027 | Full contract page, contractor form, disputes, flags F10 to F13 | WP04, WP05 and WP06 criteria met, awaiting second review |
+| **M3. Public data** | 28 Feb 2027 | Western Cape award data, shown read-only | WP08 criteria met, awaiting second review |
+| **M4. Tested and reviewed** | 19 Mar 2027 | Trial with at least 10 people outside the team, security review, fixes | WP04, WP05, WP06, WP08 and WP09 accepted |
+| **M5. Prototype shown** | 26 Mar 2027 | End-to-end demonstration and video | All Phase 1 exit criteria met |
 
 ## Schedule
 
 ```text
-                      Jan    Feb    Mar    Apr    May    Jun
-M0 Team               ######|######
-WP01 Entity                  ######|######
-WP02 Legal review            ######|######|######
-WP07 Stadium BoQ             ######|######
-WP03 Foundations                    ######
-WP04 Ledger                                ######|###
-WP06 Anchoring                             ######|###
-WP08 Public data                    ######|######|######
-WP05 Portal                                      ######|###
-WP09 Security review                                    ######
-WP12 POPIA assessment                       ######|######|######
-WP10 Funding          ######|######|######|######|######|######
-M5 Demo                                                     ##
+                      Jan         Feb         Mar
+Week starting         4 11 18 25  1  8 15 22  1  8 15 22
+WP03 Foundations      #
+WP04 Ledger              #  #  #  #  #
+WP06 Anchoring              #  #  #
+WP05 Portal                    #  #  #  #
+WP08 Public data                        #  #
+M4 Trial and fixes                            #  #  #
+WP09 Security review                          #  #  #
+M5 Demo                                                #
+WP01 Entity           #  #  #  #  #  #
+WP02 Legal review     #  #  #  #  #  #  #  #  #  #  #  #
+WP07 Stadium BoQ            #  #  #  #  #  #
+WP10 Funding          #  #  #  #  #  #  #  #  #  #  #  #
+WP12 POPIA                          #  #  #  #  #  #  #
+Recruiting            #  #  #  #  #  #  #  #  #  #  #  #
 ```
 
 ## Critical path
 
 **WP03, then WP04, then WP05, then M5.**
 
-The technical lead (R02) is @Oliesta, so WP03 can start in January 2027 without waiting for recruitment. The backend developer (R03) is the next dependency, because WP04 cannot start without them. Recruiting R03 and the co-maintainer (R13) is the first priority.
+The technical lead (R02) is @Oliesta, so WP03 and WP04 start in January 2027 without waiting for recruitment. Volunteers join as they arrive and pick up small tasks. The one person the plan cannot do without is a second reviewer (R13), needed by 1 March 2027 for M4.
 
 The anchoring work (WP06) is smaller than first planned, because [ADR-008](../architecture/decision-records/ADR-008-anchor-with-opentimestamps.md) needs no wallet or chain integration, and [SPIKE-002](../../spikes/002-anchoring/README.md) already has a working verifier. The backend developer (R03) MAY take WP06 instead of recruiting a separate blockchain engineer (R05).
 
@@ -111,15 +115,17 @@ Phase 1 is complete when all of these are met. They refine the exit criteria in 
 1. The stadium example runs end to end on a public website: ledger opened, funds in, spend entries, payroll, a disputed entry, flags and a completed anchor.
 2. A person outside the team has verified an anchored entry using only the published verifier and instructions.
 3. WP09 security review is complete, with no open high-severity findings.
-4. The legal review (WP02) is complete and the POPIA assessment (WP12) has started.
-5. A legal entity has been chosen (WP01).
+4. The legal review (WP02) and the POPIA assessment (WP12) have started. Both MUST be complete before Phase 2.
+5. A legal entity type has been chosen (WP01).
 6. A 5-minute demonstration video or written walkthrough is published.
 
 ## Ways of working
 
 - Each work package is a GitHub issue with its acceptance criteria, owner and target date.
 - Progress is tracked on a GitHub project board with the columns To do, In progress, In review and Done.
-- The coordinator holds a 30-minute check-in with each active volunteer every 2 weeks.
+- Volunteers give about 2 hours a week, and at least 6 hours a month. Tasks are sized to fit within 2 to 6 hours.
+- The coordinator checks in with each active volunteer by message every 2 weeks.
+- AI coding tools are welcome under the rules in the [Contributing guide](../../CONTRIBUTING.md#using-ai-tools).
 - A short progress note is published at each milestone.
 - If a work package will miss its date by more than 2 weeks, the owner tells the coordinator as soon as they know, and the plan is updated.
 
@@ -127,14 +133,15 @@ Phase 1 is complete when all of these are met. They refine the exit criteria in 
 
 | ID | Risk | Likelihood | Impact | Response |
 |----|------|------------|--------|----------|
-| D1 | No co-maintainer (R13) or backend developer (R03) found by 31 January 2027 | High | High: blocks second review and WP04 | Recruit through the channels in [Volunteer outreach](outreach.md#where-to-recruit), including a go-between. Recruiting under an alias is slower, so M0 may move. As a fallback for R13, seek an experienced reviewer for 2 hours a week only. |
+| D1 | No second reviewer (R13) found by 1 March 2027 | High | High: M4 and M5 cannot be accepted | Recruit through the channels in [Volunteer outreach](outreach.md#where-to-recruit), including a go-between. As a fallback, ask an experienced engineer for one review of about 6 hours. The core demo MAY be shown before then if it is labelled "not independently reviewed". |
 | D2 | Volunteers step back mid-work | High | Medium | Small, time-boxed work packages. Work lands in the repository through pull requests, so nothing is lost. Keep a shortlist of backup candidates for each role. |
-| D3 | Legal review finds the publishing model unsafe | Low | High | WP02 starts in month 1, so changes are known before the portal is built. |
+| D3 | Legal review finds the publishing model unsafe | Low | High | WP02 starts in January. The stadium example uses invented data. Real supplier names (WP08) are not shown publicly until legal advice on doing so has been received. |
 | D4 | Scope grows during the build | Medium | Medium | Scope changes need coordinator approval and an entry in this plan. |
 | D5 | Dependence on one person: @Oliesta is coordinator and technical lead | High | High | Recruit the co-maintainer (R13) early. Decisions are recorded in docs, not in private messages. Repository admin access is shared with R13 once they reach [stage 3](outreach.md#building-trust-in-stages). |
 | D6 | Published tender data is poor or unavailable. Confirmed as poor by [SPIKE-004](../../spikes/004-etender-data/README.md) | High | Low for Phase 1, medium for Phase 3 | Use the portal award list and cross-check amounts (SRC-007). Phase 3 starts with only the flags the data supports. WP08 is not on the critical path. M5 can pass with a smaller data set, noted in the progress note. |
 | D7 | OpenTimestamps calendars are slow or unavailable | Low | Low | Submit to at least 2 calendars (LED-005) and resubmit on alert (LED-007). |
 | D8 | A contributor or the maintainer is identified and threatened | Medium | High | Follow [ADR-010](../architecture/decision-records/ADR-010-protect-contributor-identities.md). Hold the [safety conversation](roles.md#safety-conversation) with every volunteer during onboarding. The maintainer agrees a personal safety plan with a specialist organisation before Phase 2. Work pauses if anyone is at risk. |
+| D9 | AI-generated code hides mistakes | Medium | High | Tests are written from the rules, not from the code. A person reads and understands every change before it is merged. Security-sensitive changes need 2 people. |
 
 ## Indicative budget
 

@@ -11,6 +11,7 @@ The project is at the concept stage. Most useful contributions right now are to 
 - [Contributing privately](#contributing-privately)
 - [Before you start](#before-you-start)
 - [Making a change](#making-a-change)
+- [Using AI tools](#using-ai-tools)
 - [Writing standards](#writing-standards)
 - [Decision records](#decision-records)
 - [Rule IDs](#rule-ids)
@@ -92,6 +93,15 @@ A change that has no effect on the documentation MUST say so in the pull request
 - Fork the repository and create a branch from `main`, named after the change, for example `docs/spend-ledger-vat` or `fix/flag-f10-threshold`.
 - Keep each pull request to one logical change.
 - Write commit messages in the imperative, with a short summary line, for example `Add VAT handling to spend entries`.
+
+## Using AI tools
+
+AI coding tools are welcome. The person who opens the pull request is responsible for the change.
+
+- Read, understand and test everything you submit. If you cannot explain a change, do not submit it.
+- Write tests from the rules in the documentation, not from the generated code.
+- Do not paste personal information, credentials or unpublished security problems into an AI tool.
+- Say in the pull request if a large part of the change was generated.
 
 ## Writing standards
 
