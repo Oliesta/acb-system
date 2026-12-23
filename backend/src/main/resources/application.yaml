@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: acb-backend
+  datasource:
+    # The application account, never the owner account (STK-015).
+    url: ${ACB_DB_URL:jdbc:postgresql://localhost:5432/acb}
+    username: ${ACB_DB_USER:acb_app}
+    password: ${ACB_DB_PASSWORD:}
+
+server:
+  shutdown: graceful
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health

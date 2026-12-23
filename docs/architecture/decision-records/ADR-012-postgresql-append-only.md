@@ -36,5 +36,6 @@ Use PostgreSQL 18, supported until November 2030. Ledger events are the source o
 Rebuilding balances takes longer than 10 minutes, or the ledger outgrows one server.
 
 ## References
-- Documentation: [Architecture](../architecture.md#where-data-lives)
+- Documentation: [Architecture](../architecture.md#where-data-lives), [Engineering standard](../../standards/engineering.md)
+- Tests: `backend/src/test/java/io/github/oliesta/acb/LedgerStorageTest.java`
 - Validation: checked on PostgreSQL 16 on 23 December 2026. The application account was refused update, delete, truncate and drop. The owner account could switch the trigger off and change a record.

@@ -36,4 +36,4 @@ Before the Phase 2 pilot, which needs legal advice on storing personal informati
 
 ## References
 - Documentation: [Threat model](../security.md)
-- Tests or validation: none yet
+- Tests: `scripts/smoke_test.sh` (STK-011, STK-016)

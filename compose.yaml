@@ -1,0 +1,82 @@
+# The whole prototype on one machine (ADR-014). See docs/standards/engineering.md.
+name: acb
+
+services:
+  database:
+    image: postgres:18.7-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
+    user: postgres
+    environment:
+      POSTGRES_PASSWORD: ${ACB_SUPERUSER_PASSWORD:?set it in .env}
+      ACB_OWNER_PASSWORD: ${ACB_OWNER_PASSWORD:?set it in .env}
+      ACB_APP_PASSWORD: ${ACB_APP_PASSWORD:?set it in .env}
+    volumes:
+      - database:/var/lib/postgresql
+      - ./database/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      # Checked over TCP, because the temporary set-up server does not accept TCP connections.
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "acb"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    networks: [data]
+    restart: unless-stopped
+
+  # Applies new migrations as the owner, then stops. The backend never sees this password (STK-015).
+  migrate:
+    image: flyway/flyway:13.15.0-alpine@sha256:56ecd1448d433845255ef64c7f467bc549c6ede036dcdd25761e8b1f6598662d
+    user: "10001"
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    command: migrate
+    environment:
+      FLYWAY_URL: jdbc:postgresql://database:5432/acb
+      FLYWAY_USER: acb_owner
+      FLYWAY_PASSWORD: ${ACB_OWNER_PASSWORD:?set it in .env}
+      FLYWAY_LOCATIONS: filesystem:/migrations
+    volumes:
+      - ./database/migrations:/migrations:ro
+    depends_on:
+      database:
+        condition: service_healthy
+    networks: [data]
+
+  backend:
+    build: backend
+    environment:
+      ACB_DB_URL: jdbc:postgresql://database:5432/acb
+      ACB_DB_USER: acb_app
+      ACB_DB_PASSWORD: ${ACB_APP_PASSWORD:?set it in .env}
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 768m
+    networks: [data, web]
+    restart: unless-stopped
+
+  portal:
+    build: portal
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      backend:
+        condition: service_healthy
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    networks: [web]
+    restart: unless-stopped
+
+networks:
+  data:
+    internal: true
+  web:
+
+volumes:
+  database:

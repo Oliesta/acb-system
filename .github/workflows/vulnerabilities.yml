@@ -1,0 +1,36 @@
+name: Vulnerability scan
+
+# Separate from the other checks, because it can fail when a new problem is published, without any change here.
+on:
+  schedule:
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "**/Dockerfile"
+      - "backend/pom.xml"
+      - "portal/package-lock.json"
+      - ".github/workflows/vulnerabilities.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        image: [backend, portal]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: docker build -t "acb-${{ matrix.image }}" "${{ matrix.image }}"
+      - name: Fail on high or critical problems that have a fix
+        run: >
+          docker run --rm -v /var/run/docker.sock:/var/run/docker.sock
+          anchore/grype:v0.124.0@sha256:4a04a5aa499cf7b31034a7a64adc098d642ab35b76535db878503dfacf8e9a77
+          "docker:acb-${{ matrix.image }}" --only-fixed --fail-on high

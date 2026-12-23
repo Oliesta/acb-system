@@ -1,6 +1,6 @@
 # Architecture
 
-Status: Proposed. Nothing here is built yet.
+Status: Proposed. The project skeleton exists: event storage, a status check and one portal page. The components below are not built yet.
 
 ## Principles
 

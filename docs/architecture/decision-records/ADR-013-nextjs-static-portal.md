@@ -32,4 +32,4 @@ Trial users find pages slow on a low-cost phone, or a rebuild takes longer than 
 
 ## References
 - Documentation: [Disclosure rules](../../domains/disclosure/rules.md)
-- Tests or validation: none yet
+- Tests: `portal/scripts/check-export.mjs` (STK-007, STK-008). STK-009 has no automated test yet

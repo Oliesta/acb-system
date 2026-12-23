@@ -1,5 +1,12 @@
 # Documentation Changelog
 
+## 2026-12-23 (project skeleton)
+
+- Added the project skeleton for WP03: backend, database accounts and first migration, portal, containers, and automated checks. WP03 still needs a second reviewer, because it touches ledger storage and account permissions.
+- Added the [Engineering standard](standards/engineering.md).
+- Spring Boot 4.2.1 and Flyway 13.15.0 were adopted before the 2-week waiting period, because the older versions or their images had known critical vulnerabilities with fixes available.
+- Flyway runs as a separate step, so the application never receives the database owner's password.
+
 ## 2026-12-23 (technology accepted)
 
 - The maintainer accepted ADR-011 to ADR-014 after three changes: Java 25 with Spring Boot instead of Python, Flyway for database changes, and Next.js exported as static files. Anchoring stays a small Python job.

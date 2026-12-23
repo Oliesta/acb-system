@@ -83,7 +83,7 @@ Every change follows these five steps, in order:
 1. **Define.** Add or update the rule, requirement or acceptance criteria in the relevant document.
 2. **Decide.** If the change is a real choice between alternatives, or affects architecture, security, privacy, cost or independence, write a new decision record or name the existing one that still holds. Check its Review Trigger before contradicting it.
 3. **Build.** Implement the change following the documentation.
-4. **Verify.** Add or update tests. Name tests after the Rule IDs they cover, for example `test_SPD_009_reference_required_on_invoice`.
+4. **Verify.** Add or update tests. Name tests after the Rule IDs they cover, for example `spd009ReferenceRequiredOnInvoice`. Run the checks in the [Engineering standard](docs/standards/engineering.md#check-it) before you push.
 5. **Reconcile.** Fix any remaining gap between documentation and code, update every affected link, and add an entry to the [documentation changelog](docs/CHANGELOG.md).
 
 A change that has no effect on the documentation MUST say so in the pull request with the line `No doc impact, because <reason>`.

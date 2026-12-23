@@ -1,0 +1,28 @@
+:root {
+  color-scheme: light;
+  --text: #1c2126;
+  --muted: #4d565f;
+  --line: #d3d8dd;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: #fff;
+  /* System fonts only, so no font is loaded from elsewhere (STK-008). */
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.notice,
+.status {
+  border-top: 1px solid var(--line);
+  padding-top: 1rem;
+  color: var(--muted);
+}

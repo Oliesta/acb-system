@@ -9,6 +9,7 @@ These docs are the source of truth for the ACB System. Code is derived from them
 3. [Glossary](context/glossary.md): the exact meaning of every project term.
 4. [Architecture](architecture/architecture.md): components, data flow and trust model.
 5. [Security and threat model](architecture/security.md): how the system can be attacked, including by insiders.
+6. [Engineering standard](standards/engineering.md): how to run, check and write the code.
 
 ## Project
 
