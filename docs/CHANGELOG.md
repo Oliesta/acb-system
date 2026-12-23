@@ -1,8 +1,13 @@
 # Documentation Changelog
 
+## 2026-12-23 (technology accepted)
+
+- The maintainer accepted ADR-011 to ADR-014 after three changes: Java 25 with Spring Boot instead of Python, Flyway for database changes, and Next.js exported as static files. Anchoring stays a small Python job.
+- Docker Compose is used for the prototype. Kubernetes is a review trigger, not a current choice. Added rules STK-015 and STK-016.
+
 ## 2026-12-23 (technology proposals and public partner)
 
-- Proposed [ADR-011](architecture/decision-records/ADR-011-python-fastapi-backend.md) (Python and FastAPI), [ADR-012](architecture/decision-records/ADR-012-postgresql-append-only.md) (PostgreSQL, append-only), [ADR-013](architecture/decision-records/ADR-013-react-portal.md) (React static portal) and [ADR-014](architecture/decision-records/ADR-014-portable-hosting.md) (hosting), with rules STK-001 to STK-014.
+- Proposed [ADR-011](architecture/decision-records/ADR-011-java-spring-boot-backend.md) (Python and FastAPI, later changed to Java), [ADR-012](architecture/decision-records/ADR-012-postgresql-append-only.md) (PostgreSQL, append-only), [ADR-013](architecture/decision-records/ADR-013-nextjs-static-portal.md) (React static portal) and [ADR-014](architecture/decision-records/ADR-014-portable-hosting.md) (hosting), with rules STK-001 to STK-014.
 - Added role R14, [public partner](project/roles.md#public-partner), with an outreach template, risk D10 and open question Q14.
 
 ## 2026-12-23 (faster Phase 1)

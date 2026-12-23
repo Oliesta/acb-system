@@ -1,5 +1,5 @@
 # ADR-012: Store the ledger in PostgreSQL as append-only events
-Status: Proposed
+Status: Accepted
 Date: 2026-12-23
 Owner: @Oliesta
 
@@ -9,6 +9,7 @@ Owner: @Oliesta
 ## Decision
 Use PostgreSQL 18, supported until November 2030. Ledger events are the source of truth. Balances and portal pages are built from them and can be rebuilt at any time.
 
+- Flyway runs the database changes from plain SQL files, using a separate owner account. It refuses to start if an applied file has been edited.
 - The application's database account can only read and add ledger events.
 - A trigger refuses changes, deletes and truncation as a second barrier.
 - Each event stores the hash of the one before it, so a missing or changed event is visible.
@@ -17,6 +18,7 @@ Use PostgreSQL 18, supported until November 2030. Ledger events are the source o
 ## Alternatives
 - SQLite: simplest, but has no separate database accounts, so the application could rewrite history.
 - A specialised ledger database: fewer people know them, and anchoring already gives independent proof.
+- Liquibase instead of Flyway: more features, but plain SQL is easier for volunteers to review.
 - MySQL: workable, but offers no advantage here.
 
 ## Consequences
@@ -28,6 +30,7 @@ Use PostgreSQL 18, supported until November 2030. Ledger events are the source o
 - STK-004: Money columns MUST use `numeric` with 2 decimal places.
 - STK-005: Balances MUST be rebuildable from events alone. An automated test MUST compare the rebuilt and stored balances.
 - STK-006: Backups MUST be encrypted, taken daily, and restored in a test at least once before M4.
+- STK-015: The application MUST NOT connect with the owner account. An applied migration MUST NOT be edited. A correction is a new migration.
 
 ## Review Trigger
 Rebuilding balances takes longer than 10 minutes, or the ledger outgrows one server.

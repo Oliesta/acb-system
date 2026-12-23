@@ -18,8 +18,8 @@ This document splits the work into **roles** (who) and **work packages** (what).
 |----|------|--------------|-----------------------|--------|
 | R01 | Project coordinator | Now | Maintainer | Planning, outreach, decisions. Held by @Oliesta |
 | R02 | Technical lead | Now | Maintainer | Software architecture, technology choices, code review. Held by @Oliesta |
-| R03 | Backend developer | Phase 1 | About 2 hours a week, to end March 2027 | API and database development |
-| R04 | Frontend developer | Phase 1 | About 2 hours a week, to end March 2027 | Web development, accessible design |
+| R03 | Backend developer | Phase 1 | About 2 hours a week, to end March 2027 | Java, Spring Boot, PostgreSQL |
+| R04 | Frontend developer | Phase 1 | About 2 hours a week, to end March 2027 | React or Next.js, TypeScript, accessible design |
 | R05 | Blockchain engineer | Phase 1 | About 2 hours a week, January to February 2027 | Public chains, Merkle trees, key management |
 | R06 | Legal adviser (pro bono) | Now | About 2 hours a week, 3 months | South African company law, POPIA, defamation |
 | R07 | Quantity surveyor or construction cost professional | Phase 1 | About 2 hours a week, 2 months | Bills of quantities, construction pricing |

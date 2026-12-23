@@ -48,10 +48,10 @@ Architecture Decision Records (ADRs) live in [decision-records](architecture/dec
 | [ADR-008](architecture/decision-records/ADR-008-anchor-with-opentimestamps.md) | Anchor to Bitcoin through OpenTimestamps | Accepted |
 | [ADR-009](architecture/decision-records/ADR-009-payee-confirmation-levels.md) | Show how each payee confirmation was obtained | Accepted |
 | [ADR-010](architecture/decision-records/ADR-010-protect-contributor-identities.md) | Protect the identities of contributors | Accepted |
-| [ADR-011](architecture/decision-records/ADR-011-python-fastapi-backend.md) | Build the backend in Python with FastAPI | Proposed |
-| [ADR-012](architecture/decision-records/ADR-012-postgresql-append-only.md) | Store the ledger in PostgreSQL as append-only events | Proposed |
-| [ADR-013](architecture/decision-records/ADR-013-react-portal.md) | Build the portal in React as static files | Proposed |
-| [ADR-014](architecture/decision-records/ADR-014-portable-hosting.md) | Host the prototype in containers on one small server | Proposed |
+| [ADR-011](architecture/decision-records/ADR-011-java-spring-boot-backend.md) | Build the backend in Java with Spring Boot | Accepted |
+| [ADR-012](architecture/decision-records/ADR-012-postgresql-append-only.md) | Store the ledger in PostgreSQL as append-only events | Accepted |
+| [ADR-013](architecture/decision-records/ADR-013-nextjs-static-portal.md) | Build the portal in Next.js as static files | Accepted |
+| [ADR-014](architecture/decision-records/ADR-014-portable-hosting.md) | Host the prototype in containers on one small server | Accepted |
 
 ## Domain rules
 
