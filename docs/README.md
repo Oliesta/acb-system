@@ -47,6 +47,7 @@ Architecture Decision Records (ADRs) live in [decision-records](architecture/dec
 | [ADR-007](architecture/decision-records/ADR-007-tender-spend-ledger.md) | Tender spend ledger with ACB references | Proposed |
 | [ADR-008](architecture/decision-records/ADR-008-anchor-with-opentimestamps.md) | Anchor to Bitcoin through OpenTimestamps | Accepted |
 | [ADR-009](architecture/decision-records/ADR-009-payee-confirmation-levels.md) | Show how each payee confirmation was obtained | Accepted |
+| [ADR-010](architecture/decision-records/ADR-010-protect-contributor-identities.md) | Protect the identities of contributors | Proposed |
 
 ## Domain rules
 

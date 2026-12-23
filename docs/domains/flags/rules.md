@@ -32,7 +32,7 @@ Calculates and publishes risk indicators on contract records and spend ledgers. 
 | F10 | Unaccounted funds | Unaccounted balance ([SPD-016](../spend/rules.md)) above 10% of funds in for more than 30 days |
 | F11 | Late entries | More than 10% of a month's spend entries recorded later than 5 working days |
 | F12 | Large reallocation | A reallocation over 10% of a line's original budget ([SPD-004](../spend/rules.md)) |
-| F13 | Disputed entry | A payee or worker disputes the amount, payee or existence of a spend entry ([SPD-015](../spend/rules.md)) |
+| F13 | Disputed entry | A payee or worker disputes the amount, payee or existence of a spend entry ([SPD-015](../spend/rules.md)). Worker disputes count only within the group limits in [PRV-013](../../architecture/decision-records/ADR-010-protect-contributor-identities.md) |
 | F14 | Spend ahead of progress | A line is more than 75% spent, or payroll worker counts are more than 2 times observed counts, while verified observations show the work has not reached that stage |
 | F15 | Unconfirmed payee | A spend entry over R100,000 not independently confirmed ([SPD-015](../spend/rules.md)) within 30 days |
 | F16 | Not participating | A contract with no spend ledger, where participation was a contract condition |

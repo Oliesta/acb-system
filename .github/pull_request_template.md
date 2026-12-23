@@ -31,4 +31,4 @@
 - [ ] Documentation updated, or no doc impact stated
 - [ ] Changelog entry added in docs/CHANGELOG.md
 - [ ] All new or changed links checked
-- [ ] No personal information, credentials or real people's data
+- [ ] No personal information, credentials or real people's data, including in commit names, screenshots and file metadata

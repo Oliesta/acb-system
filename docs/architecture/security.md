@@ -12,7 +12,7 @@ An independent transparency platform will have powerful enemies. The main risks 
 | T2 | Many fake watchdog accounts (Sybil attack) | Watchdogs are trained and onboarded through a community partner, not open sign-up | [Evidence rules](../domains/evidence/rules.md) |
 | T3 | Fake or reused photos | In-app capture with time, GPS and hash. Duplicate fingerprints flagged | [EVD-002](../domains/evidence/rules.md), [EVD-003](../domains/evidence/rules.md) |
 | T4 | GPS spoofing | GPS is one signal, never proof on its own | [EVD-004](../domains/evidence/rules.md) |
-| T5 | Watchdogs identified and threatened | Identity never published. Observations delayed 72 hours and location coarsened. Public places only | [EVD-007](../domains/evidence/rules.md), [DSC-004](../domains/disclosure/rules.md) |
+| T5 | Watchdogs identified and threatened | Identity never published and not held by the platform. Observations delayed 72 hours and location coarsened. Public places only | [EVD-007](../domains/evidence/rules.md), [DSC-004](../domains/disclosure/rules.md), [PRV-009](decision-records/ADR-010-protect-contributor-identities.md) |
 | T6 | Defamation claims over flags | Factual wording, published methods, linked facts, right of reply, visible corrections | [FLG-001 to FLG-008](../domains/flags/rules.md) |
 | T7 | Source documents removed to hide evidence | Snapshots of every document, and removal shown as a flag | [SRC-003](../domains/sources/rules.md), [SRC-004](../domains/sources/rules.md) |
 | T8 | Operator quietly edits or deletes records | Append-only ledger anchored on-chain. Anyone can verify | [ADR-002](decision-records/ADR-002-public-chain-anchoring.md) |
@@ -27,6 +27,11 @@ An independent transparency platform will have powerful enemies. The main risks 
 | T17 | One ACB reference reused on several invoices | Every reference is unique, reuse is flagged | [SPD-INV-3](../domains/spend/rules.md) |
 | T18 | Contractor account taken over | A key per user, revoked by 2 admins, with later entries marked as suspect. 2-step sign-in and activity alerts | [SPD-021](../domains/spend/rules.md). Sign-in and alert rules to be written before Phase 2 |
 | T19 | Payroll totals reveal one person's wage | Totals held until 5 different people are included. Comparing months remains a risk | [SPD-022](../domains/spend/rules.md), WP12 |
+| T20 | Volunteers identified through Git, GitHub or LinkedIn, then threatened | Pseudonyms allowed, credit off by default, guidance before the first contribution. Past public activity cannot be recalled | [PRV-005 to PRV-007](decision-records/ADR-010-protect-contributor-identities.md) |
+| T21 | Supplier or worker identified by what they dispute | Warning before submitting. Worker disputes shown only as delayed group counts. A supplier dispute on a named entry still reveals the supplier | [PRV-012, PRV-013](decision-records/ADR-010-protect-contributor-identities.md) |
+| T22 | An insider leaks identities, or is forced to | Identities not collected, or held by at most 2 people. The community partner remains a target | [PRV-008, PRV-009](decision-records/ADR-010-protect-contributor-identities.md) |
+| T23 | A whistleblower sends evidence through an unsafe channel | No tips accepted until a secure channel is reviewed. Referral to specialists | [PRV-014](decision-records/ADR-010-protect-contributor-identities.md) |
+| T24 | The public maintainer is threatened to stop or change the project | Second maintainer, public code that others can continue, anchored records. Personal safety plan to be agreed privately | WP09, risk D8 |
 
 ## Takedown process
 
@@ -40,6 +45,7 @@ An independent transparency platform will have powerful enemies. The main risks 
 - It cannot stop a payment or an award. It can only make problems visible.
 - It cannot see what is never published, recorded or observed. Spending a contractor never records shows only as an unaccounted balance.
 - It cannot detect a supplier and contractor who agree on the same false entry. Only prices, site observations and bank records can point to that.
+- It cannot promise anyone complete anonymity, and it cannot provide physical protection.
 - It cannot prove wrongdoing. Flags point to where people with authority should look.
 
 ## Review requirements

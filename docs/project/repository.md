@@ -45,3 +45,4 @@ None yet. Set it to the prototype's public address once it exists (Phase 1, mile
 | Projects | On | The Phase 1 project board |
 | Wiki | Proposed: off | Docs live in the repository so they are reviewed and versioned (one fact, one place). Awaiting maintainer decision |
 | Discussions | Proposed: on | A place for volunteers and the public to ask questions without opening issues. Awaiting maintainer decision |
+| Private vulnerability reporting | Proposed: on (currently off) | Lets people report security and identity problems without a public issue. Awaiting maintainer decision |

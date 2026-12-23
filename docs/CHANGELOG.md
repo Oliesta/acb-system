@@ -1,5 +1,12 @@
 # Documentation Changelog
 
+## 2026-12-23 (contributor safety)
+
+- Proposed [ADR-010](architecture/decision-records/ADR-010-protect-contributor-identities.md) with rules PRV-005 to PRV-016: identities are protected by default and mostly not collected.
+- Added [Contributing privately](../CONTRIBUTING.md#contributing-privately) and a notice in [SECURITY.md](../SECURITY.md) that the project is not a whistleblower channel.
+- Changed the volunteer terms, onboarding and outreach templates: credit is off by default, risks are explained first, and conflicts of interest are declared privately.
+- Added threats T20 to T24, risk D8, and open questions Q12 and Q13. Worker disputes are now limited to group counts.
+
 ## 2026-12-22 (first anchor confirmed)
 
 - The [SPIKE-002](../spikes/002-anchoring/README.md) test anchor is confirmed in Bitcoin block 981179. The completed proof is stored in the repository.

@@ -58,15 +58,18 @@ Every volunteer agrees to these terms before starting work:
 
 - **Unpaid.** The role is voluntary. No payment, equity or future employment is promised.
 - **Licence.** Contributions are licensed under the project's [MIT Licence](../../LICENSE).
-- **Conflict of interest.** Volunteers MUST declare any current work for a public body, a bidder on public tenders or a political party. A declared conflict does not exclude someone, but they MUST NOT work on flags, sources or pilot selection that involve that organisation.
+- **Conflict of interest.** Volunteers MUST declare privately to the coordinator, never on GitHub, any current work for a public body, a bidder on public tenders or a political party. A declared conflict does not exclude someone, but they MUST NOT work on flags, sources or pilot selection that involve that organisation.
 - **Representation.** Volunteers MUST NOT speak for the project to government, funders or the media without the coordinator's approval.
 - **No real data.** Volunteers MUST use invented names and figures in examples and tests, and MUST NOT name or accuse individuals.
-- **Credit.** Volunteers are credited in the repository and can ask the coordinator for a reference letter describing their contribution.
+- **Risk.** Volunteers are told before they agree that work on procurement corruption can carry personal risk, and that the project cannot guarantee anonymity.
+- **Identity.** Volunteers choose whether to be public or use a pseudonym ([Contributing privately](../../CONTRIBUTING.md#contributing-privately)). Nobody may reveal another volunteer's identity, including after leaving.
+- **Credit.** Credit is off by default and given only if the volunteer chooses it in writing (PRV-006). A volunteer can ask the coordinator for a private reference letter.
 - **Stepping back.** A volunteer can step back at any time and should hand over their work in progress.
 
 ## Onboarding steps
 
 1. Read the [README](../../README.md), the [Overview](../context/overview.md) and the [Contributing guide](../../CONTRIBUTING.md).
-2. Confirm the volunteer terms and declare any conflict of interest to the coordinator.
-3. Receive a GitHub issue for the assigned work package, with its deliverables and end date.
-4. Agree a check-in rhythm with the coordinator (proposed: 30 minutes every 2 weeks).
+2. Talk through the risks with the coordinator and choose to be public or use a pseudonym. Do this **before** any GitHub activity.
+3. Confirm the volunteer terms and declare any conflict of interest privately to the coordinator.
+4. Receive a GitHub issue for the assigned work package, with its deliverables and end date. The issue names the role, not the person, unless they chose to be public.
+5. Agree a check-in rhythm with the coordinator (proposed: 30 minutes every 2 weeks).

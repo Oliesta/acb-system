@@ -31,7 +31,7 @@ Keeps a public, line-by-line record of how each awarded tender's funds are used.
 
 ## Checking entries
 - SPD-014: Anyone with an ACB reference MUST be able to look it up and see: amount, line item, payee company, date and stage.
-- SPD-015: A payee MAY confirm or dispute an entry using a code. The portal MUST show how the response was obtained: "through an independently sourced contact" or "through a contact supplied by the contractor". Only the first counts as **independently confirmed**. Disputes MUST be shown and feed the flags. See [ADR-009](../../architecture/decision-records/ADR-009-payee-confirmation-levels.md).
+- SPD-015: A payee MAY confirm or dispute an entry using a code. The portal MUST show how the response was obtained: "through an independently sourced contact" or "through a contact supplied by the contractor". Only the first counts as **independently confirmed**. Disputes MUST be shown and feed the flags, with worker disputes limited by [PRV-013](../../architecture/decision-records/ADR-010-protect-contributor-identities.md). See [ADR-009](../../architecture/decision-records/ADR-009-payee-confirmation-levels.md).
   Valid: "Confirmed through a contact supplied by the contractor". Invalid: "Confirmed" with no source.
 - SPD-019: The platform MUST send the code directly to the payee and MUST NOT show it to the contractor. Codes MUST be random, work once, and lock after 5 attempts. A contractor MUST NOT be able to replace an independently sourced contact.
 - SPD-020: Anyone MUST be able to list all entries that name a company, by its registration number. A company MUST be able to dispute such an entry without having its ACB reference, once its identity has been checked.

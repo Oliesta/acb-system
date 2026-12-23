@@ -8,6 +8,7 @@ The project is at the concept stage. Most useful contributions right now are to 
 
 - [Ways to contribute](#ways-to-contribute)
 - [How the project works: documentation first](#how-the-project-works-documentation-first)
+- [Contributing privately](#contributing-privately)
 - [Before you start](#before-you-start)
 - [Making a change](#making-a-change)
 - [Writing standards](#writing-standards)
@@ -41,6 +42,29 @@ The documentation in [docs](docs/README.md) is the source of truth. Code is buil
 - If code and documentation disagree, the documentation is correct until a maintainer decides otherwise. Report the disagreement in an issue. Do not silently change either one.
 - Every change, including a one-line fix, starts with the documentation.
 - A human maintainer approves every change and owns every decision.
+
+## Contributing privately
+
+Work on procurement corruption can carry real personal risk. Decide how visible you want to be **before** your first commit, issue, comment, star or fork. GitHub makes all of these public, and copies cannot be recalled. See [ADR-010](docs/architecture/decision-records/ADR-010-protect-contributor-identities.md).
+
+To lower the risk of being identified:
+
+1. Use a separate GitHub account with a pseudonym, a new email address, and no photo, employer or location. GitHub's terms limit how many free accounts one person may have, so check them first.
+2. In that account's email settings, turn on "Keep my email addresses private" and "Block command line pushes that expose my email".
+3. Set your Git name and email for this repository only, then check them with `git log -1 --format=fuller` before you push:
+
+   ```
+   git config user.name "<pseudonym>"
+   git config user.email "<GitHub noreply address>"
+   ```
+
+4. Do not follow, star or comment from your personal account, and do not mention the project on LinkedIn.
+5. Remove names, file paths and metadata from documents, screenshots and photos.
+6. Do not use a work device, work network or work email.
+
+This lowers the risk. It does not guarantee anonymity: writing style, working hours and specialist knowledge can still identify someone. If you work for a public body or a bidder, get independent legal advice first.
+
+**Do not send confidential documents or disclosures to this project.** It has no secure channel for them. See [SECURITY.md](SECURITY.md#this-is-not-a-whistleblower-channel).
 
 ## Before you start
 
@@ -102,7 +126,7 @@ Every rule has an ID made of a domain prefix and a number, for example `SPD-009`
 | `EVD` | [Evidence](docs/domains/evidence/rules.md) |
 | `FLG` | [Flags](docs/domains/flags/rules.md) |
 | `DSC` | [Disclosure](docs/domains/disclosure/rules.md) |
-| `IND`, `LED`, `PRV` | Defined in decision records ADR-005, ADR-002 and ADR-003 |
+| `IND`, `LED`, `PRV` | Defined in decision records: ADR-005 (`IND`), ADR-002 and ADR-008 (`LED`), ADR-003 and ADR-010 (`PRV`) |
 
 - Use the next free number in the domain. Retired IDs, including the archived `MIL` and `PAY` rules, MUST NOT be reused.
 - Update the Rule Ownership table in the domain's `rules.md` when you add a rule.
@@ -146,6 +170,7 @@ This project deals with corruption, which involves real people and organisations
 - be respectful and constructive in all discussions
 - never name or accuse individuals in issues, pull requests, commits or test data
 - use invented names and figures in examples and tests
+- never try to identify a pseudonymous contributor, or reveal who one is
 - keep discussion focused on the system, not on political parties or personalities
 
 Maintainers may remove content or contributors that do not meet these expectations.
