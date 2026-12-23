@@ -4,7 +4,7 @@ Status: Proposed
 Date: 2026-12-22
 Owner: @Oliesta
 
-This plan turns Phase 1 of the [phased plan](../context/overview.md#phased-plan) into milestones, acceptance criteria and dates. Roles (R01 to R12) and work packages (WP01 to WP12) are defined in [Volunteer roles and work packages](roles.md).
+This plan turns Phase 1 of the [phased plan](../context/overview.md#phased-plan) into milestones, acceptance criteria and dates. Roles (R01 to R14) and work packages (WP01 to WP12) are defined in [Volunteer roles and work packages](roles.md).
 
 ## Goal
 
@@ -142,6 +142,7 @@ Phase 1 is complete when all of these are met. They refine the exit criteria in 
 | D7 | OpenTimestamps calendars are slow or unavailable | Low | Low | Submit to at least 2 calendars (LED-005) and resubmit on alert (LED-007). |
 | D8 | A contributor or the maintainer is identified and threatened | Medium | High | Follow [ADR-010](../architecture/decision-records/ADR-010-protect-contributor-identities.md). Hold the [safety conversation](roles.md#safety-conversation) with every volunteer during onboarding. The maintainer agrees a personal safety plan with a specialist organisation before Phase 2. Work pauses if anyone is at risk. |
 | D9 | AI-generated code hides mistakes | Medium | High | Tests are written from the rules, not from the code. A person reads and understands every change before it is merged. Security-sensitive changes need 2 people. |
+| D10 | No suitable public partner (R14) found before the next blockchain call | High | Medium: the funding application waits, the prototype does not | Start looking in January. Do not lower the independence requirements to meet a deadline. |
 
 ## Indicative budget
 

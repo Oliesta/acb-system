@@ -138,7 +138,7 @@ Every rule has an ID made of a domain prefix and a number, for example `SPD-009`
 | `EVD` | [Evidence](docs/domains/evidence/rules.md) |
 | `FLG` | [Flags](docs/domains/flags/rules.md) |
 | `DSC` | [Disclosure](docs/domains/disclosure/rules.md) |
-| `IND`, `LED`, `PRV` | Defined in decision records: ADR-005 (`IND`), ADR-002 and ADR-008 (`LED`), ADR-003 and ADR-010 (`PRV`) |
+| `IND`, `LED`, `PRV`, `STK` | Defined in decision records: ADR-005 (`IND`), ADR-011 to ADR-014 (`STK`, technology), ADR-002 and ADR-008 (`LED`), ADR-003 and ADR-010 (`PRV`) |
 
 - Use the next free number in the domain. Retired IDs, including the archived `MIL` and `PAY` rules, MUST NOT be reused.
 - Update the Rule Ownership table in the domain's `rules.md` when you add a rule.

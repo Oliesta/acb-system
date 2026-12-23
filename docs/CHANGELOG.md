@@ -1,5 +1,10 @@
 # Documentation Changelog
 
+## 2026-12-23 (technology proposals and public partner)
+
+- Proposed [ADR-011](architecture/decision-records/ADR-011-python-fastapi-backend.md) (Python and FastAPI), [ADR-012](architecture/decision-records/ADR-012-postgresql-append-only.md) (PostgreSQL, append-only), [ADR-013](architecture/decision-records/ADR-013-react-portal.md) (React static portal) and [ADR-014](architecture/decision-records/ADR-014-portable-hosting.md) (hosting), with rules STK-001 to STK-014.
+- Added role R14, [public partner](project/roles.md#public-partner), with an outreach template, risk D10 and open question Q14.
+
 ## 2026-12-23 (faster Phase 1)
 
 - The maintainer moved the prototype target from 30 June to before April 2027. The [delivery plan](project/phase-1-delivery-plan.md) now has a core demo on 31 January and the full prototype on 26 March 2027.

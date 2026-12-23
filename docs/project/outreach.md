@@ -139,6 +139,35 @@ Would you be open to a chat?
 Oliesta
 ```
 
+### Public partner (R14)
+
+Send only to people the recruiter or a go-between has reason to trust. Do not post it publicly.
+
+```text
+Hi <name>,
+
+I coordinate the ACB System, an open-source project that aims to show South Africans how tender funds are spent, line by line. Oliesta is my project name.
+
+I'm looking for a partner with a South African company to be the project's public face for funding. The first target is the UNICEF Venture Fund, which offers up to US$100,000 without taking a share of the company. Its last blockchain call asked for tools that improve accountability with tamper-proof records, which is what we are building.
+
+What you'd bring:
+- a registered private company (or willingness to start one) that does not bid for public tenders
+- your name and voice on the application and pitch video
+- about 2 hours a week, and more close to a deadline.
+
+What we bring:
+- the design, the working spikes and a prototype planned for March 2027
+- a clear written agreement on money, roles and independence, checked by a lawyer.
+
+There is no guarantee of funding. This is a visible role, so I'd like to talk through what that means before you decide.
+
+The project is here: https://github.com/Oliesta/acb-system
+
+Would you be open to a conversation?
+
+Oliesta
+```
+
 ### Legal adviser (R06), sent to a firm or clinic
 
 ```text
@@ -147,7 +176,7 @@ Dear <firm or clinic name>
 I coordinate the ACB System, an open-source project that aims to show the public how South African tender funds are spent. Oliesta is a project name. I will gladly identify myself to an attorney once confidentiality is confirmed.
 
 We would value pro bono advice on:
-- which type of legal entity suits the project
+- which type of legal entity suits the project, and how a separate company could apply for grants without controlling what we publish
 - publishing factual risk indicators about companies on public contracts (defamation and POPIA)
 - protecting the personal information of volunteers and community observers.
 

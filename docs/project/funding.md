@@ -40,7 +40,7 @@ Checked on UNICEF's own pages and application form on 23 December 2026.
 | Names, year of birth and nationality of the main team members, and a 2-minute pitch video | Not met. Conflicts with working under an alias, see below |
 
 - **Strong fit:** the last blockchain call asked for tools that improve accountability with public blockchains and tamper-proof records.
-- **Identity:** the application needs real names, and UNICEF publishes the companies it funds. An alias cannot be used. Take legal advice first on who applies, for example a company led by a partner who is comfortable being public ([ADR-010](../architecture/decision-records/ADR-010-protect-contributor-identities.md)).
+- **Identity:** the application asks for real names, and UNICEF publishes the companies it funds. The maintainer decided to look for a [public partner](roles.md#public-partner) (R14), whose company applies. Ask UNICEF first whether a coordinator working under a pseudonym is acceptable.
 - **Independence:** a for-profit company MUST NOT gain control over what is published (IND-004). WP01 decides how it relates to a non-profit that runs the platform.
 - **Recommendation:** use the January form as a practice draft. Apply at the next blockchain call, once there is a company, a prototype and test results.
 
