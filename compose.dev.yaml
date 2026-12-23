@@ -1,0 +1,10 @@
+# Local development only. Opens the database to this computer, so the backend can run outside Docker.
+# See docs/operations/environments/local.md.
+services:
+  database:
+    ports:
+      - "127.0.0.1:${ACB_DEV_DB_PORT:-5432}:5432"
+    networks: [data, dev]
+
+networks:
+  dev:

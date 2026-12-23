@@ -91,4 +91,4 @@ Threats and controls are in [security.md](security.md). Failure modes to prepare
 | Flag engine produces a burst of flags | Flags for one definition exceed 3 times the weekly average | Recent changes to that definition and its input data |
 | Observation backlog | Observations awaiting moderation older than 7 days | Moderation queue size and moderator activity |
 
-These become runbook entries once environments exist.
+These become [runbook](../operations/runbook.md) entries as each component is built.

@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Status** | Early prototype. The project skeleton runs, but the spend ledger is not built yet. To run it, see the [Engineering standard](docs/standards/engineering.md#run-it) |
+| **Status** | Early prototype. The project skeleton runs, but the spend ledger is not built yet. To run it, see the [local environment guide](docs/operations/environments/local.md) |
 | **Focus** | South African public procurement |
 | **Maintainer** | [@Oliesta](https://github.com/Oliesta) |
 | **Licence** | [MIT](LICENSE) |

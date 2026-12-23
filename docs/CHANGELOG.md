@@ -1,5 +1,10 @@
 # Documentation Changelog
 
+## 2026-12-23 (operations)
+
+- Added the [local environment guide](operations/environments/local.md) and the [runbook](operations/runbook.md). The guide replaces the "Run it" steps in the Engineering standard.
+- Added `compose.dev.yaml`, so the backend and portal can run outside Docker during development.
+
 ## 2026-12-23 (project skeleton)
 
 - Added the project skeleton for WP03: backend, database accounts and first migration, portal, containers, and automated checks. WP03 still needs a second reviewer, because it touches ledger storage and account permissions.

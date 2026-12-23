@@ -5,9 +5,9 @@
   "license": "MIT",
   "engines": { "node": ">=22.12.0" },
   "scripts": {
-    "dev": "next dev",
+    "dev": "NEXT_TELEMETRY_DISABLED=1 next dev --hostname 127.0.0.1",
     "typecheck": "next typegen && tsc --noEmit",
-    "build": "next build",
+    "build": "NEXT_TELEMETRY_DISABLED=1 next build",
     "check": "node scripts/check-export.mjs"
   },
   "dependencies": {

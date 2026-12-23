@@ -14,15 +14,7 @@ How code is laid out, written, tested and run. The reasons are in [ADR-011](../a
 
 ## Run it
 
-You need Docker. From the repository root:
-
-```bash
-cp .env.example .env      # then set 3 different passwords
-docker compose up --build --detach --wait
-./scripts/smoke_test.sh
-```
-
-Open http://127.0.0.1:8080. `docker compose down` stops it and keeps the data.
+Follow the [local environment guide](../operations/environments/local.md). If something goes wrong, see the [runbook](../operations/runbook.md).
 
 ## Check it
 

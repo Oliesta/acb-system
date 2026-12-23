@@ -11,6 +11,13 @@ These docs are the source of truth for the ACB System. Code is derived from them
 5. [Security and threat model](architecture/security.md): how the system can be attacked, including by insiders.
 6. [Engineering standard](standards/engineering.md): how to run, check and write the code.
 
+## Operations
+
+| Document | Purpose |
+|----------|---------|
+| [Local environment guide](operations/environments/local.md) | Run and develop the system on your own computer |
+| [Runbook](operations/runbook.md) | What to do when something fails |
+
 ## Project
 
 | Document | Purpose |
