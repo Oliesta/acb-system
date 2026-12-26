@@ -25,7 +25,7 @@ Follow the [local environment guide](../operations/environments/local.md). If so
 | Portal | `cd portal && npm ci && npm run typecheck && npm run build && npm run check` | Node.js 24 |
 | Whole system | `./scripts/smoke_test.sh`, with the system running | Docker |
 
-GitHub runs all of these on every pull request and every push to `main`. A separate scan checks our images for known vulnerabilities every week, and when dependencies change.
+GitHub runs all of these on every pull request, and every push to `develop` or `main`. A separate scan checks our images for known vulnerabilities every week, and when dependencies change.
 
 ## Coding
 

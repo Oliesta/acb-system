@@ -1,3 +1,5 @@
+<!-- Merge into develop, not main. See CONTRIBUTING.md. -->
+
 ## Change
 
 <!-- What does this change do, and why? Link the related issue. -->

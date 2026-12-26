@@ -19,6 +19,8 @@ The public API is described in the [API specification](api/specification.md).
 
 | Document | Purpose |
 |----------|---------|
+| [Environments](operations/environments/README.md) | Local, staging and production, and which branch each one runs |
+| [Releasing](operations/releasing.md) | How work moves from `develop` to `main`, and how to fix or undo a release |
 | [Local environment guide](operations/environments/local.md) | Run and develop the system on your own computer |
 | [Runbook](operations/runbook.md) | What to do when something fails |
 
@@ -64,6 +66,7 @@ Architecture Decision Records (ADRs) live in [decision-records](architecture/dec
 | [ADR-012](architecture/decision-records/ADR-012-postgresql-append-only.md) | Store the ledger in PostgreSQL as append-only events | Accepted |
 | [ADR-013](architecture/decision-records/ADR-013-nextjs-static-portal.md) | Build the portal in Next.js as static files | Accepted |
 | [ADR-014](architecture/decision-records/ADR-014-portable-hosting.md) | Host the prototype in containers on one small server | Accepted |
+| [ADR-015](architecture/decision-records/ADR-015-branches-and-environments.md) | Merge work into develop, and release from main | Proposed |
 
 ## Domain rules
 

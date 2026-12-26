@@ -25,7 +25,10 @@ Run every command in this guide from the repository root, unless it says otherwi
 ```bash
 git clone https://github.com/Oliesta/acb-system.git
 cd acb-system
+git switch develop
 ```
+
+Work happens on `develop`, not `main`. See [Branches](../../../CONTRIBUTING.md#branches).
 
 Create `.env` with 3 random passwords. Do this once: the database keeps the first passwords it is given.
 

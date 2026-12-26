@@ -1,6 +1,6 @@
 # Runbook
 
-What to do when something fails. It covers the [local environment](environments/local.md), the only one that exists. Entries for a hosted server MUST be added before the first public demo.
+What to do when something fails. It covers the [local environment](environments/local.md), the only one that is running. See [Environments](environments/README.md). Entries for a hosted server MUST be added before the first public demo.
 
 Commands are read-only unless marked **CHANGE**. Run them from the repository root.
 

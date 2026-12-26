@@ -2,8 +2,10 @@ name: Checks
 
 on:
   push:
-    branches: [main]
+    branches: [develop, main]
   pull_request:
+    # "edited" reruns the checks when the target branch is changed, so release-source cannot be avoided.
+    types: [opened, synchronize, reopened, edited]
 
 permissions:
   contents: read
@@ -13,6 +15,22 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  release-source:
+    # main changes only through a release or a hotfix (STK-017).
+    if: github.base_ref == 'main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - env:
+          SOURCE: ${{ github.head_ref }}
+          FROM_REPOSITORY: ${{ github.event.pull_request.head.repo.full_name }}
+        run: |
+          if [ "$FROM_REPOSITORY" = "$GITHUB_REPOSITORY" ]; then
+            case "$SOURCE" in develop | hotfix/?*) exit 0 ;; esac
+          fi
+          echo "::error::Please change this pull request to merge into develop. See CONTRIBUTING.md."
+          exit 1
+
   documentation:
     runs-on: ubuntu-latest
     timeout-minutes: 5

@@ -88,10 +88,32 @@ Every change follows these five steps, in order:
 
 A change that has no effect on the documentation MUST say so in the pull request with the line `No doc impact, because <reason>`.
 
-### Branches and commits
+### Branches
 
-- Fork the repository and create a branch from `main`, named after the change, for example `docs/spend-ledger-vat` or `fix/flag-f10-threshold`.
-- Keep each pull request to one logical change.
+**Merge into `develop`, never into `main`.** `main` is what the public sees. See [ADR-015](docs/architecture/decision-records/ADR-015-branches-and-environments.md).
+
+```text
+your branch --> develop --> main
+   local        staging     production
+```
+
+1. Fork the repository, and create your branch from `develop`:
+
+   ```bash
+   git switch develop
+   git pull
+   git switch --create feature/acb-reference
+   ```
+
+2. Start the name with `feature/`, `fix/` or `docs/`, then describe the change. Never put a person's name in it.
+3. Open the pull request against `develop`. It is merged with **Squash and merge**, so your change becomes one commit.
+4. Delete the branch after the merge.
+
+Maintainers move `develop` to `main` by [releasing](docs/operations/releasing.md).
+
+### Commits
+
+- Keep each pull request to one logical change, small enough to review in 30 minutes.
 - Write commit messages in the imperative, with a short summary line, for example `Add VAT handling to spend entries`.
 
 ## Using AI tools
@@ -138,7 +160,7 @@ Every rule has an ID made of a domain prefix and a number, for example `SPD-009`
 | `EVD` | [Evidence](docs/domains/evidence/rules.md) |
 | `FLG` | [Flags](docs/domains/flags/rules.md) |
 | `DSC` | [Disclosure](docs/domains/disclosure/rules.md) |
-| `IND`, `LED`, `PRV`, `STK` | Defined in decision records: ADR-005 (`IND`), ADR-011 to ADR-014 (`STK`, technology), ADR-002 and ADR-008 (`LED`), ADR-003 and ADR-010 (`PRV`) |
+| `IND`, `LED`, `PRV`, `STK` | Defined in decision records: ADR-005 (`IND`), ADR-011 to ADR-015 (`STK`, technology), ADR-002 and ADR-008 (`LED`), ADR-003 and ADR-010 (`PRV`) |
 
 - Use the next free number in the domain. Retired IDs, including the archived `MIL` and `PAY` rules, MUST NOT be reused.
 - Update the Rule Ownership table in the domain's `rules.md` when you add a rule.
@@ -157,7 +179,7 @@ Pull requests use the [pull request template](.github/pull_request_template.md).
 
 ## Review
 
-Every pull request needs approval from a maintainer.
+Every pull request needs approval from a maintainer. GitHub does not let anyone approve their own, so until there is a second maintainer, @Oliesta merges their own changes once the checks pass. Anything on the list below is then marked "not independently reviewed" in the pull request.
 
 Changes that touch the following areas MUST also be approved by a second reviewer:
 

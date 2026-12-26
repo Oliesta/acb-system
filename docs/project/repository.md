@@ -37,6 +37,21 @@ Open-source transparency platform that makes the use of South African public ten
 
 None yet. Set it to the prototype's public address once it exists (Phase 1, milestone M5 in the [Phase 1 delivery plan](phase-1-delivery-plan.md)).
 
+## Branches
+
+For [ADR-015](../architecture/decision-records/ADR-015-branches-and-environments.md). Not applied yet.
+
+| Setting | `develop` | `main` |
+|---------|-----------|--------|
+| Default branch | Yes | No |
+| Pull request required | Yes | Yes |
+| Approvals required | 0 now, 1 once there is a second maintainer | 0 now, 1 once there is a second maintainer |
+| Checks that must pass | `documentation`, `backend`, `portal`, `system` | The same, and `release-source` |
+| Force pushes and deletion | Blocked | Blocked |
+| Merge method | Squash. Merge commit when bringing a hotfix back | Merge commit |
+
+Also turn on "Automatically delete head branches". The two protected branches are not affected.
+
 ## Features
 
 | Feature | Setting | Why |
