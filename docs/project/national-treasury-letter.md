@@ -1,18 +1,23 @@
 # Letter to National Treasury
 
-Status: Draft, not sent
+Status: Sent on 26 December 2026 under the project alias. Awaiting reply
 Owner: @Oliesta
 Answers: open question Q10 in the [Overview](../context/overview.md#open-questions)
 
 Asks for permission to collect the eTender award list and reports the amount fault found in [SPIKE-004](../../spikes/004-etender-data/README.md).
 
-## Before sending
+## Follow-up
+
+- Follow up by email on 11 January 2027, the tenth working day, if there is no reply. After that, phone 012 406 9222.
+- A reply was requested by 12 February 2027. No reply does not count as permission.
+- Record the outcome here, without the name or contact details of the official who replies.
+
+## Checks before sending
 
 - Send to `cpo@treasury.gov.za`, the address given in the [publication policy](https://data.etenders.gov.za/Home/LearnMore) for questions about the data.
 - Replace everything in angle brackets. The letter links the sender to the project in government records, so decide first whether that is acceptable ([ADR-010](../architecture/decision-records/ADR-010-protect-contributor-identities.md)). It can also be sent through a legal adviser or partner organisation.
 - Open the three example links again and check that the amounts are still wrong. If they have been corrected, remove that section.
-- Record the date sent here. If there is no reply after 10 working days, follow up by email, then by phone on 012 406 9222, the number on the Transparency Portal.
-- File the reply before WP08 starts in mid-February 2027. If permission is refused, use the fallback in [SPIKE-004](../../spikes/004-etender-data/README.md#recommendation-for-wp08). No reply does not count as permission.
+- File the reply before WP08 starts in mid-February 2027. If permission is refused, use the fallback in [SPIKE-004](../../spikes/004-etender-data/README.md#recommendation-for-wp08).
 
 ## Letter
 

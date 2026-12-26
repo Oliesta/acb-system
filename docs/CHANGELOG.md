@@ -1,5 +1,9 @@
 # Documentation Changelog
 
+## 2026-12-26
+
+- Recorded that the [letter to National Treasury](project/national-treasury-letter.md) was sent, with a follow-up date of 11 January 2027.
+
 ## 2026-12-23 (operations)
 
 - Added the [local environment guide](operations/environments/local.md) and the [runbook](operations/runbook.md). The guide replaces the "Run it" steps in the Engineering standard.
