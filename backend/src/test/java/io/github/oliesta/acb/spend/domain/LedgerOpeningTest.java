@@ -13,7 +13,7 @@ import org.junit.jupiter.params.provider.ValueSource;
 class LedgerOpeningTest {
 
     private static BudgetLine line(String name, String budget) {
-        return new BudgetLine(name, "Something specific", Rand.of(budget));
+        return new BudgetLine(name, "Something specific", Rand.of(budget), false);
     }
 
     private static LedgerOpened open(String award, boolean reviewed, BudgetLine... lines) {
@@ -46,8 +46,8 @@ class LedgerOpeningTest {
     @ValueSource(strings = {"", "  "})
     @DisplayName("SPD-001: a line needs a name and a description")
     void spd001NeedsNameAndDescription(String missing) {
-        assertThatThrownBy(() -> new BudgetLine(missing, "Covers", Rand.of("1"))).hasMessageStartingWith("SPD-001");
-        assertThatThrownBy(() -> new BudgetLine("Name", missing, Rand.of("1"))).hasMessageStartingWith("SPD-001");
+        assertThatThrownBy(() -> new BudgetLine(missing, "Covers", Rand.of("1"), false)).hasMessageStartingWith("SPD-001");
+        assertThatThrownBy(() -> new BudgetLine("Name", missing, Rand.of("1"), false)).hasMessageStartingWith("SPD-001");
     }
 
     @ParameterizedTest

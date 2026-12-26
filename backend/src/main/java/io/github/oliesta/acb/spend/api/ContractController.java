@@ -1,9 +1,8 @@
 package io.github.oliesta.acb.spend.api;
 
 import io.github.oliesta.acb.spend.application.SpendLedger;
-import io.github.oliesta.acb.spend.application.SpendLedger.OpenLedger;
-import io.github.oliesta.acb.spend.domain.BudgetLine;
 import io.github.oliesta.acb.spend.domain.ContractCode;
+import io.github.oliesta.acb.spend.domain.ContractLedger;
 import io.github.oliesta.acb.spend.domain.Rand;
 import java.time.Instant;
 import java.util.List;
@@ -19,14 +18,19 @@ class ContractController {
 
     record ContractSummary(String code, String title, Rand awardValue) {}
 
-    record ContractLedger(
+    record LineView(String name, String covers, boolean contingency, Rand budget, Rand used, Rand left) {}
+
+    record LedgerView(
             String code,
             String title,
             String publicBody,
             String contractor,
             Instant openedAt,
             Rand budget,
-            List<BudgetLine> lines) {}
+            Rand used,
+            Rand left,
+            List<LineView> lines,
+            List<EntryView> entries) {}
 
     private final SpendLedger ledger;
 
@@ -38,26 +42,38 @@ class ContractController {
     List<ContractSummary> contracts() {
         return ledger.list().stream()
                 .map(open -> new ContractSummary(
-                        open.code(), open.details().title(), open.details().awardValue()))
+                        open.code().value(), open.opening().title(), open.opening().awardValue()))
                 .toList();
     }
 
     @GetMapping("/api/contracts/{code}/ledger")
-    ResponseEntity<ContractLedger> contract(@PathVariable String code) {
+    ResponseEntity<LedgerView> contract(@PathVariable String code) {
         // A badly formed code is treated like an unknown one.
-        Optional<OpenLedger> open = ContractCode.isValid(code) ? ledger.find(new ContractCode(code)) : Optional.empty();
+        Optional<ContractLedger> open =
+                ContractCode.isValid(code) ? ledger.find(new ContractCode(code)) : Optional.empty();
         return ResponseEntity.of(open.map(ContractController::toView));
     }
 
-    private static ContractLedger toView(OpenLedger open) {
-        var details = open.details();
-        return new ContractLedger(
-                open.code(),
-                details.title(),
-                details.publicBody(),
-                details.contractor(),
-                open.openedAt(),
-                details.awardValue(),
-                details.lines());
+    private static LedgerView toView(ContractLedger ledger) {
+        var opening = ledger.opening();
+        return new LedgerView(
+                ledger.code().value(),
+                opening.title(),
+                opening.publicBody(),
+                opening.contractor(),
+                ledger.openedAt(),
+                opening.awardValue(),
+                ledger.used(),
+                opening.awardValue().minus(ledger.used()),
+                opening.lines().stream()
+                        .map(line -> new LineView(
+                                line.name(),
+                                line.covers(),
+                                line.contingency(),
+                                line.budget(),
+                                ledger.used(line),
+                                ledger.left(line)))
+                        .toList(),
+                ledger.entries().reversed().stream().map(EntryView::of).toList());
     }
 }

@@ -34,12 +34,16 @@ public class EventLog {
     /**
      * Reads a contract's history, lets the caller check it and choose the next event, then adds that event. Writers
      * wait for each other, so the history cannot change in between (LED-011). If the caller throws, nothing is added.
+     *
+     * @return the event that was added
      */
     @Transactional
-    public void write(String contract, Function<List<RecordedEvent>, NewEvent> decide) {
+    public NewEvent write(String contract, Function<List<RecordedEvent>, NewEvent> decide) {
         // Released by PostgreSQL when the transaction ends.
         jdbc.sql("select pg_advisory_xact_lock(?)").param(WRITE_LOCK).query((row, n) -> 0).list();
-        append(contract, decide.apply(read(contract)));
+        NewEvent event = decide.apply(read(contract));
+        append(contract, event);
+        return event;
     }
 
     /** A contract's events, oldest first. */
