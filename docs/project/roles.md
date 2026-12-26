@@ -91,7 +91,8 @@ Every volunteer agrees to these terms before starting work:
 2. Have the [safety conversation](#safety-conversation) with the coordinator and choose to be public or use a pseudonym, ideally before any GitHub activity.
 3. Confirm the volunteer terms and declare any conflict of interest privately to the coordinator.
 4. Receive a GitHub issue for the assigned work package, with its deliverables and end date. The issue names the role, not the person, unless they chose to be public.
-5. Agree a check-in rhythm with the coordinator (proposed: a message every 2 weeks).
+5. Join Slack if they want to, after reading what other members can see ([Using Slack](outreach.md#using-slack)).
+6. Agree a check-in rhythm with the coordinator (proposed: a message every 2 weeks).
 
 ## Safety conversation
 

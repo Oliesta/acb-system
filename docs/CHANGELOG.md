@@ -2,6 +2,7 @@
 
 ## 2026-12-26
 
+- Added [Slack](project/outreach.md#using-slack) for day-to-day volunteer conversation, with privacy rules.
 - Recorded that the [letter to National Treasury](project/national-treasury-letter.md) was sent, with a follow-up date of 11 January 2027.
 
 ## 2026-12-23 (operations)

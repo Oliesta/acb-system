@@ -23,9 +23,23 @@ How to recruit volunteers under a project alias, without using anyone's personal
 | GitHub | Public calls for help, code and document reviews | The alias account. Issues describe the work, never the volunteer |
 | Project email | First replies | Display name set to the alias. No personal recovery details visible, signature or photo |
 | [Signal](https://signal.org/) | Private conversations | Alias as profile name. Share a username, set "Who can see my number" to "Nobody", and turn on disappearing messages |
+| [Slack](https://slack.com/) | Day-to-day work with volunteers who have agreed to join | See [Using Slack](#using-slack) |
 | Calls | Only when text is not enough | Audio only, through Signal. A voice can identify someone, so either side may choose text instead |
 
 Do not use a calendar invitation, shared document or video meeting from a personal account. They show names and email addresses.
+
+### Using Slack
+
+Slack is for conversation. It is not a private channel and not a record.
+
+- Volunteers join only after they agree in writing. Slack is optional: email and GitHub work too.
+- Before joining, tell them that other members can see their Slack name, photo and time zone, and can message them. Suggest a pseudonym and a separate email address if they want privacy.
+- Hide members' email addresses in the workspace settings before inviting anyone. Slack [shows them by default](https://slack.com/help/articles/228020667-Manage-email-display).
+- Only the coordinator invites people. Do not share an open invitation link.
+- Add each person only to the channels they need.
+- Never post personal information, passwords, confidential documents, tip-offs, conflict of interest declarations or security problems. Security problems follow the [security policy](../../SECURITY.md).
+- Record decisions in the repository the same week. On the free plan, Slack [hides messages after 90 days and deletes them after 1 year](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack).
+- Remove a person's access on the day they leave.
 
 ## Where to recruit
 
