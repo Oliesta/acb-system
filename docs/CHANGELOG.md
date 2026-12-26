@@ -5,6 +5,8 @@
 - Proposed [ADR-015](architecture/decision-records/ADR-015-branches-and-environments.md): work merges into `develop`, and `main` is production. Added guides for [environments](operations/environments/README.md) and [releasing](operations/releasing.md), and rules STK-017 to STK-021.
 - First step of the spend ledger (WP04): opening a contract with its budget lines, shown on a public page. Nobody can write through the web until entries can be signed.
 - Added the [ledger rules](domains/ledger/rules.md) (LED-009 to LED-012, event format and history check), rules SPD-023 and SPD-024, and the [API specification](api/specification.md). SPD-001 and SPD-002 are more exact.
+- Second step of the spend ledger (WP04): orders, payments, reversals and ACB references, with a public page to [look up a reference](api/specification.md). Entries can only be recorded by the example data until they can be signed.
+- Added rules SPD-025 (amounts must agree) and SPD-026 (no future dates). SPD-005, SPD-008, SPD-009 and SPD-013 are more exact. Payees without a company registration number are an open question for the legal review.
 - Added [Slack](project/outreach.md#using-slack) for day-to-day volunteer conversation, with privacy rules.
 - Recorded that the [letter to National Treasury](project/national-treasury-letter.md) was sent, with a follow-up date of 11 January 2027.
 

@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Status** | Early prototype. You can open an example contract and see its budget lines. Recording spending is next. To run it, see the [local environment guide](docs/operations/environments/local.md) |
+| **Status** | Early prototype. You can open an example contract, see its budget and spending, and check an ACB reference. Signing entries is next. To run it, see the [local environment guide](docs/operations/environments/local.md) |
 | **Focus** | South African public procurement |
 | **Maintainer** | [@Oliesta](https://github.com/Oliesta) |
 | **Licence** | [MIT](LICENSE) |

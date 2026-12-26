@@ -32,6 +32,10 @@ public record Rand(BigDecimal amount) implements Comparable<Rand> {
         return new Rand(amount.add(other.amount));
     }
 
+    public Rand minus(Rand other) {
+        return new Rand(amount.subtract(other.amount));
+    }
+
     @Override
     public int compareTo(Rand other) {
         return amount.compareTo(other.amount);
