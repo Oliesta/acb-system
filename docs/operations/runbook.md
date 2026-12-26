@@ -119,10 +119,16 @@ An event is missing, or its content differs from an earlier copy.
 ### What to do
 
 1. Do not fix, delete or restart anything.
-2. On your own computer with invented data, check whether you switched off the triggers while testing.
-3. Anywhere else, treat it as a security incident and report it privately, as described in the [security policy](../../SECURITY.md).
+2. Recalculate every hash. This is read-only. No rows means the history is intact:
 
-The commands for checking the hash chain and Bitcoin anchors will be added with the ledger (WP04) and anchoring (WP06).
+   ```bash
+   docker compose exec -T database psql -U postgres -d acb < database/checks/verify_history.sql
+   ```
+
+3. On your own computer with invented data, check whether you switched off the triggers while testing.
+4. Anywhere else, treat it as a security incident and report it privately, as described in the [security policy](../../SECURITY.md).
+
+This check cannot detect someone who rewrote the whole history from one point onwards. The command for checking Bitcoin anchors will be added with anchoring (WP06).
 
 ## Adding an entry
 

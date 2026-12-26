@@ -8,9 +8,14 @@ Keeps a public, line-by-line record of how each awarded tender's funds are used.
 - SPD-INV-2: Sum of line item budgets = budget.
 - SPD-INV-3: Every ACB reference is unique across the whole system and never reused.
 
+## Opening a ledger
+- SPD-023: A contract MUST have only one spend ledger. A second opening MUST be refused.
+- SPD-024: A contract code MUST be 3 to 10 characters, using only the letters A to Z and the digits 0 to 9. It never changes, because it is part of every ACB reference.
+  Valid: `STD01`. Invalid: `std-01`.
+
 ## Budget rules
-- SPD-001: A ledger MUST be opened with line items taken from the contract's bill of quantities or pricing schedule. Each line has a name, a Rand budget and a description of what it covers.
-- SPD-002: Line items MUST NOT overlap. Each kind of cost belongs to exactly one line. Overlap cannot be detected by code, so line descriptions MUST be reviewed by a person when the ledger opens.
+- SPD-001: A ledger MUST be opened with line items taken from the contract's bill of quantities or pricing schedule. Each line has a name, a Rand budget and a description of what it covers. Names MUST be different, ignoring capital letters, and each budget MUST be more than zero.
+- SPD-002: Line items MUST NOT overlap. Each kind of cost belongs to exactly one line. Overlap cannot be detected by code, so line descriptions MUST be reviewed by a person when the ledger opens. A ledger MUST NOT open without confirmation that this was done, and the confirmation is part of the event.
   Valid: scoreboards only in "Seating and fixtures". Invalid: scoreboards in both "Seating and fixtures" and "Equipment and furniture".
 - SPD-003: Amounts MUST be in Rand, to the cent. Line budgets and balances MUST include VAT. Ledger entries are records only. They MUST NOT be tokens, have no value, and cannot be transferred.
 - SPD-004: Moving budget between lines MUST be recorded as a reallocation with a reason. A reallocation over 10% of either line's original budget MUST be flagged. (Proposed threshold.)
@@ -65,7 +70,8 @@ Keeps a public, line-by-line record of how each awarded tender's funds are used.
 ## Rule Ownership
 | Rule ID | Module | Test |
 |---------|--------|------|
-| SPD-001 to SPD-022 | Spend ledger service, Contractor portal, Reference lookup | Planned |
+| SPD-INV-1 (no variations yet), SPD-INV-2, SPD-001 to SPD-003, SPD-023, SPD-024 | `backend`, module `spend` | `LedgerOpeningTest`, `SpendLedgerTest` |
+| All others | Spend ledger service, Contractor portal, Reference lookup | Planned |
 
 ## Owner
 @Oliesta

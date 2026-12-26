@@ -11,6 +11,10 @@ These docs are the source of truth for the ACB System. Code is derived from them
 5. [Security and threat model](architecture/security.md): how the system can be attacked, including by insiders.
 6. [Engineering standard](standards/engineering.md): how to run, check and write the code.
 
+## API
+
+The public API is described in the [API specification](api/specification.md).
+
 ## Operations
 
 | Document | Purpose |
@@ -67,6 +71,7 @@ Each domain has a `rules.md` with Rule IDs, edge cases and acceptance criteria.
 
 | Domain | Prefix | Responsibility |
 |--------|--------|----------------|
+| [Ledger](domains/ledger/rules.md) | `LED` | The append-only event history that every other domain writes to |
 | [Spend ledger](domains/spend/rules.md) | `SPD` | Budget lines, spend entries and ACB references per tender |
 | [Sources](domains/sources/rules.md) | `SRC` | Collecting public data, snapshots and provenance |
 | [Tenders](domains/tenders/rules.md) | `TND` | One linked record per tender and contract |

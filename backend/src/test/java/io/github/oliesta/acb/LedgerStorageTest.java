@@ -19,7 +19,7 @@ class LedgerStorageTest {
                 Statement statement = connection.createStatement()) {
             connection.setAutoCommit(false);
             try {
-                assertThat(statement.executeUpdate(insertAfter("00"))).isEqualTo(1);
+                assertThat(statement.executeUpdate(insertAfter("ff"))).isEqualTo(1);
                 statement.execute(sql);
             } finally {
                 connection.rollback();
@@ -29,8 +29,8 @@ class LedgerStorageTest {
 
     private static String insertAfter(String previous) {
         return """
-                insert into ledger.event (kind, payload, salt, prev_hash, hash)
-                values ('test', '{}', decode(repeat('01', 32), 'hex'), decode(repeat('%s', 32), 'hex'),
+                insert into ledger.event (kind, contract, payload, salt, prev_hash, hash)
+                values ('test', 'TEST', '{"type":"test","contract":"TEST"}', decode(repeat('01', 32), 'hex'), decode(repeat('%s', 32), 'hex'),
                         sha256(gen_random_uuid()::text::bytea))
                 """.formatted(previous);
     }
@@ -76,7 +76,15 @@ class LedgerStorageTest {
     @Test
     @DisplayName("LED-001: two events cannot follow the same event")
     void led001HistoryCannotFork() {
-        assertThatThrownBy(() -> addEventThen(TestDatabase.APP, insertAfter("00")))
+        assertThatThrownBy(() -> addEventThen(TestDatabase.APP, insertAfter("ff")))
                 .hasMessageContaining("event_prev_hash_key");
+    }
+
+    @ParameterizedTest
+    @ValueSource(strings = {"{\"type\":\"other\",\"contract\":\"TEST\"}", "{\"type\":\"test\"}", "{}"})
+    @DisplayName("LED-009: the columns must agree with the hashed text")
+    void led009ColumnsMatchText(String payload) {
+        String sql = insertAfter("fe").replace("{\"type\":\"test\",\"contract\":\"TEST\"}", payload);
+        assertThatThrownBy(() -> addEventThen(TestDatabase.APP, sql)).hasMessageContaining("event_matches_payload");
     }
 }

@@ -44,7 +44,7 @@ docker compose up --build --detach --wait
 ./scripts/smoke_test.sh
 ```
 
-The first run downloads images and takes several minutes. Open http://127.0.0.1:8080. You should see "The ledger is available."
+The first run downloads images and takes several minutes. Open http://127.0.0.1:8080. You should see "The ledger is available" and the example stadium.
 
 ## Option 2: develop with fast feedback
 
@@ -62,10 +62,10 @@ docker compose -f compose.yaml -f compose.dev.yaml run --rm migrate
 ```bash
 set -a; . ./.env; set +a
 cd backend
-SERVER_ADDRESS=127.0.0.1 ACB_DB_PASSWORD="$ACB_APP_PASSWORD" ./mvnw spring-boot:run
+SPRING_PROFILES_ACTIVE=demo SERVER_ADDRESS=127.0.0.1 ACB_DB_PASSWORD="$ACB_APP_PASSWORD" ./mvnw spring-boot:run
 ```
 
-`SERVER_ADDRESS` keeps the backend closed to other computers on your network. Check it with `curl http://127.0.0.1:8080/api/status`. Restart it after a Java change.
+The `demo` profile loads the invented [village stadium](../../context/example-stadium.md). `SERVER_ADDRESS` keeps the backend closed to other computers on your network. Check it with `curl http://127.0.0.1:8080/api/status`. Restart it after a Java change.
 
 **3. Start the portal**, in a third terminal
 

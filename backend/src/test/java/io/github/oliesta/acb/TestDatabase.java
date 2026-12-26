@@ -8,9 +8,9 @@ import org.testcontainers.postgresql.PostgreSQLContainer;
 import org.testcontainers.utility.MountableFile;
 
 /** One real PostgreSQL for all tests, set up with the same account script and migrations as production. */
-final class TestDatabase {
+public final class TestDatabase {
 
-    static final String OWNER = "acb_owner";
+    public static final String OWNER = "acb_owner";
     static final String APP = "acb_app";
     static final String PASSWORD = "test-only";
 
@@ -37,7 +37,7 @@ final class TestDatabase {
         return "jdbc:postgresql://" + CONTAINER.getHost() + ":" + CONTAINER.getMappedPort(5432) + "/acb";
     }
 
-    static Connection connectAs(String account) throws SQLException {
+    public static Connection connectAs(String account) throws SQLException {
         return DriverManager.getConnection(url(), account, PASSWORD);
     }
 }

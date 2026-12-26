@@ -45,6 +45,8 @@ services:
   backend:
     build: backend
     environment:
+      # Loads the invented stadium. Remove this before any real contract is added.
+      SPRING_PROFILES_ACTIVE: demo
       ACB_DB_URL: jdbc:postgresql://database:5432/acb
       ACB_DB_USER: acb_app
       ACB_DB_PASSWORD: ${ACB_APP_PASSWORD:?set it in .env}

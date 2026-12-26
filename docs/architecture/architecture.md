@@ -1,6 +1,6 @@
 # Architecture
 
-Status: Proposed. The project skeleton exists: event storage, a status check and one portal page. The components below are not built yet.
+Status: Proposed. The event history, opening a spend ledger, and public pages showing a contract's budget exist. Spend entries, signing, anchoring and the other components are not built yet.
 
 ## Principles
 

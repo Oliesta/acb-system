@@ -13,6 +13,14 @@ case "$page" in *"ACB System"*) ;; *) fail "the portal page is wrong" ;; esac
 status=$(curl -fsS --max-time 10 "http://127.0.0.1:8080/api/status?check=log-marker") || fail "the backend does not answer"
 case "$status" in *'"ledger":"available"'*) ;; *) fail "the ledger is not available: $status" ;; esac
 
+ledger=$(curl -fsS --max-time 10 http://127.0.0.1:8080/api/contracts/STD01/ledger) || fail "the example stadium is missing"
+case "$ledger" in *'"budget":"10000000.00"'*) ;; *) fail "the example stadium is wrong: $ledger" ;; esac
+
+curl -fsS --max-time 10 -o /dev/null http://127.0.0.1:8080/contract || fail "the contract page does not open"
+
+problems=$(docker compose exec -T database psql -U postgres -d acb -At < database/checks/verify_history.sql) || fail "the history check did not run"
+[ -z "$problems" ] || fail "ledger history does not match its hashes (LED-010): $problems"
+
 code=$(curl -s --max-time 10 -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/actuator/health)
 [ "$code" = 404 ] || fail "internal health page is public (got $code)"
 

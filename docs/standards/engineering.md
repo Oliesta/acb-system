@@ -30,6 +30,9 @@ GitHub runs all of these on every pull request and every push to `main`. A separ
 ## Coding
 
 - Give each domain its own package under `io.github.oliesta.acb`. Other modules may use only its top-level public types (STK-001).
+- Split a larger module, such as `spend`, into `api` (web), `application` (use cases), `domain` (rules, no Spring or SQL) and `infrastructure`. Keep a small module, such as `ledger`, flat.
+- Change a contract only through `EventLog.write`, which reads, checks and adds in one step (LED-011).
+- Do not add an endpoint that writes to the ledger until entries can be signed (SPD-013, SPD-021).
 - Keep classes and methods package-private unless another module needs them.
 - Use `BigDecimal` for money in Java and `numeric(14, 2)` in PostgreSQL (STK-002, STK-004).
 - Use constructor injection and records for data. Write SQL by hand with `JdbcClient`.
@@ -46,6 +49,7 @@ GitHub runs all of these on every pull request and every push to `main`. A separ
 - Every rule has at least one test, with the Rule ID in its name, for example `stk003ApplicationAccountCannotChangeHistory`.
 - Write the test from the rule, not from the code.
 - Use a real PostgreSQL, never an in-memory replacement.
+- Tests share one append-only database, so nothing can be cleaned up. Give each test its own contract code.
 - Use invented data only.
 
 ## Dependencies

@@ -20,8 +20,66 @@ main {
   padding: 2rem 1rem;
 }
 
-.notice,
-.status {
+h1 {
+  line-height: 1.2;
+}
+
+a {
+  color: #0b57a4;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.25rem 1rem;
+}
+
+dt {
+  color: var(--muted);
+}
+
+dd {
+  margin: 0;
+}
+
+.contracts {
+  list-style: none;
+  padding: 0;
+}
+
+.contracts span,
+tbody th span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: normal;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.amount {
+  padding-left: 1rem;
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+tfoot {
+  font-weight: bold;
+}
+
+.notice {
   border-top: 1px solid var(--line);
   padding-top: 1rem;
   color: var(--muted);
