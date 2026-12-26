@@ -1,5 +1,5 @@
 # ADR-015: Merge work into develop, and release from main
-Status: Proposed
+Status: Accepted
 Date: 2026-12-26
 Owner: @Oliesta
 

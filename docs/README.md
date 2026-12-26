@@ -66,7 +66,7 @@ Architecture Decision Records (ADRs) live in [decision-records](architecture/dec
 | [ADR-012](architecture/decision-records/ADR-012-postgresql-append-only.md) | Store the ledger in PostgreSQL as append-only events | Accepted |
 | [ADR-013](architecture/decision-records/ADR-013-nextjs-static-portal.md) | Build the portal in Next.js as static files | Accepted |
 | [ADR-014](architecture/decision-records/ADR-014-portable-hosting.md) | Host the prototype in containers on one small server | Accepted |
-| [ADR-015](architecture/decision-records/ADR-015-branches-and-environments.md) | Merge work into develop, and release from main | Proposed |
+| [ADR-015](architecture/decision-records/ADR-015-branches-and-environments.md) | Merge work into develop, and release from main | Accepted |
 
 ## Domain rules
 
