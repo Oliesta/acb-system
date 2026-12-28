@@ -9,6 +9,8 @@
 | **Maintainer** | [@Oliesta](https://github.com/Oliesta) |
 | **Licence** | [MIT](LICENSE) |
 
+This page describes the finished system. The [feature backlog](docs/project/backlog.md) shows which parts work today.
+
 ## Contents
 
 - [Background](#background)
@@ -40,6 +42,8 @@ The ACB System **does not hold, manage, approve or move funds**. Payments contin
 
 ## Worked example
 
+This is how it is meant to work once Phase 1 is complete.
+
 A municipality awards a R10,000,000 tender to build a stadium in a village. The contractor's spend ledger opens with these line items:
 
 | Line item | Budget |
@@ -61,6 +65,8 @@ The contractor orders 2,000 bags of cement for R190,000 and records the order ag
 The full walkthrough is in the [village stadium example](docs/context/example-stadium.md).
 
 ## Capabilities
+
+What the finished system will do. See the [feature backlog](docs/project/backlog.md) for what is built.
 
 | Capability | Description |
 |------------|-------------|
@@ -91,8 +97,8 @@ The full walkthrough is in the [village stadium example](docs/context/example-st
 
 | Phase | Scope |
 |-------|-------|
-| 0. Concept (current) | Documentation, decision records and threat model |
-| 1. Prototype | Spend ledger, ACB references and public portal, demonstrated with the stadium example |
+| 0. Concept (complete) | Documentation, decision records and threat model |
+| 1. Prototype (current) | Spend ledger, ACB references and public portal, demonstrated with the stadium example |
 | 2. Pilot project | One real project with a participating contractor and community watchdogs |
 | 3. Public data flags | Risk flags across a province's published tender data |
 | 4. Scale | Additional projects and provinces, optional bank feeds and PAIA request tracking |
@@ -112,6 +118,7 @@ The project follows a documentation-first approach. The documentation is the sou
 | [Threat model](docs/architecture/security.md) | Threats, controls and known limitations |
 | [Decision records](docs/architecture/decision-records/) | Recorded architecture and product decisions |
 | [Volunteer roles](docs/project/roles.md) and [Funding](docs/project/funding.md) | Work distribution, volunteer terms and funding readiness |
+| [Feature backlog](docs/project/backlog.md) | What works today, and what is still to come |
 | [Phase 1 delivery plan](docs/project/phase-1-delivery-plan.md) | Prototype scope, milestones and acceptance criteria |
 | Domain rules | [Spend ledger](docs/domains/spend/rules.md), [Sources](docs/domains/sources/rules.md), [Tenders](docs/domains/tenders/rules.md), [Evidence](docs/domains/evidence/rules.md), [Flags](docs/domains/flags/rules.md), [Disclosure](docs/domains/disclosure/rules.md) |
 

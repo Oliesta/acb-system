@@ -1,5 +1,9 @@
 # Documentation Changelog
 
+## 2026-12-28
+
+- Added a [feature backlog](project/backlog.md), and made the README say clearly that it describes the finished system. A volunteer pointed out that it read as if ACB references already worked.
+
 ## 2026-12-26
 
 - The maintainer accepted [ADR-015](architecture/decision-records/ADR-015-branches-and-environments.md): work merges into `develop`, and `main` is production. Added guides for [environments](operations/environments/README.md) and [releasing](operations/releasing.md), and rules STK-017 to STK-021.
