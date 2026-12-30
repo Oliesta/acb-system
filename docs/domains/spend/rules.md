@@ -19,20 +19,23 @@ Keeps a public, line-by-line record of how each awarded tender's funds are used.
   Valid: scoreboards only in "Seating and fixtures". Invalid: scoreboards in both "Seating and fixtures" and "Equipment and furniture".
 - SPD-003: Amounts MUST be in Rand, to the cent. Line budgets and balances MUST include VAT. Ledger entries are records only. They MUST NOT be tokens, have no value, and cannot be transferred.
 - SPD-004: Moving budget between lines MUST be recorded as a reallocation with a reason. A reallocation over 10% of either line's original budget MUST be flagged. (Proposed threshold.)
-- SPD-005: Every drawdown from a contingency line MUST state what it paid for.
+- SPD-005: Every drawdown from a contingency line MUST state what it paid for. A line is marked as contingency when the ledger opens.
 
 ## Funds in
 - SPD-006: Each payment the contractor receives from the public body MUST be recorded as "funds in", with its date, amount and source: public body data, contractor record, or both. When both exist and differ, both are shown.
 
 ## Spend entries
 - SPD-007: Each order, purchase, subcontract payment or payroll run MUST be recorded as a spend entry with: line item, amount (VAT shown separately), payee, description, date, and quantity and unit price where they apply.
-- SPD-008: The payee MUST be a company identified by registered name and registration number, or "Payroll" for wages.
-- SPD-009: Recording an entry issues an ACB reference in the form `ACB-<year>-<contract code>-<6-digit number>-<check character>`. The check character MUST be a Luhn mod 36 check over the year, contract code and number, so that typing errors are caught at lookup. The reference MUST appear on the matching order or invoice.
+- SPD-008: The payee MUST be a company identified by registered name and registration number, or "Payroll" for wages. A registration number has the form `2015/123456/07`.
+- SPD-025: An entry's total MUST include VAT, and MUST be more than zero. VAT MUST be zero or more, and less than the total. Where quantity and unit price are given, both MUST be given, the unit price includes VAT, and quantity times unit price, rounded to the cent, MUST equal the total.
+  Valid: 2,000 bags at R95.00, total R190,000.00. Invalid: 2,000 bags at R95.00, total R195,000.00.
+- SPD-026: The date of an order or payment MUST NOT be later than the day it is recorded, in South African time.
+- SPD-009: Recording an entry issues an ACB reference in the form `ACB-<year>-<contract code>-<6-digit number>-<check character>`. The check character MUST be a Luhn mod 36 check over the year, contract code and number, so that typing errors are caught at lookup. The year is the year the entry was recorded, in South African time. The number counts up from 1 for each contract and never starts again, even in a new year. The reference MUST appear on the matching order or invoice.
   Valid: `ACB-2026-STD01-000123-6`. Invalid: an invoice paid from the project with no ACB reference.
 - SPD-010: An entry has two stages: **Committed** (order placed, reference issued) and **Paid** (payment made, proof of payment hash attached). Invoice files are hashed when uploaded.
 - SPD-011: An entry MUST be recorded within 5 working days of the order or payment. Later entries are marked late.
 - SPD-012: A spend MUST NOT take a line below zero. The contractor must record a reallocation first.
-- SPD-013: Entries are append-only and signed by the contractor's account. A correction is a reversing entry with a reason, linked to the original.
+- SPD-013: Entries are append-only and signed by the contractor's account. A correction is a reversing entry with a reason, linked to the original. Reversing an entry returns its total to the line. A reversed entry MUST NOT be paid or reversed again.
 
 ## Checking entries
 - SPD-014: Anyone with an ACB reference MUST be able to look it up and see: amount, line item, payee company, date and stage.
@@ -56,7 +59,9 @@ Keeps a public, line-by-line record of how each awarded tender's funds are used.
 - **A new worker joins a steady team:** comparing two months can reveal their wage. This is not solved yet and MUST be settled in the POPIA assessment before real payroll is published.
 - **One invoice, several line items:** one entry per line, each with its own reference. The invoice carries all of them.
 - **Reference reused on a second invoice:** the second use is flagged.
-- **Order cancelled:** reversing entry, reference stays visible as cancelled.
+- **Order cancelled:** reversing entry, reference stays visible as reversed.
+- **Reference typed wrongly:** lookup says that it looks mistyped, which is different from a well-formed reference that was never issued.
+- **Payee without a company registration number** (sole trader, partnership or trust): cannot be recorded yet. A sole trader's name is personal information, so this MUST be settled in the legal review (Q5) before the pilot.
 - **Retention money held back:** recorded as funds not yet received, not as spend.
 - **Contractor stops recording:** the unaccounted balance grows and triggers a flag.
 - **Contractor does not take part:** the contract record shows "spend ledger: not participating".
@@ -71,6 +76,7 @@ Keeps a public, line-by-line record of how each awarded tender's funds are used.
 | Rule ID | Module | Test |
 |---------|--------|------|
 | SPD-INV-1 (no variations yet), SPD-INV-2, SPD-001 to SPD-003, SPD-023, SPD-024 | `backend`, module `spend` | `LedgerOpeningTest`, `SpendLedgerTest` |
+| SPD-005, SPD-007 to SPD-010, SPD-012 to SPD-014, SPD-025, SPD-026, SPD-INV-3 | `backend`, module `spend` | `SpendEntryTest`, `AcbReferenceTest`, `SpendLedgerTest`. Signing (SPD-013), Payroll as a payee (SPD-008) and uploading files (SPD-010) are planned |
 | All others | Spend ledger service, Contractor portal, Reference lookup | Planned |
 
 ## Owner
