@@ -47,7 +47,7 @@ docker compose up --build --detach --wait
 ./scripts/smoke_test.sh
 ```
 
-The first run downloads images and takes several minutes. Open http://127.0.0.1:8080. You should see "The ledger is available" and the example stadium.
+This has been run on Linux and macOS. The first run downloads images and takes several minutes. Open http://127.0.0.1:8080. You should see "The ledger is available" and the example stadium.
 
 ## Option 2: develop with fast feedback
 

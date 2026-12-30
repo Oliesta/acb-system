@@ -31,6 +31,7 @@ The public API is described in the [API specification](api/specification.md).
 | [Volunteer roles and work packages](project/roles.md) | Who is needed, for what, and on what terms |
 | [Volunteer outreach](project/outreach.md) | How to recruit volunteers safely under an alias, with templates |
 | [Funding](project/funding.md) | Funding readiness and opportunities |
+| [Feature backlog](project/backlog.md) | What works today, and what is still to come |
 | [Phase 1 delivery plan](project/phase-1-delivery-plan.md) | Prototype scope, milestones, acceptance criteria, risks and budget |
 | [Letter to National Treasury](project/national-treasury-letter.md) | Request to collect eTender award data, and report of the amount fault |
 | [Repository settings](project/repository.md) | GitHub description, topics and features |
